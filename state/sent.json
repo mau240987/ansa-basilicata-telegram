@@ -455,7 +455,9 @@
     "https://www.ansa.it/basilicata/notizie/2026/11/28/il-tartufo-lucano-un-tesoro-della-terra-il-29-novembre-lasta-internazionale_81c354ae-23d6-4b64-a4a3-c119fb52de2d.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/28/pd-basilicata-domani-si-vota-per-il-nuovo-segretario-rutigliano-unico-candidato_0fbd72d2-e472-4840-939e-c0e40f86a336.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/28/mit-in-basilicata-in-arrivo-assegni-per-laffitto-a-71-genitori-separati_bed46687-0991-453e-9d6a-fb8065591269.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/28/cifarelli-latronico-spieghi-la-reale-situazione-dei-conti-della-sanita-lucana_9d6bf474-08d3-49a7-b16f-df43f3cb6c9e.html"
+    "https://www.ansa.it/basilicata/notizie/2026/11/28/cifarelli-latronico-spieghi-la-reale-situazione-dei-conti-della-sanita-lucana_9d6bf474-08d3-49a7-b16f-df43f3cb6c9e.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/28/a-melfi-una-manifestazione-per-difendere-il-punto-nascita_ce759be5-70ec-48a3-b138-2f046fbae630.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_fe6e42ce-709f-4ede-af64-cb5fd68f0e47.html"
   ],
   "recent": [
     {
@@ -535,7 +537,19 @@
       "title": "Cifarelli, Latronico spieghi la reale situazione dei conti della sanità lucana",
       "link": "https://www.ansa.it/basilicata/notizie/2026/11/28/cifarelli-latronico-spieghi-la-reale-situazione-dei-conti-della-sanita-lucana_9d6bf474-08d3-49a7-b16f-df43f3cb6c9e.html",
       "sent_at": "2026-11-28T13:38:07+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/28/a-melfi-una-manifestazione-per-difendere-il-punto-nascita_ce759be5-70ec-48a3-b138-2f046fbae630.html",
+      "title": "A Melfi una manifestazione per difendere il Punto nascita",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/28/a-melfi-una-manifestazione-per-difendere-il-punto-nascita_ce759be5-70ec-48a3-b138-2f046fbae630.html",
+      "sent_at": "2026-11-28T21:22:15+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_fe6e42ce-709f-4ede-af64-cb5fd68f0e47.html",
+      "title": "A Roberto Colonnelli il premio letterario Melina Doti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_fe6e42ce-709f-4ede-af64-cb5fd68f0e47.html",
+      "sent_at": "2026-11-28T21:22:15+00:00"
     }
   ],
-  "last_digest": "2026-11-27"
+  "last_digest": "2026-11-28"
 }
