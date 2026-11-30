@@ -458,7 +458,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/11/28/cifarelli-latronico-spieghi-la-reale-situazione-dei-conti-della-sanita-lucana_9d6bf474-08d3-49a7-b16f-df43f3cb6c9e.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/28/a-melfi-una-manifestazione-per-difendere-il-punto-nascita_ce759be5-70ec-48a3-b138-2f046fbae630.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/28/a-roberto-colonnelli-il-premio-letterario-melina-doti_fe6e42ce-709f-4ede-af64-cb5fd68f0e47.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/29/punto-nascita-di-melfi-latronico-applicati-standard-nazionali_0d97dc0c-6a67-4d6d-9bb5-32244f09d906.html"
+    "https://www.ansa.it/basilicata/notizie/2026/11/29/punto-nascita-di-melfi-latronico-applicati-standard-nazionali_0d97dc0c-6a67-4d6d-9bb5-32244f09d906.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/30/para-powerlifting-il-lucano-donato-telesca-campione-del-mondo_97bdaa15-4223-42a1-8dea-e5ebaccb9784.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/30/scherma-alla-potentina-palumbo-la-prima-prova-nazionale-di-fioretto-assoluti_59343b93-c2d8-4f3a-a078-5193ca0a2394.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/30/autonomia-bochicchio-piu-fondi-e-pari-diritti-nella-sanita_9c776923-24c5-4a57-ba47-8dcbc7f6f5b7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/30/cultura-al-via-a-dicembre-la-decima-edizione-de-la-forgia-di-sinisgalli_03adf403-204d-4c5e-9b22-bd534f193fd5.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/30/flame-il-4-dicembre-esce-il-singolo-lexotan_7d80784b-b1bf-4f44-9836-a1eed8898244.html",
+    "https://www.ansa.it/basilicata/notizie/2026/11/30/a-potenza-in-mostra-le-copertine-dei-dischi-di-andrea-pazienza_4dfd6447-84db-4a5c-8e3f-ccc2a5b66008.html"
   ],
   "recent": [
     {
@@ -514,6 +520,42 @@
       "title": "Punto nascita di Melfi: Latronico, applicati standard nazionali",
       "link": "https://www.ansa.it/basilicata/notizie/2026/11/29/punto-nascita-di-melfi-latronico-applicati-standard-nazionali_0d97dc0c-6a67-4d6d-9bb5-32244f09d906.html",
       "sent_at": "2026-11-29T10:50:53+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/para-powerlifting-il-lucano-donato-telesca-campione-del-mondo_97bdaa15-4223-42a1-8dea-e5ebaccb9784.html",
+      "title": "Para powerlifting: il lucano Donato Telesca campione del mondo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/para-powerlifting-il-lucano-donato-telesca-campione-del-mondo_97bdaa15-4223-42a1-8dea-e5ebaccb9784.html",
+      "sent_at": "2026-11-30T09:56:00+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/scherma-alla-potentina-palumbo-la-prima-prova-nazionale-di-fioretto-assoluti_59343b93-c2d8-4f3a-a078-5193ca0a2394.html",
+      "title": "Scherma: alla potentina Palumbo la prima prova nazionale di fioretto Assoluti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/scherma-alla-potentina-palumbo-la-prima-prova-nazionale-di-fioretto-assoluti_59343b93-c2d8-4f3a-a078-5193ca0a2394.html",
+      "sent_at": "2026-11-30T09:56:00+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/autonomia-bochicchio-piu-fondi-e-pari-diritti-nella-sanita_9c776923-24c5-4a57-ba47-8dcbc7f6f5b7.html",
+      "title": "Autonomia: Bochicchio, più fondi e pari diritti nella sanità",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/autonomia-bochicchio-piu-fondi-e-pari-diritti-nella-sanita_9c776923-24c5-4a57-ba47-8dcbc7f6f5b7.html",
+      "sent_at": "2026-11-30T09:56:00+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/cultura-al-via-a-dicembre-la-decima-edizione-de-la-forgia-di-sinisgalli_03adf403-204d-4c5e-9b22-bd534f193fd5.html",
+      "title": "Cultura: al via a dicembre la decima edizione de 'La Forgia di Sinisgalli'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/cultura-al-via-a-dicembre-la-decima-edizione-de-la-forgia-di-sinisgalli_03adf403-204d-4c5e-9b22-bd534f193fd5.html",
+      "sent_at": "2026-11-30T09:56:00+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/flame-il-4-dicembre-esce-il-singolo-lexotan_7d80784b-b1bf-4f44-9836-a1eed8898244.html",
+      "title": "Flame, il 4 dicembre esce il singolo 'Lexotan'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/flame-il-4-dicembre-esce-il-singolo-lexotan_7d80784b-b1bf-4f44-9836-a1eed8898244.html",
+      "sent_at": "2026-11-30T09:56:00+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/a-potenza-in-mostra-le-copertine-dei-dischi-di-andrea-pazienza_4dfd6447-84db-4a5c-8e3f-ccc2a5b66008.html",
+      "title": "A Potenza in mostra le copertine dei dischi di Andrea Pazienza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/a-potenza-in-mostra-le-copertine-dei-dischi-di-andrea-pazienza_4dfd6447-84db-4a5c-8e3f-ccc2a5b66008.html",
+      "sent_at": "2026-11-30T09:56:00+00:00"
     }
   ],
   "last_digest": "2026-11-28"
