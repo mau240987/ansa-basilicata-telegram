@@ -1,35 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/10/30/oculistica-allavanguardia-a-matera-con-un-apparato-tecnico-unico-in-italia_08744884-1c6e-47b7-8267-45ce3d33059c.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/30/dopo-lo-sciopero-bardi-agli-studenti-la-regione-non-lascia-solo-nessuno_f8b64f65-d69f-46ea-9917-b0239529871a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/torniamo-alla-base-il-2-novembre-a-potenza-un-lungo-pomeriggio-di-basket_c82db8a4-96c9-44bb-95d7-80901ee63468.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/ai-bardi-lobiettivo-e-costruire-una-pubblica-amministrazione-piu-moderna_4794091d-d8e0-4126-bf8b-d334e2968bb3.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/4-novembre-cerimonia-celebrativa-al-parco-di-montereale-di-potenza_78dd660e-f378-40d6-904e-ca56492c8f9f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/forza-italia-la-nostra-priorita-e-mettere-la-persona-al-centro-dellazione-di-governo_062711e3-b5e8-41d5-8702-c50c5553d956.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/nel-cimitero-deruba-due-anziane-a-pisticci-denunciato-un-22enne_9f5ff175-7be1-44e8-896d-8be96f6573d2.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/morto-il-consigliere-comunale-iudicello-lutto-cittadino-a-potenza_73cd8ddd-274a-410c-be8c-beebfe32f2f1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/in-auto-ha-35-grammi-di-hascisc-arrestato-dai-carabinieri-a-maschito_c171e93b-f60e-43e4-b692-5989f6071fa9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/polese-il-lagonegro-music-festival-valorizza-il-territorio_6c0664e7-1f31-4be9-b9b9-f2f676cc3797.html",
-    "https://www.ansa.it/basilicata/notizie/2026/10/31/ruba-portafogli-nellospedale-san-carlo-di-potenza-denunciato-dalla-polizia_d28cb64b-08d8-4f99-bcfd-a5bdfdc499ca.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/futuro-nazionale-al-comune-di-matera-pretendiamo-chiarezza-e-rispetto_a5fd0738-acad-4dba-9b85-18b19d8f587d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/lacorazza-un-ulteriore-tassello-per-il-recupero-delloasi-wwf-del-pantano-di-pignola_0d1ce251-b8d9-4b8f-8b02-330829c71848.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/a-matera-il-film-diario-di-un-brigante-girato-nel-vulture_8be7ed56-9510-4f3d-8959-caf9ac6c2b9b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/bochicchio-necessario-programma-il-ritorno-dei-giovani-in-basilicata_e0b21803-46c6-4b7d-823a-cdac53279d0f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/cambiale-frantoi-oleari-cicala-fondi-per-le-imprese_58a2a88f-ace4-4e8f-b9b9-a3efa6716afd.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/scuola-in-basilicata-189-milioni-per-i-libri-di-testo_13b2e06d-f4ab-4d85-a186-648046737f65.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/maltempo-a-matera-il-sindaco-chiude-cimiteri-e-parchi-cittadini_1bd26364-6170-4960-a5c7-694beea6577d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/lavoro-confapi-potenza-servono-percorsi-concreti-per-giovani-e-imprese_37b3197a-eb81-493f-b303-d898ca037a38.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/violenza-di-genere-a-potenza-in-scena-madre.-mistero-di-kore_29497bb4-9d74-499b-b303-c9b68c3556f9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/a-matera-il-tartufo-bianco-si-gusta-anche-in-mongolfiera_3ad6b2f2-29bc-41bb-a401-2a5cf965f2e6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/minorenne-picchiato-per-un-debito-di-droga-cinque-arresti-nel-barese_72340087-fec8-41f7-999b-9ba268a48ba6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/incidente-domestico-lussazione-alla-spalla-per-larcivescovo-di-potenza_1f357d79-6e03-4dfc-a468-76727ddaa38d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/un-videogioco-nato-a-matera-arriva-sulla-piattaforma-steam_7861ec79-997a-4699-9a17-1f5756020cb9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/criminalita-giovanile-cinque-arresti-e-nove-denunce-in-basilicata_8f606620-810d-4a04-b86a-65b24e928b0a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/ex-vivalat-potenza-galella-ce-il-primo-passo-per-immaginare-la-rigenerazione_634ba39e-9c26-463b-8b8e-85ba5a7edb2f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/strada-provinciale-3-maratea-trecchina-verso-lavvio-del-disgaggio_11a0f1b0-060b-4e98-8eb8-2ce06953ef3e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/fazzari-ad-oliarte-acerenza-e-uneccellenza-della-basilicata_07175ea0-107d-4a7c-b35a-86e44f9e5c98.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/cifarelli-sulla-sanita-la-basilicata-non-applauda-chieda-al-governo-risorse-certe_8ad51d20-5b3f-4694-bc9d-e85992591ec3.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/forestazione-il-6-novembre-in-regione-basilicata-un-nuovo-incontro-sul-contratto_5cf22bbd-be99-4593-957b-a23e5575b918.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/02/fondo-sanitario-assessore-basilicata-non-e-un-assalto-contabile_545b440e-455e-4347-b205-aa2550e97858.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/02/riattivata-la-chirurgia-senologica-a-matera-morea-un-giorno-imporante_2a1ebd11-dda4-424d-8154-93079db19ab6.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/03/tgr-fairumore-prima-che-sia-tardi-la-violenza-di-genere-oltre-la-cronaca_76cdc8da-ad0a-4321-a1e0-2a74d4eab133.html",
@@ -499,159 +469,39 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/01/manovra-lomuti-restituire-alla-basilicata-una-parte-di-cio-che-da-al-paese_2e4def20-de7a-4f90-81ed-be89acc37ba3.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/02/aveva-2.500-file-pedopornografici-arrestato-un-uomo-di-55-anni_7d7b0167-28a3-403a-a00f-6ecf41b42bc6.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/02/bochicchio-il-federalismo-energetico-e-una-chimera_2a31a8c0-009c-4d20-a374-45ab227f2905.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/02/sul-pollino-nasce-una-scuola-di-cinema-per-raccontare-la-montagna_c3929580-5734-4b90-93d1-9759cb757a6a.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/sul-pollino-nasce-una-scuola-di-cinema-per-raccontare-la-montagna_c3929580-5734-4b90-93d1-9759cb757a6a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/basilicata-fazzari-rammarico-per-le-parole-di-chiorazzo_0942a45f-9f94-4e7d-86c0-83a5a3ea0ba2.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-aor-san-carlo-potenza-centro-di-riferimento-per-chirurgia-base_bec8b1ad-cac6-4c3e-b50d-27439f90c768.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/basilicata-lacorazza-bardi-chiarisca-sul-documento-di-economia-e-finanza-regionale_7e610762-3a59-4ca4-b406-0466c8f15c3c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/medicina-a-pignola-il-5-dicembre-la-36a-edizione-del-premio-potito-petrone_1b9ee902-2779-4171-b6e0-daded73ef0d1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-vizziello-bardi-sfugge-al-confronto-e-getta-la-palla-in-tribuna_100aa536-014a-48b5-b0fc-0c7c5be76d8b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-lega-basilicata-e-il-momento-di-garantire-un-futuro-alla-nostra-regione_91de9401-8b67-4b95-ac3d-872773d55b3c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-il-3-dicembre-inaugurazione-dellospedale-di-comunita-di-tinchi_e0e205b9-b327-4c2d-ac02-d5c7ac4435a1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-rutigliano-pd-la-regione-ha-detto-si-la-basilicata-puo-ancora-dire-no_b19a8dc6-8cfe-48da-8f1d-0aaebab979ff.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/energia-mongiello-migliaia-di-famiglie-lucane-hanno-scelto-il-fotovoltaico_3988491a-cc8c-4212-939d-91ab62e97953.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/un-caravaggio-a-potenza-mercuri-avviciniamo-il-patrimonio-culturale-alle-comunita_67a83f86-f368-4e70-8ceb-a8d63832cc65.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/forza-italia-basilicata-il-rispetto-delle-istituzioni-non-e-negoziabile_074e064a-4721-40a8-811f-6632e9480c13.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/il-consiglio-regionale-promuove-la-basilicata-a-piu-libri-piu-liberi_c8bfc4fd-7e6f-4f0c-a18f-357fedcaa37b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/centenario-della-nascita-di-rocco-petrone-il-6-dicembre-a-potenza-levento-conclusivo_15bbfb64-bae7-4fb4-a32b-84d3bff2c255.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/a-potenza-riaperto-il-cantiere-per-il-nuovo-archivio-di-stato_481df633-0bce-4d99-9a13-982b460e0932.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/mega-cgil-sullautonomia-differenziata-bardi-svende-la-basilicata_6ddcf7c6-66eb-4666-abad-e1463e80d6c1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/corte-conti-basilicata-spesa-sanitaria-tra-le-peggiori-in-italia-e-parifica-parziale_a905ceac-e658-4db0-9ab5-90d3e19980d1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/poverta-sanitaria-in-basilicata-dati-migliori-rispetto-allanno-scorso_8533fc6d-ec65-4698-adcf-532a70c32219.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/il-12-dicembre-la-notte-dei-lupi-la-nona-edizione-con-60-auto-storiche_2a023140-eb43-4796-8044-32a384253ceb.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-latronico-una-regione-virtuosa-e-mai-commissariata_82cf54fa-43d1-4317-a900-4f667ddc1e4c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/ss-18-a-maratea-il-tratto-sottofrana-percorribile-fino-al-22-febbraio_7084255e-6fa3-456d-94ac-72903a1b6ef4.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/m5s-la-regione-effettui-controlli-sulle-emissioni-dellex-fenice_89271994-d65a-4c91-9f0f-51fa680f7d62.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/opposizione-bardi-riferisca-in-consiglio-sulla-situazione-economica-regionale_b1cff1cf-0d2c-49bf-a3a5-484011746b49.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/02/bardi-leconomia-sociale-una-delle-principali-direttrici-delleconomia-del-futuro_91769aeb-c0fa-4a03-95d9-8795fe156f1c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/in-basilicata-un-progetto-di-formazione-orientamento-e-inserimento-per-i-detenuti_6bc4c219-8800-4576-bfee-2ef73b252111.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/interdittiva-antimafia-a-unazienda-del-materano-del-settore-ittico_2f0b35c5-d48f-4684-80d9-16210a09b9db.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/violenza-di-genere-il-ricavato-del-concerto-note-di-donne-a-telefono-donna_f69989db-8d60-4f6f-861c-51e4b8aff934.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/inaugurato-a-tinchi-di-pisticci-lospedale-di-comunita-con-15-posti-letto_8b99a59e-1a94-44f0-8b70-f41033339eb6.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/a-stigliano-il-7-dicembre-si-inaugura-il-nuovo-teatro-comunale_0d0b0743-7fdb-4bda-99ab-af3be7e264a9.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/a-vietri-di-potenza-trasporto-pubblico-gratuito-per-tutti-gli-studenti_cf5ae527-1fc6-46b5-84dd-2c16f6a055a5.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/lacorazza-pd-i-parlamentari-fdi-sostengano-quota-ires-per-la-basilicata_3ee2dfd7-5fe9-429e-ac5b-c42a71a1a3bd.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/rutigliano-nuovo-segretario-del-pd-basilicata-hanno-votato-in-5.118_6ef200f0-18f0-48ac-899b-158deb9ae559.html",
-      "title": "Rutigliano nuovo segretario del Pd Basilicata, hanno votato in 5.118",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/rutigliano-nuovo-segretario-del-pd-basilicata-hanno-votato-in-5.118_6ef200f0-18f0-48ac-899b-158deb9ae559.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/tartufo-bianco-lucano-a-matera-unasta-benefica-da-48mila-euro_d1f6b146-60d9-417a-aa00-b6b2e50f3472.html",
-      "title": "Tartufo bianco lucano, a Matera un'asta benefica da 48mila euro",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/tartufo-bianco-lucano-a-matera-unasta-benefica-da-48mila-euro_d1f6b146-60d9-417a-aa00-b6b2e50f3472.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/sanita-a-potenza-presentato-il-progetto-edeco-per-lautismo_3bc4bf7d-ef45-40f7-a684-f2542cdbe45a.html",
-      "title": "Sanità: a Potenza presentato il progetto 'Edeco' per l'autismo",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/sanita-a-potenza-presentato-il-progetto-edeco-per-lautismo_3bc4bf7d-ef45-40f7-a684-f2542cdbe45a.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/basilicata-casa-comune-si-azzerino-i-vertici-aziendali-di-acquedotto-lucano_95b1e00c-6f98-47a6-b01d-9333ea24973a.html",
-      "title": "Basilicata Casa Comune, si azzerino i vertici aziendali di Acquedotto Lucano",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/basilicata-casa-comune-si-azzerino-i-vertici-aziendali-di-acquedotto-lucano_95b1e00c-6f98-47a6-b01d-9333ea24973a.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/fanelli-solidarieta-ai-lavoratori-dellacta-di-potenza_59b043d5-3e2b-43e7-8a6c-44338e077189.html",
-      "title": "Fanelli, solidarietà ai lavoratori dell'Acta di Potenza",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/fanelli-solidarieta-ai-lavoratori-dellacta-di-potenza_59b043d5-3e2b-43e7-8a6c-44338e077189.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/tumore-al-pancreas-la-lucana-francesca-a-natale-vorrei-potermi-curare_063f4cda-55da-4d14-966f-a3dbd014d4f9.html",
-      "title": "Tumore al pancreas: la lucana Francesca, a Natale vorrei potermi curare",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/tumore-al-pancreas-la-lucana-francesca-a-natale-vorrei-potermi-curare_063f4cda-55da-4d14-966f-a3dbd014d4f9.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/santa-barbara-lassessore-pepe-sul-cantiere-della-ferrandina-matera_2430e9bf-5fcc-4287-812e-c39230cc0adb.html",
-      "title": "Santa Barbara, l'assessore Pepe sul cantiere della Ferrandina-Matera",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/santa-barbara-lassessore-pepe-sul-cantiere-della-ferrandina-matera_2430e9bf-5fcc-4287-812e-c39230cc0adb.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/rutigliano-pd-in-basilicata-un-campo-aperto-largo-generoso_00e41b73-e186-47c6-983e-2ad183938552.html",
-      "title": "Rutigliano (Pd): 'in Basilicata un campo aperto, largo, generoso'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/rutigliano-pd-in-basilicata-un-campo-aperto-largo-generoso_00e41b73-e186-47c6-983e-2ad183938552.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/cgil-cisl-e-uil-basilicata-a-bardi-confronto-urgente-sulle-politiche-energetiche_236bd6bf-accf-46a1-b149-9c949c737f11.html",
-      "title": "Cgil Cisl e Uil Basilicata a Bardi, confronto urgente sulle politiche energetiche",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/cgil-cisl-e-uil-basilicata-a-bardi-confronto-urgente-sulle-politiche-energetiche_236bd6bf-accf-46a1-b149-9c949c737f11.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/in-basilicata-da-eni-17-milioni-ai-comuni-della-concessione-val-dagri_318b8560-c8fa-4548-b107-adf57b0bce94.html",
-      "title": "In Basilicata da Eni 17 milioni ai Comuni della concessione Val d'Agri",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/in-basilicata-da-eni-17-milioni-ai-comuni-della-concessione-val-dagri_318b8560-c8fa-4548-b107-adf57b0bce94.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/lacorazza-pd-bene-il-confronto-con-sindacati-sulle-politiche-energetiche_bc4281f7-b097-4fb6-985c-b7c5f5528451.html",
-      "title": "Lacorazza (Pd), bene il confronto con sindacati sulle politiche energetiche",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/lacorazza-pd-bene-il-confronto-con-sindacati-sulle-politiche-energetiche_bc4281f7-b097-4fb6-985c-b7c5f5528451.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/sanita-cifarelli-senza-pianificazione-a-rischio-lintera-rete-ospedaliera-lucana_5216dca3-d784-4c56-a367-7777f5a45c5b.html",
-      "title": "Sanità: Cifarelli, senza pianificazione a rischio l'intera rete ospedaliera lucana",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/sanita-cifarelli-senza-pianificazione-a-rischio-lintera-rete-ospedaliera-lucana_5216dca3-d784-4c56-a367-7777f5a45c5b.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/agricoltura-intesa-tra-crea-e-regione-per-ricerca-e-formazione_11840c4b-4f02-4e62-815e-9741963925b9.html",
-      "title": "Agricoltura, intesa tra Crea e Regione per ricerca e formazione",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/agricoltura-intesa-tra-crea-e-regione-per-ricerca-e-formazione_11840c4b-4f02-4e62-815e-9741963925b9.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/chiorazzo-con-rutigliano-un-centrosinistra-rinnovato-plurale-e-inclusivo_735e5d78-41c8-4933-87b8-673e2fda98a8.html",
-      "title": "Chiorazzo, con Rutigliano un centrosinistra rinnovato, plurale e inclusivo",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/chiorazzo-con-rutigliano-un-centrosinistra-rinnovato-plurale-e-inclusivo_735e5d78-41c8-4933-87b8-673e2fda98a8.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/11/30/a-tito-il-6-dicembre-si-accende-lalbero-di-natale-piu-grande-della-basilicata_b33f12a2-10d3-49b9-b900-e2f7f48bb3d6.html",
-      "title": "A Tito il 6 dicembre si accende l'albero di Natale più grande della Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/11/30/a-tito-il-6-dicembre-si-accende-lalbero-di-natale-piu-grande-della-basilicata_b33f12a2-10d3-49b9-b900-e2f7f48bb3d6.html",
-      "sent_at": "2026-11-30T23:09:32+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/egrib-in-basilicata-le-bollette-dellacqua-tra-le-piu-basse-ditalia_e693537b-1543-46ba-9d3e-dd04324f2385.html",
-      "title": "Egrib, in Basilicata le bollette dell'acqua tra le più basse d'Italia",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/egrib-in-basilicata-le-bollette-dellacqua-tra-le-piu-basse-ditalia_e693537b-1543-46ba-9d3e-dd04324f2385.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/morto-antonio-potenza-ex-presidente-del-consiglio-regionale-ed-ex-parlamentare_b12d440b-e45b-47e3-a79d-411883bb846b.html",
-      "title": "Morto Antonio Potenza, ex presidente del Consiglio regionale ed ex parlamentare",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/morto-antonio-potenza-ex-presidente-del-consiglio-regionale-ed-ex-parlamentare_b12d440b-e45b-47e3-a79d-411883bb846b.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/otto-smartphone-con-sim-e-caricabatterie-sequestrati-nel-carcere-di-matera_ee048e74-7aeb-4f69-9d51-05319570c900.html",
-      "title": "Otto smartphone con sim e caricabatterie sequestrati nel carcere di Matera",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/otto-smartphone-con-sim-e-caricabatterie-sequestrati-nel-carcere-di-matera_ee048e74-7aeb-4f69-9d51-05319570c900.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/prisco-fa-rivivere-i-sapori-di-casa-con-piacere-lucania_63eb9778-9b2e-45fe-a769-a94f521e475b.html",
-      "title": "Prisco fa rivivere i sapori di casa con 'Piacere Lucania'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/prisco-fa-rivivere-i-sapori-di-casa-con-piacere-lucania_63eb9778-9b2e-45fe-a769-a94f521e475b.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/il-narciso-di-caravaggio-a-potenza-un-successo-da-42mila-visite-in-80-giorni_e517957f-13f4-4797-b4c2-485e4916b333.html",
-      "title": "Il Narciso di Caravaggio, a Potenza un successo da 42mila visite in 80 giorni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/il-narciso-di-caravaggio-a-potenza-un-successo-da-42mila-visite-in-80-giorni_e517957f-13f4-4797-b4c2-485e4916b333.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/bochicchio-in-basilicata-i-treni-sono-ancora-troppo-lenti_e743ecd0-a5be-4f4d-b8fc-604224a121c7.html",
-      "title": "Bochicchio, in Basilicata i treni sono ancora troppo lenti",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/bochicchio-in-basilicata-i-treni-sono-ancora-troppo-lenti_e743ecd0-a5be-4f4d-b8fc-604224a121c7.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/nel-potentino-scoperto-capannone-con-auto-rubata-un-arresto_d50e208e-ed9f-4979-aeea-0f547093deee.html",
-      "title": "Nel Potentino scoperto capannone con auto rubata, un arresto",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/nel-potentino-scoperto-capannone-con-auto-rubata-un-arresto_d50e208e-ed9f-4979-aeea-0f547093deee.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/speranza-antonio-potenza-ha-dedicato-la-sua-vita-alla-difesa-della-basilicata_49217e60-2956-482f-bfcc-a00fec8e92b9.html",
-      "title": "Speranza, Antonio Potenza ha dedicato la sua vita alla difesa della Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/speranza-antonio-potenza-ha-dedicato-la-sua-vita-alla-difesa-della-basilicata_49217e60-2956-482f-bfcc-a00fec8e92b9.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/pittella-antonio-potenza-era-un-uomo-politico-capace-di-parlare-con-tutti_e9db6565-48e3-4af4-81fd-5fb4fa1ae650.html",
-      "title": "Pittella, Antonio Potenza era un uomo politico capace di parlare con tutti",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/pittella-antonio-potenza-era-un-uomo-politico-capace-di-parlare-con-tutti_e9db6565-48e3-4af4-81fd-5fb4fa1ae650.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/autonomia-bardi-in-basilicata-modello-temperato-e-piu-poteri-su-energia_b5f12696-b014-4814-bc6e-c4088a08e04e.html",
-      "title": "Autonomia: Bardi, in Basilicata modello temperato e più poteri su energia",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/01/autonomia-bardi-in-basilicata-modello-temperato-e-piu-poteri-su-energia_b5f12696-b014-4814-bc6e-c4088a08e04e.html",
-      "sent_at": "2026-12-01T11:48:50+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/01/nel-potentino-scoperto-capannone-con-auto-rubata-un-arresto_109bc361-ce95-46b4-b192-bd506a4d0491.html",
       "title": "Nel Potentino scoperto capannone con auto rubata, un arresto",
@@ -789,6 +639,186 @@
       "title": "Sul Pollino nasce una scuola di cinema per raccontare la montagna",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/sul-pollino-nasce-una-scuola-di-cinema-per-raccontare-la-montagna_c3929580-5734-4b90-93d1-9759cb757a6a.html",
       "sent_at": "2026-12-02T10:07:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/basilicata-fazzari-rammarico-per-le-parole-di-chiorazzo_0942a45f-9f94-4e7d-86c0-83a5a3ea0ba2.html",
+      "title": "Basilicata: Fazzari, rammarico per le parole di Chiorazzo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/basilicata-fazzari-rammarico-per-le-parole-di-chiorazzo_0942a45f-9f94-4e7d-86c0-83a5a3ea0ba2.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-aor-san-carlo-potenza-centro-di-riferimento-per-chirurgia-base_bec8b1ad-cac6-4c3e-b50d-27439f90c768.html",
+      "title": "Sanità: Aor San Carlo Potenza centro di riferimento per chirurgia base cranica",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-aor-san-carlo-potenza-centro-di-riferimento-per-chirurgia-base_bec8b1ad-cac6-4c3e-b50d-27439f90c768.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/basilicata-lacorazza-bardi-chiarisca-sul-documento-di-economia-e-finanza-regionale_7e610762-3a59-4ca4-b406-0466c8f15c3c.html",
+      "title": "Basilicata: Lacorazza, Bardi chiarisca sul Documento di economia e finanza regionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/basilicata-lacorazza-bardi-chiarisca-sul-documento-di-economia-e-finanza-regionale_7e610762-3a59-4ca4-b406-0466c8f15c3c.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/medicina-a-pignola-il-5-dicembre-la-36a-edizione-del-premio-potito-petrone_1b9ee902-2779-4171-b6e0-daded73ef0d1.html",
+      "title": "Medicina: a Pignola il 5 dicembre la 36/a edizione del premio Potito Petrone",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/medicina-a-pignola-il-5-dicembre-la-36a-edizione-del-premio-potito-petrone_1b9ee902-2779-4171-b6e0-daded73ef0d1.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-vizziello-bardi-sfugge-al-confronto-e-getta-la-palla-in-tribuna_100aa536-014a-48b5-b0fc-0c7c5be76d8b.html",
+      "title": "Autonomia: Vizziello, Bardi sfugge al confronto e getta la palla in tribuna",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-vizziello-bardi-sfugge-al-confronto-e-getta-la-palla-in-tribuna_100aa536-014a-48b5-b0fc-0c7c5be76d8b.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-lega-basilicata-e-il-momento-di-garantire-un-futuro-alla-nostra-regione_91de9401-8b67-4b95-ac3d-872773d55b3c.html",
+      "title": "Autonomia: Lega Basilicata, è il momento di garantire un futuro alla nostra regione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-lega-basilicata-e-il-momento-di-garantire-un-futuro-alla-nostra-regione_91de9401-8b67-4b95-ac3d-872773d55b3c.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-il-3-dicembre-inaugurazione-dellospedale-di-comunita-di-tinchi_e0e205b9-b327-4c2d-ac02-d5c7ac4435a1.html",
+      "title": "Sanità: il 3 dicembre inaugurazione dell'Ospedale di Comunità di Tinchi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-il-3-dicembre-inaugurazione-dellospedale-di-comunita-di-tinchi_e0e205b9-b327-4c2d-ac02-d5c7ac4435a1.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-rutigliano-pd-la-regione-ha-detto-si-la-basilicata-puo-ancora-dire-no_b19a8dc6-8cfe-48da-8f1d-0aaebab979ff.html",
+      "title": "Autonomia: Rutigliano (Pd) 'la Regione ha detto sì, la Basilicata può ancora dire no'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/autonomia-rutigliano-pd-la-regione-ha-detto-si-la-basilicata-puo-ancora-dire-no_b19a8dc6-8cfe-48da-8f1d-0aaebab979ff.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/energia-mongiello-migliaia-di-famiglie-lucane-hanno-scelto-il-fotovoltaico_3988491a-cc8c-4212-939d-91ab62e97953.html",
+      "title": "Energia: Mongiello, migliaia di famiglie lucane hanno scelto il fotovoltaico",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/energia-mongiello-migliaia-di-famiglie-lucane-hanno-scelto-il-fotovoltaico_3988491a-cc8c-4212-939d-91ab62e97953.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/un-caravaggio-a-potenza-mercuri-avviciniamo-il-patrimonio-culturale-alle-comunita_67a83f86-f368-4e70-8ceb-a8d63832cc65.html",
+      "title": "Un Caravaggio a Potenza: Mercuri, avviciniamo il patrimonio culturale alle comunità",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/un-caravaggio-a-potenza-mercuri-avviciniamo-il-patrimonio-culturale-alle-comunita_67a83f86-f368-4e70-8ceb-a8d63832cc65.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/forza-italia-basilicata-il-rispetto-delle-istituzioni-non-e-negoziabile_074e064a-4721-40a8-811f-6632e9480c13.html",
+      "title": "Forza Italia Basilicata, il rispetto delle Istituzioni non è negoziabile",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/forza-italia-basilicata-il-rispetto-delle-istituzioni-non-e-negoziabile_074e064a-4721-40a8-811f-6632e9480c13.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/il-consiglio-regionale-promuove-la-basilicata-a-piu-libri-piu-liberi_c8bfc4fd-7e6f-4f0c-a18f-357fedcaa37b.html",
+      "title": "Il Consiglio regionale promuove la Basilicata a 'Più libri più liberi'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/il-consiglio-regionale-promuove-la-basilicata-a-piu-libri-piu-liberi_c8bfc4fd-7e6f-4f0c-a18f-357fedcaa37b.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/centenario-della-nascita-di-rocco-petrone-il-6-dicembre-a-potenza-levento-conclusivo_15bbfb64-bae7-4fb4-a32b-84d3bff2c255.html",
+      "title": "Centenario della nascita di Rocco Petrone, il 6 dicembre a Potenza l'evento conclusivo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/centenario-della-nascita-di-rocco-petrone-il-6-dicembre-a-potenza-levento-conclusivo_15bbfb64-bae7-4fb4-a32b-84d3bff2c255.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/a-potenza-riaperto-il-cantiere-per-il-nuovo-archivio-di-stato_481df633-0bce-4d99-9a13-982b460e0932.html",
+      "title": "A Potenza riaperto il cantiere per il nuovo Archivio di Stato",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/a-potenza-riaperto-il-cantiere-per-il-nuovo-archivio-di-stato_481df633-0bce-4d99-9a13-982b460e0932.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/mega-cgil-sullautonomia-differenziata-bardi-svende-la-basilicata_6ddcf7c6-66eb-4666-abad-e1463e80d6c1.html",
+      "title": "Mega (Cgil), sull'autonomia differenziata Bardi svende la Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/mega-cgil-sullautonomia-differenziata-bardi-svende-la-basilicata_6ddcf7c6-66eb-4666-abad-e1463e80d6c1.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/corte-conti-basilicata-spesa-sanitaria-tra-le-peggiori-in-italia-e-parifica-parziale_a905ceac-e658-4db0-9ab5-90d3e19980d1.html",
+      "title": "Corte Conti Basilicata, spesa farmaceutica tra le peggiori in Italia e c'è la parifica parziale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/corte-conti-basilicata-spesa-sanitaria-tra-le-peggiori-in-italia-e-parifica-parziale_a905ceac-e658-4db0-9ab5-90d3e19980d1.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/poverta-sanitaria-in-basilicata-dati-migliori-rispetto-allanno-scorso_8533fc6d-ec65-4698-adcf-532a70c32219.html",
+      "title": "Povertà sanitaria, in Basilicata dati migliori rispetto all'anno scorso",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/poverta-sanitaria-in-basilicata-dati-migliori-rispetto-allanno-scorso_8533fc6d-ec65-4698-adcf-532a70c32219.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/il-12-dicembre-la-notte-dei-lupi-la-nona-edizione-con-60-auto-storiche_2a023140-eb43-4796-8044-32a384253ceb.html",
+      "title": "Il 12 dicembre la 'Notte dei Lupi', la nona edizione con 60 auto storiche",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/il-12-dicembre-la-notte-dei-lupi-la-nona-edizione-con-60-auto-storiche_2a023140-eb43-4796-8044-32a384253ceb.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-latronico-una-regione-virtuosa-e-mai-commissariata_82cf54fa-43d1-4317-a900-4f667ddc1e4c.html",
+      "title": "Sanità: Latronico, una Regione virtuosa e mai commissariata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/sanita-latronico-una-regione-virtuosa-e-mai-commissariata_82cf54fa-43d1-4317-a900-4f667ddc1e4c.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/ss-18-a-maratea-il-tratto-sottofrana-percorribile-fino-al-22-febbraio_7084255e-6fa3-456d-94ac-72903a1b6ef4.html",
+      "title": "Ss 18: a Maratea il tratto 'sottofrana' percorribile fino al 22 febbraio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/ss-18-a-maratea-il-tratto-sottofrana-percorribile-fino-al-22-febbraio_7084255e-6fa3-456d-94ac-72903a1b6ef4.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/m5s-la-regione-effettui-controlli-sulle-emissioni-dellex-fenice_89271994-d65a-4c91-9f0f-51fa680f7d62.html",
+      "title": "M5S, la Regione effettui controlli sulle emissioni dell'ex Fenice",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/m5s-la-regione-effettui-controlli-sulle-emissioni-dellex-fenice_89271994-d65a-4c91-9f0f-51fa680f7d62.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/opposizione-bardi-riferisca-in-consiglio-sulla-situazione-economica-regionale_b1cff1cf-0d2c-49bf-a3a5-484011746b49.html",
+      "title": "Opposizione, Bardi riferisca in consiglio sulla situazione economica regionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/opposizione-bardi-riferisca-in-consiglio-sulla-situazione-economica-regionale_b1cff1cf-0d2c-49bf-a3a5-484011746b49.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/02/bardi-leconomia-sociale-una-delle-principali-direttrici-delleconomia-del-futuro_91769aeb-c0fa-4a03-95d9-8795fe156f1c.html",
+      "title": "Bardi, l'economia sociale una delle principali direttrici dell'economia del futuro",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/02/bardi-leconomia-sociale-una-delle-principali-direttrici-delleconomia-del-futuro_91769aeb-c0fa-4a03-95d9-8795fe156f1c.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/in-basilicata-un-progetto-di-formazione-orientamento-e-inserimento-per-i-detenuti_6bc4c219-8800-4576-bfee-2ef73b252111.html",
+      "title": "In Basilicata un progetto di formazione, orientamento e inserimento per i detenuti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/in-basilicata-un-progetto-di-formazione-orientamento-e-inserimento-per-i-detenuti_6bc4c219-8800-4576-bfee-2ef73b252111.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/interdittiva-antimafia-a-unazienda-del-materano-del-settore-ittico_2f0b35c5-d48f-4684-80d9-16210a09b9db.html",
+      "title": "Interdittiva antimafia a un'azienda del Materano del settore ittico",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/interdittiva-antimafia-a-unazienda-del-materano-del-settore-ittico_2f0b35c5-d48f-4684-80d9-16210a09b9db.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/violenza-di-genere-il-ricavato-del-concerto-note-di-donne-a-telefono-donna_f69989db-8d60-4f6f-861c-51e4b8aff934.html",
+      "title": "Violenza di genere: il ricavato del concerto 'Note di donne' a Telefono Donna",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/violenza-di-genere-il-ricavato-del-concerto-note-di-donne-a-telefono-donna_f69989db-8d60-4f6f-861c-51e4b8aff934.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/inaugurato-a-tinchi-di-pisticci-lospedale-di-comunita-con-15-posti-letto_8b99a59e-1a94-44f0-8b70-f41033339eb6.html",
+      "title": "Inaugurato a Tinchi di Pisticci l'Ospedale di Comunità con 15 posti letto",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/inaugurato-a-tinchi-di-pisticci-lospedale-di-comunita-con-15-posti-letto_8b99a59e-1a94-44f0-8b70-f41033339eb6.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/a-stigliano-il-7-dicembre-si-inaugura-il-nuovo-teatro-comunale_0d0b0743-7fdb-4bda-99ab-af3be7e264a9.html",
+      "title": "A Stigliano il 7 dicembre si inaugura il nuovo teatro comunale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/a-stigliano-il-7-dicembre-si-inaugura-il-nuovo-teatro-comunale_0d0b0743-7fdb-4bda-99ab-af3be7e264a9.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/a-vietri-di-potenza-trasporto-pubblico-gratuito-per-tutti-gli-studenti_cf5ae527-1fc6-46b5-84dd-2c16f6a055a5.html",
+      "title": "A Vietri di Potenza trasporto pubblico gratuito per tutti gli studenti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/a-vietri-di-potenza-trasporto-pubblico-gratuito-per-tutti-gli-studenti_cf5ae527-1fc6-46b5-84dd-2c16f6a055a5.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/lacorazza-pd-i-parlamentari-fdi-sostengano-quota-ires-per-la-basilicata_3ee2dfd7-5fe9-429e-ac5b-c42a71a1a3bd.html",
+      "title": "Lacorazza (Pd), i parlamentari FdI sostengano quota Ires per la Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/lacorazza-pd-i-parlamentari-fdi-sostengano-quota-ires-per-la-basilicata_3ee2dfd7-5fe9-429e-ac5b-c42a71a1a3bd.html",
+      "sent_at": "2026-12-03T12:35:50+00:00"
     }
   ],
   "last_digest": "2026-11-28"
