@@ -1,12 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/fondo-sanitario-assessore-basilicata-non-e-un-assalto-contabile_545b440e-455e-4347-b205-aa2550e97858.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/02/riattivata-la-chirurgia-senologica-a-matera-morea-un-giorno-imporante_2a1ebd11-dda4-424d-8154-93079db19ab6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/03/tgr-fairumore-prima-che-sia-tardi-la-violenza-di-genere-oltre-la-cronaca_76cdc8da-ad0a-4321-a1e0-2a74d4eab133.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/03/a-potenza-tenta-di-rubare-unauto-un-25enne-arrestato-dalla-polizia_f26b962e-7348-495f-adde-58b0210634c6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/03/nel-potentino-interdetti-due-imprenditori-gdf-sequestra-beni-per-16-milioni_a5fd9df7-4f36-4d70-a41a-d0ecbecb5bda.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/03/fantastico-medioevo-san-guglielmo-in-scena-mille-spettatori-in-basilicata_e6b7d5da-f47d-482f-9ac8-92907604afd1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/03/sanita-a-potenza-visite-gratuite-per-prevenire-rischi-metabolici-e-vascolari_3c671e2c-6729-4501-821b-46c60c0bfabe.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/03/consiglio-e-cultura-la-casa-dei-lucani-il-5-novembre-incontro-con-franco-gabrielli_6c9dbc3f-f3fd-46fb-b2ab-3fbdba75c9d0.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/03/coldiretti-basilicata-sul-reddito-agricolo-la-partita-e-ancora-aperta_78621377-2f16-4e35-a1f0-04138a762dab.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/03/dallirlanda-per-seguire-il-matera-la-passione-senza-confini-di-johnny-hegarty_e32f6129-6d33-4036-bad6-9440545df783.html",
@@ -499,7 +492,14 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/03/inaugurato-a-tinchi-di-pisticci-lospedale-di-comunita-con-15-posti-letto_8b99a59e-1a94-44f0-8b70-f41033339eb6.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/03/a-stigliano-il-7-dicembre-si-inaugura-il-nuovo-teatro-comunale_0d0b0743-7fdb-4bda-99ab-af3be7e264a9.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/03/a-vietri-di-potenza-trasporto-pubblico-gratuito-per-tutti-gli-studenti_cf5ae527-1fc6-46b5-84dd-2c16f6a055a5.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/03/lacorazza-pd-i-parlamentari-fdi-sostengano-quota-ires-per-la-basilicata_3ee2dfd7-5fe9-429e-ac5b-c42a71a1a3bd.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/lacorazza-pd-i-parlamentari-fdi-sostengano-quota-ires-per-la-basilicata_3ee2dfd7-5fe9-429e-ac5b-c42a71a1a3bd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/vizziello-bcc-prestazioni-ospedaliere-francamente-deludenti_863c451b-55e9-4ec0-9c21-08e60b316a27.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/polizia-si-e-insediato-a-potenza-il-nuovo-questore-casavola_5a399d3c-63c1-4a1f-aefa-b1e12905afad.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/presepe-vivente-nei-sassi-di-matera-ettore-bassi-sara-san-francesco_cfe89f39-4818-4042-99b1-a40d5237185b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/terminati-i-lavori-di-riqualificazioni-delle-due-stazioni-di-potenza-di-rfi_8f9b8266-55d9-4b28-84ea-df7740339c1a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/galella-fdi-una-carta-unica-per-gli-studenti-universitari_63c7476d-a395-4401-8c29-e67b2cb0f6e1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/pd-basilicata-un-no-della-destra-allires-sarebbe-uno-schiaffo-a-bardi_3863af28-7873-491c-bef4-0a5f61a0786c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/03/napoli-fdi-la-speranza-del-daraxonrasib-deve-arrivare-alle-persone_7b8d7cfe-2a9f-40de-a936-4efdd76abd58.html"
   ],
   "recent": [
     {
@@ -819,6 +819,48 @@
       "title": "Lacorazza (Pd), i parlamentari FdI sostengano quota Ires per la Basilicata",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/lacorazza-pd-i-parlamentari-fdi-sostengano-quota-ires-per-la-basilicata_3ee2dfd7-5fe9-429e-ac5b-c42a71a1a3bd.html",
       "sent_at": "2026-12-03T12:35:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/vizziello-bcc-prestazioni-ospedaliere-francamente-deludenti_863c451b-55e9-4ec0-9c21-08e60b316a27.html",
+      "title": "Vizziello (Bcc), prestazioni ospedaliere francamente deludenti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/vizziello-bcc-prestazioni-ospedaliere-francamente-deludenti_863c451b-55e9-4ec0-9c21-08e60b316a27.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/polizia-si-e-insediato-a-potenza-il-nuovo-questore-casavola_5a399d3c-63c1-4a1f-aefa-b1e12905afad.html",
+      "title": "Polizia, si è insediato a Potenza il nuovo questore Casavola",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/polizia-si-e-insediato-a-potenza-il-nuovo-questore-casavola_5a399d3c-63c1-4a1f-aefa-b1e12905afad.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/presepe-vivente-nei-sassi-di-matera-ettore-bassi-sara-san-francesco_cfe89f39-4818-4042-99b1-a40d5237185b.html",
+      "title": "Presepe vivente nei Sassi di Matera, Ettore Bassi sarà San Francesco",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/presepe-vivente-nei-sassi-di-matera-ettore-bassi-sara-san-francesco_cfe89f39-4818-4042-99b1-a40d5237185b.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/terminati-i-lavori-di-riqualificazioni-delle-due-stazioni-di-potenza-di-rfi_8f9b8266-55d9-4b28-84ea-df7740339c1a.html",
+      "title": "Terminati i lavori di riqualificazione delle due stazioni di Potenza di Rfi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/terminati-i-lavori-di-riqualificazioni-delle-due-stazioni-di-potenza-di-rfi_8f9b8266-55d9-4b28-84ea-df7740339c1a.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/galella-fdi-una-carta-unica-per-gli-studenti-universitari_63c7476d-a395-4401-8c29-e67b2cb0f6e1.html",
+      "title": "Galella (FdI), una carta unica per gli studenti universitari",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/galella-fdi-una-carta-unica-per-gli-studenti-universitari_63c7476d-a395-4401-8c29-e67b2cb0f6e1.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/pd-basilicata-un-no-della-destra-allires-sarebbe-uno-schiaffo-a-bardi_3863af28-7873-491c-bef4-0a5f61a0786c.html",
+      "title": "Pd Basilicata, un no della destra all'Ires sarebbe uno schiaffo a Bardi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/pd-basilicata-un-no-della-destra-allires-sarebbe-uno-schiaffo-a-bardi_3863af28-7873-491c-bef4-0a5f61a0786c.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/03/napoli-fdi-la-speranza-del-daraxonrasib-deve-arrivare-alle-persone_7b8d7cfe-2a9f-40de-a936-4efdd76abd58.html",
+      "title": "Napoli (FdI), la speranza del Daraxonrasib deve arrivare alle persone",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/03/napoli-fdi-la-speranza-del-daraxonrasib-deve-arrivare-alle-persone_7b8d7cfe-2a9f-40de-a936-4efdd76abd58.html",
+      "sent_at": "2026-12-04T08:10:17+00:00"
     }
   ],
   "last_digest": "2026-11-28"
