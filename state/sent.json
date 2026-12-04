@@ -1,7 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/ince-caiata-confermato-per-il-terzo-mandato-presidente-della-commissione-economica_1272a289-7265-41ae-bc52-a98cfee88a50.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/astronomia-liuzzi-gli-altri-pianeti-ci-aiutano-a-capire-la-terra_386962eb-b45b-44a0-b26c-e230ae1fbac0.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/chirurgia-senologica-a-matera-vizziello-no-a-populismi-e-strumentalizzazioni_9ae24fb4-cb75-4d0e-a06e-bf0a152662d1.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/latronico-delibera-di-giunta-indispensabile-per-aggiornare-i-lea_dd89b45c-514c-4e3f-a0ee-da9e14f3ab7d.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/bochicchio-al-sud-trasformare-gli-investimenti-in-occupazione-stabile_29de2ee9-701b-4612-94c0-baa7b5bfd6ee.html",
@@ -499,7 +497,9 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/04/commissione-regionale-dei-lucani-nel-mondo-ok-al-piano-annuale-e-al-triennale_02c18ce5-c741-4291-8a7e-cd89f4da14ca.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/04/a-potenza-lalbero-della-legalita-e-della-memoria-con-i-messaggi-dei-bambini_aeaa3eb5-3cae-4f48-ba71-aa89b003e542.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/04/m5s-secondo-il-governo-il-punto-nascita-di-melfi-puo-restare-aperto_24cf07a1-d15f-4195-9f1c-d76d9e44c7de.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/04/trasporti-lacorazza-utilizzare-gli-scuolabus-anche-per-fini-sociali_d1f7f88f-1470-4450-bef9-0af376e7025b.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/04/trasporti-lacorazza-utilizzare-gli-scuolabus-anche-per-fini-sociali_d1f7f88f-1470-4450-bef9-0af376e7025b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/04/coldiretti-basilicata-il-ponte-dellimmacolata-favorevole-per-gli-agriturismi-lucani_868b0853-e111-46d0-b374-86144c8ed865.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/04/il-presepe-di-luce-tra-le-dolomiti-lucane-di-castelmezzano-dal-13-dicembre_e5b9c0ad-0d0d-47e8-9c7d-f52beefda3b1.html"
   ],
   "recent": [
     {
@@ -789,6 +789,18 @@
       "title": "Trasporti: Lacorazza, utilizzare gli scuolabus anche per fini sociali",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/04/trasporti-lacorazza-utilizzare-gli-scuolabus-anche-per-fini-sociali_d1f7f88f-1470-4450-bef9-0af376e7025b.html",
       "sent_at": "2026-12-04T16:59:52+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/04/coldiretti-basilicata-il-ponte-dellimmacolata-favorevole-per-gli-agriturismi-lucani_868b0853-e111-46d0-b374-86144c8ed865.html",
+      "title": "Coldiretti Basilicata, il Ponte dell'Immacolata favorevole per gli agriturismi lucani",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/04/coldiretti-basilicata-il-ponte-dellimmacolata-favorevole-per-gli-agriturismi-lucani_868b0853-e111-46d0-b374-86144c8ed865.html",
+      "sent_at": "2026-12-04T23:47:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/04/il-presepe-di-luce-tra-le-dolomiti-lucane-di-castelmezzano-dal-13-dicembre_e5b9c0ad-0d0d-47e8-9c7d-f52beefda3b1.html",
+      "title": "Il 'Presepe di luce' tra le Dolomiti Lucane di Castelmezzano dal 13 dicembre",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/04/il-presepe-di-luce-tra-le-dolomiti-lucane-di-castelmezzano-dal-13-dicembre_e5b9c0ad-0d0d-47e8-9c7d-f52beefda3b1.html",
+      "sent_at": "2026-12-04T23:47:08+00:00"
     }
   ],
   "last_digest": "2026-11-28"
