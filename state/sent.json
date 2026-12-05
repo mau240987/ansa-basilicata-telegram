@@ -1,9 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/cicala-dalla-programmazione-ue-strumenti-importanti-per-il-futuro-dellagricoltura_2bfb9510-e0f0-4f17-acda-132824fb4172.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/a-matera-lultimo-dei-fratelli-niglio-tramanda-larte-del-cuccu_ee8b17c3-c3ba-42a0-9160-8f342c0baef6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/irccs-crob-di-rionero-istituita-la-medicina-nucleare-a-direzione-universitaria_60fb3886-81db-47fb-be93-f7f8abec83f0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/cicala-con-coltivaitalia-opportunita-per-le-filiere-lucane_8c4888c9-fafc-49c2-a98e-651b981e1525.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/dl-prezzo-carburanti-amendola-pd-dal-governo-ennesimo-schiaffo-alla-basilicata_16e59ff5-03dc-43b2-ac9b-587579202497.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/matera-sport-film-festival-tre-giorni-di-cinema-con-uno-sguardo_245cff43-df88-4cd9-8e1d-ad570b52f267.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/mattia-fdi-grazie-al-governo-con-coltivaitalia-oltre-un-miliardo-per-lagricoltura_184e6223-6538-4233-8d76-de898ddd1387.html",
@@ -499,7 +495,11 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/05/cifarelli-lunibas-sia-uninfrastruttura-strategica-per-lo-sviluppo-regionale_3bab0c0c-9824-4f82-9011-2c65d5076427.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/05/acquedotto-lucano-cavallo-cisl-il-controllo-resti-pubblico_c56859e4-7310-45c7-a879-ec21607e9ea7.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/05/rutigliano-conta-piu-cio-che-erediti-di-cio-per-cui-lavori_0edc8e1b-472b-4caa-a768-ea357882f385.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/05/forestazione-bardi-stipendi-pagati-a-tutti-i-lavoratori_b0c7684f-625a-4db0-8d84-cb35c8cb6757.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/05/forestazione-bardi-stipendi-pagati-a-tutti-i-lavoratori_b0c7684f-625a-4db0-8d84-cb35c8cb6757.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/05/caro-materiali-mit-al-lavoro-per-la-prosecuzione-delle-opere-pubbliche-in-basilicata_69fb6b95-13cd-41cb-9f4d-d09e96652b50.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/05/pnrr-chiorazzo-garantire-servizi-sanitari-e-pienamente-funzionanti_9696cf84-c648-41ab-a410-8719003a404d.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/05/lega-lassessore-lucano-pepe-nel-coordinamento-nazionale-degli-amministratori_531c43b6-e61f-417e-b36b-dc0c9dce4ef8.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/05/basilicata-lacorazza-valorizzare-i-mezzi-comunali-per-la-mobilita-nelle-aree-interne_8867f08b-d985-42b5-b65e-e37e5e719d7d.html"
   ],
   "recent": [
     {
@@ -669,7 +669,31 @@
       "title": "Forestazione: Bardi, stipendi pagati a tutti i lavoratori",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/05/forestazione-bardi-stipendi-pagati-a-tutti-i-lavoratori_b0c7684f-625a-4db0-8d84-cb35c8cb6757.html",
       "sent_at": "2026-12-05T15:36:50+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/05/caro-materiali-mit-al-lavoro-per-la-prosecuzione-delle-opere-pubbliche-in-basilicata_69fb6b95-13cd-41cb-9f4d-d09e96652b50.html",
+      "title": "Caro materiali: Mit, al lavoro per la prosecuzione delle opere pubbliche in Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/05/caro-materiali-mit-al-lavoro-per-la-prosecuzione-delle-opere-pubbliche-in-basilicata_69fb6b95-13cd-41cb-9f4d-d09e96652b50.html",
+      "sent_at": "2026-12-05T22:28:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/05/pnrr-chiorazzo-garantire-servizi-sanitari-e-pienamente-funzionanti_9696cf84-c648-41ab-a410-8719003a404d.html",
+      "title": "Pnrr: Chiorazzo, garantire servizi sanitari e pienamente funzionanti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/05/pnrr-chiorazzo-garantire-servizi-sanitari-e-pienamente-funzionanti_9696cf84-c648-41ab-a410-8719003a404d.html",
+      "sent_at": "2026-12-05T22:28:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/05/lega-lassessore-lucano-pepe-nel-coordinamento-nazionale-degli-amministratori_531c43b6-e61f-417e-b36b-dc0c9dce4ef8.html",
+      "title": "Lega: l'assessore lucano Pepe nel coordinamento nazionale degli amministratori",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/05/lega-lassessore-lucano-pepe-nel-coordinamento-nazionale-degli-amministratori_531c43b6-e61f-417e-b36b-dc0c9dce4ef8.html",
+      "sent_at": "2026-12-05T22:28:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/05/basilicata-lacorazza-valorizzare-i-mezzi-comunali-per-la-mobilita-nelle-aree-interne_8867f08b-d985-42b5-b65e-e37e5e719d7d.html",
+      "title": "Basilicata: Lacorazza, valorizzare i mezzi comunali per la mobilità nelle aree interne",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/05/basilicata-lacorazza-valorizzare-i-mezzi-comunali-per-la-mobilita-nelle-aree-interne_8867f08b-d985-42b5-b65e-e37e5e719d7d.html",
+      "sent_at": "2026-12-05T22:28:27+00:00"
     }
   ],
-  "last_digest": "2026-11-28"
+  "last_digest": "2026-12-05"
 }
