@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/prostituzione-a-rionero-in-vulture-sequestrati-225mila-euro-in-contanti_27097bf9-0615-42d3-b6a5-743e395e45e6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/ripristino-della-diga-del-rendina-via-libera-alla-gara-dappalto_b8e5eba3-5e0b-4bbd-8af6-eb3797a9261a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/radici-e-futuro-a-potenza-lunpli-basilicata-celebra-i-suoi-primi-40-anni_69719cf1-9272-45bd-9b38-d00da7beb898.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/il-dg-ramunno-dalla-giunta-regionale-lucana-concreto-sostegno-allarpab_f23894a9-07a5-4623-b598-9a2f9d2ebd9e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/polese-leconomia-circolare-trasformi-i-rifiuti-in-risorse-e-opportunita_c1c596d1-c2cb-4640-a5e3-8575124a97bd.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/carta-dedicata-a-te-galella-sostegno-reale-alle-famiglie-e-ai-negozi-di-vicinato_d434d899-2fa1-40bf-9aa7-3e10625c81c3.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/a-60-anni-dallalluvione-di-firenze-il-ricordo-di-dangelo-una-visione-terribile_fb4c9013-8bbf-404f-bdde-a30a5a8973ea.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/candidato-alla-segreteria-provinciale-del-pd-potenza-cambiate-le-regole-in-corsa_d4d756da-442c-4e4d-86ba-b14a46020aaa.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/arcigay-basilicata-plaude-al-comune-di-montemilone-un-modello-per-gli-altri-comuni_2dac7e42-44f2-42bc-a144-80df62c1b19c.html",
@@ -499,7 +493,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/05/basilicata-lacorazza-valorizzare-i-mezzi-comunali-per-la-mobilita-nelle-aree-interne_8867f08b-d985-42b5-b65e-e37e5e719d7d.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/06/sogna-insisti-e-resisti-in-uscita-il-libro-autobiografico-di-domenico-acerenza_5dd63db0-9693-4b2f-9bd8-5dde59ec749c.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/06/da-motherland-a-caravaggio-la-cultura-racconta-la-basilicata_33a16c12-2728-4e25-bed4-74db22e98ed7.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cifarelli-e-bochicchio-non-ce-piu-tempo-per-indugiare_ab718e19-f496-43c0-9a6f-7838658b0302.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/galella-fdi-non-si-vede-ancora-neanche-lombra-della-piscina-olimpionica_440f5044-5609-4d93-ba0c-6ff07acfa230.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/termovalorizzatore-a-ginosa-montescaglioso-al-fianco-del-comune-nei-ricorsi_88769e8c-1828-4eb6-893e-968e43138ccd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/lasciano-carriere-avviate-per-larte-tre-amiche-ripartono-da-matera_3cc36695-c9ba-4e88-8800-5eb3153a6556.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/la-regione-basilicata-conferma-per-il-2027-il-frecciarossa-salerno-potenza-taranto_5adfae3e-bd7a-42c6-8b6c-fd45b8abb984.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/latronico-nel-cuore-della-cristianita-lidentita-piu-autentica-della-basilicata_cdf383ac-5c61-42e3-b521-f68d6d11979b.html"
   ],
   "recent": [
     {
@@ -591,6 +591,42 @@
       "title": "Pittella, la memoria culturale apre nuove visioni sul futuro",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
       "sent_at": "2026-12-07T02:15:28+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cifarelli-e-bochicchio-non-ce-piu-tempo-per-indugiare_ab718e19-f496-43c0-9a6f-7838658b0302.html",
+      "title": "Statale Matera-Ferrandina: Cifarelli e Bochicchio, non c'è più tempo per indugiare",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cifarelli-e-bochicchio-non-ce-piu-tempo-per-indugiare_ab718e19-f496-43c0-9a6f-7838658b0302.html",
+      "sent_at": "2026-12-07T11:54:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/galella-fdi-non-si-vede-ancora-neanche-lombra-della-piscina-olimpionica_440f5044-5609-4d93-ba0c-6ff07acfa230.html",
+      "title": "Galella (FdI), non si vede ancora neanche l'ombra della piscina olimpionica a Potenza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/galella-fdi-non-si-vede-ancora-neanche-lombra-della-piscina-olimpionica_440f5044-5609-4d93-ba0c-6ff07acfa230.html",
+      "sent_at": "2026-12-07T11:54:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/termovalorizzatore-a-ginosa-montescaglioso-al-fianco-del-comune-nei-ricorsi_88769e8c-1828-4eb6-893e-968e43138ccd.html",
+      "title": "Termovalorizzatore a Ginosa, Montescaglioso al fianco del Comune nei ricorsi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/termovalorizzatore-a-ginosa-montescaglioso-al-fianco-del-comune-nei-ricorsi_88769e8c-1828-4eb6-893e-968e43138ccd.html",
+      "sent_at": "2026-12-07T11:54:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/lasciano-carriere-avviate-per-larte-tre-amiche-ripartono-da-matera_3cc36695-c9ba-4e88-8800-5eb3153a6556.html",
+      "title": "Lasciano carriere avviate per l'arte, tre amiche ripartono da Matera",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/lasciano-carriere-avviate-per-larte-tre-amiche-ripartono-da-matera_3cc36695-c9ba-4e88-8800-5eb3153a6556.html",
+      "sent_at": "2026-12-07T11:54:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/la-regione-basilicata-conferma-per-il-2027-il-frecciarossa-salerno-potenza-taranto_5adfae3e-bd7a-42c6-8b6c-fd45b8abb984.html",
+      "title": "La Regione Basilicata conferma per il 2027 il Frecciarossa Salerno-Potenza-Taranto",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/la-regione-basilicata-conferma-per-il-2027-il-frecciarossa-salerno-potenza-taranto_5adfae3e-bd7a-42c6-8b6c-fd45b8abb984.html",
+      "sent_at": "2026-12-07T11:54:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/latronico-nel-cuore-della-cristianita-lidentita-piu-autentica-della-basilicata_cdf383ac-5c61-42e3-b521-f68d6d11979b.html",
+      "title": "Latronico, nel cuore della cristianità l'identità più autentica della Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/latronico-nel-cuore-della-cristianita-lidentita-piu-autentica-della-basilicata_cdf383ac-5c61-42e3-b521-f68d6d11979b.html",
+      "sent_at": "2026-12-07T11:54:27+00:00"
     }
   ],
   "last_digest": "2026-12-06"
