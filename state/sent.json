@@ -1,6 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/04/mattia-fdi-grazie-al-governo-con-coltivaitalia-oltre-un-miliardo-per-lagricoltura_184e6223-6538-4233-8d76-de898ddd1387.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/prostituzione-a-rionero-in-vulture-sequestrati-225mila-euro-in-contanti_27097bf9-0615-42d3-b6a5-743e395e45e6.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/ripristino-della-diga-del-rendina-via-libera-alla-gara-dappalto_b8e5eba3-5e0b-4bbd-8af6-eb3797a9261a.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/04/radici-e-futuro-a-potenza-lunpli-basilicata-celebra-i-suoi-primi-40-anni_69719cf1-9272-45bd-9b38-d00da7beb898.html",
@@ -499,21 +498,10 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/05/lega-lassessore-lucano-pepe-nel-coordinamento-nazionale-degli-amministratori_531c43b6-e61f-417e-b36b-dc0c9dce4ef8.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/05/basilicata-lacorazza-valorizzare-i-mezzi-comunali-per-la-mobilita-nelle-aree-interne_8867f08b-d985-42b5-b65e-e37e5e719d7d.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/06/sogna-insisti-e-resisti-in-uscita-il-libro-autobiografico-di-domenico-acerenza_5dd63db0-9693-4b2f-9bd8-5dde59ec749c.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/06/da-motherland-a-caravaggio-la-cultura-racconta-la-basilicata_33a16c12-2728-4e25-bed4-74db22e98ed7.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/06/da-motherland-a-caravaggio-la-cultura-racconta-la-basilicata_33a16c12-2728-4e25-bed4-74db22e98ed7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/04/coldiretti-basilicata-il-ponte-dellimmacolata-favorevole-per-gli-agriturismi-lucani_868b0853-e111-46d0-b374-86144c8ed865.html",
-      "title": "Coldiretti Basilicata, il Ponte dell'Immacolata favorevole per gli agriturismi lucani",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/04/coldiretti-basilicata-il-ponte-dellimmacolata-favorevole-per-gli-agriturismi-lucani_868b0853-e111-46d0-b374-86144c8ed865.html",
-      "sent_at": "2026-12-04T23:47:08+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/04/il-presepe-di-luce-tra-le-dolomiti-lucane-di-castelmezzano-dal-13-dicembre_e5b9c0ad-0d0d-47e8-9c7d-f52beefda3b1.html",
-      "title": "Il 'Presepe di luce' tra le Dolomiti Lucane di Castelmezzano dal 13 dicembre",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/04/il-presepe-di-luce-tra-le-dolomiti-lucane-di-castelmezzano-dal-13-dicembre_e5b9c0ad-0d0d-47e8-9c7d-f52beefda3b1.html",
-      "sent_at": "2026-12-04T23:47:08+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/05/punto-nascita-di-melfi-latronico-la-regione-non-dispone-di-unautonomia-illimitata_f55402ba-a0ad-4a48-a3ee-ba5ce544b404.html",
       "title": "Punto nascita di Melfi: Latronico, la Regione non dispone di un'autonomia illimitata",
@@ -597,6 +585,12 @@
       "title": "Da Motherland a Caravaggio, la cultura racconta la Basilicata",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/06/da-motherland-a-caravaggio-la-cultura-racconta-la-basilicata_33a16c12-2728-4e25-bed4-74db22e98ed7.html",
       "sent_at": "2026-12-06T20:48:42+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
+      "title": "Pittella, la memoria culturale apre nuove visioni sul futuro",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
+      "sent_at": "2026-12-07T02:15:28+00:00"
     }
   ],
   "last_digest": "2026-12-06"
