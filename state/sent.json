@@ -1,8 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/alimentare-la-strazzata-di-avigliano-diventa-presidio-slow-food_d37f88d2-528e-4444-884b-521c7c5c1082.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/torna-il-matera-film-festival-edizione-2026-con-ferretti-amelio-e-smutniak_c1e657b2-a725-4008-b288-8fad49ae24a4.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/sanita-in-basilicata-via-libera-ai-contratti-per-le-scuole-di-specializzazione_9a3d49d9-7b01-4abc-be4e-b84b5af5e5f2.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/bankitalia-cgil-basilicata-la-lettura-di-bardi-e-parziale-e-da-campagna-elettorale_cec46039-bead-4901-bf23-448d6c23a023.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/bankitalia-uil-basilicata-cresce-loccupazione-ma-il-lavoro-stabile-resta-debole_eb079b0c-dab0-4adc-a9c2-cd992ea3dfd9.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/bankitalia-dalema-buoni-i-segnali-di-tenuta-ma-serve-una-nuova-politica-industriale_d7b33cc5-8b4c-44c0-9116-c6dc6a6ecbac.html",
@@ -499,21 +496,12 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/08/lacorazza-occorre-trasparenza-sulla-diga-di-marsico-nuovo_c201edce-4739-4322-9315-53bf852eaaf2.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/08/coldiretti-anche-dirigenti-e-giovani-agricoltori-lucani-in-piazza-a-bruxelles_a3274647-da95-45ea-8011-fcad073f8964.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/08/uil-superare-una-concezione-della-fiscalita-locale-legata-esclusivamente-al-gettito_6a276294-45e0-4791-b8ee-d04287d5cc3b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/coppa-italia-di-serie-c-savoia-sconfitto-ai-rigori-il-potenza-in-semifinale_63418f1f-6944-4f3b-905f-77520d75f63e.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/caiata-fdi-la-nuova-autonomia-strategica-per-difendersi-nella-guerra-dei_8c724fc7-368f-4341-8251-23d2f63dddc9.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/piu-libri-piu-liberi-dalla-basilicata-una-riflessione-su-anima-e-corpo_93b4ce90-b653-4c76-a56b-6ac6cf6189d9.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/06/sogna-insisti-e-resisti-in-uscita-il-libro-autobiografico-di-domenico-acerenza_5dd63db0-9693-4b2f-9bd8-5dde59ec749c.html",
-      "title": "'Sogna, insisti e resisti', in uscita il libro autobiografico di Domenico Acerenza",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/06/sogna-insisti-e-resisti-in-uscita-il-libro-autobiografico-di-domenico-acerenza_5dd63db0-9693-4b2f-9bd8-5dde59ec749c.html",
-      "sent_at": "2026-12-06T20:48:42+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/06/da-motherland-a-caravaggio-la-cultura-racconta-la-basilicata_33a16c12-2728-4e25-bed4-74db22e98ed7.html",
-      "title": "Da Motherland a Caravaggio, la cultura racconta la Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/06/da-motherland-a-caravaggio-la-cultura-racconta-la-basilicata_33a16c12-2728-4e25-bed4-74db22e98ed7.html",
-      "sent_at": "2026-12-06T20:48:42+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
       "title": "Pittella, la memoria culturale apre nuove visioni sul futuro",
@@ -645,6 +633,24 @@
       "title": "Un secolo di Avigliano Calcio, l'intera comunità celebra il Centenario",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html",
       "sent_at": "2026-12-08T12:07:32+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/coppa-italia-di-serie-c-savoia-sconfitto-ai-rigori-il-potenza-in-semifinale_63418f1f-6944-4f3b-905f-77520d75f63e.html",
+      "title": "Coppa Italia di serie C: Savoia sconfitto ai rigori, il Potenza in semifinale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/coppa-italia-di-serie-c-savoia-sconfitto-ai-rigori-il-potenza-in-semifinale_63418f1f-6944-4f3b-905f-77520d75f63e.html",
+      "sent_at": "2026-12-08T23:32:05+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/caiata-fdi-la-nuova-autonomia-strategica-per-difendersi-nella-guerra-dei_8c724fc7-368f-4341-8251-23d2f63dddc9.html",
+      "title": "Caiata (Fdi), la nuova autonomia strategica per difendersi nella guerra dei mondi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/caiata-fdi-la-nuova-autonomia-strategica-per-difendersi-nella-guerra-dei_8c724fc7-368f-4341-8251-23d2f63dddc9.html",
+      "sent_at": "2026-12-08T23:32:05+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/piu-libri-piu-liberi-dalla-basilicata-una-riflessione-su-anima-e-corpo_93b4ce90-b653-4c76-a56b-6ac6cf6189d9.html",
+      "title": "Più libri più liberi: dalla Basilicata una riflessione su anima e corpo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/piu-libri-piu-liberi-dalla-basilicata-una-riflessione-su-anima-e-corpo_93b4ce90-b653-4c76-a56b-6ac6cf6189d9.html",
+      "sent_at": "2026-12-08T23:32:05+00:00"
     }
   ],
   "last_digest": "2026-12-06"
