@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/bardi-bankitalia-traccia-un-quadro-di-ripresa-e-resilienza-per-la-basilicata_9066a3a2-f984-43a8-a8bc-48858930918d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/energia-bochicchio-roma-ignora-potenza_c349fd93-4889-49cf-8cbb-a0730483b076.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/infrastrutture-tataranno-lega-oltre-due-miliardi-per-opere-in-basilicata_191b6f78-c307-4299-a80a-ce430fa00174.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/energia-aliandro-serve-unazione-istituzionale-sinergica-per-la-basilicata_c3acfe61-e027-4a21-bc98-35426672a177.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/a-pescopagano-il-7-novembre-un-convegno-su-riabilitazione-e-personalizzazione-cure_8f1eb14c-cda8-421b-8f04-272578bc4677.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/giovani-la-basilicata-ha-senso-la-strategia-di-lacorazza-per-le-nuove-generazioni_06a534fc-7aed-4d30-bc15-caf1d1f5fd18.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/alimentare-la-strazzata-di-avigliano-diventa-presidio-slow-food_d37f88d2-528e-4444-884b-521c7c5c1082.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/torna-il-matera-film-festival-edizione-2026-con-ferretti-amelio-e-smutniak_c1e657b2-a725-4008-b288-8fad49ae24a4.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/sanita-in-basilicata-via-libera-ai-contratti-per-le-scuole-di-specializzazione_9a3d49d9-7b01-4abc-be4e-b84b5af5e5f2.html",
@@ -499,7 +493,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cgil-e-una-mulattiera-inadeguata_74319d2b-fe02-45a2-b9c9-3d5b6bf98403.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/07/latronico-a-piu-libri-piu-liberi-cultura-e-cura-vanno-a-braccetto_81c63aa8-1361-44bc-ae4a-7d3f98ac3f70.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/07/bardi-cessata-la-porcedura-di-sospensione-per-il-programma-basilicata-fesr-fse_b18e3ac6-4181-4f82-aaf7-ae187ea1fd0b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/07/fondi-europei-centrosinistra-sconcertati-dal-tono-trionfalistico-di-bardi_d0c0215d-f079-495a-a922-328b04a86d60.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/07/fondi-europei-centrosinistra-sconcertati-dal-tono-trionfalistico-di-bardi_d0c0215d-f079-495a-a922-328b04a86d60.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/cupparo-lalbero-del-pollino-e-il-presepe-simboli-dei-valori-del-natale_35bcd374-f0c3-4560-b22b-bdadd6b430e9.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/festa-della-bruna-sei-bozzetti-per-la-realizzazione-del-carro-trionfale_45f8c13a-87dc-40a5-8937-fed3318527b7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/lacorazza-occorre-trasparenza-sulla-diga-di-marsico-nuovo_c201edce-4739-4322-9315-53bf852eaaf2.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/coldiretti-anche-dirigenti-e-giovani-agricoltori-lucani-in-piazza-a-bruxelles_a3274647-da95-45ea-8011-fcad073f8964.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/uil-superare-una-concezione-della-fiscalita-locale-legata-esclusivamente-al-gettito_6a276294-45e0-4791-b8ee-d04287d5cc3b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html"
   ],
   "recent": [
     {
@@ -609,6 +609,42 @@
       "title": "Fondi europei: centrosinistra, sconcertati dal tono trionfalistico di Bardi",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/fondi-europei-centrosinistra-sconcertati-dal-tono-trionfalistico-di-bardi_d0c0215d-f079-495a-a922-328b04a86d60.html",
       "sent_at": "2026-12-08T01:17:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/cupparo-lalbero-del-pollino-e-il-presepe-simboli-dei-valori-del-natale_35bcd374-f0c3-4560-b22b-bdadd6b430e9.html",
+      "title": "Cupparo 'l'albero del Pollino e il presepe, simboli dei valori del Natale'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/cupparo-lalbero-del-pollino-e-il-presepe-simboli-dei-valori-del-natale_35bcd374-f0c3-4560-b22b-bdadd6b430e9.html",
+      "sent_at": "2026-12-08T12:07:32+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/festa-della-bruna-sei-bozzetti-per-la-realizzazione-del-carro-trionfale_45f8c13a-87dc-40a5-8937-fed3318527b7.html",
+      "title": "Festa della Bruna: sei bozzetti per la realizzazione del Carro trionfale 2027",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/festa-della-bruna-sei-bozzetti-per-la-realizzazione-del-carro-trionfale_45f8c13a-87dc-40a5-8937-fed3318527b7.html",
+      "sent_at": "2026-12-08T12:07:32+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/lacorazza-occorre-trasparenza-sulla-diga-di-marsico-nuovo_c201edce-4739-4322-9315-53bf852eaaf2.html",
+      "title": "Lacorazza, occorre trasparenza sulla Diga di Marsico Nuovo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/lacorazza-occorre-trasparenza-sulla-diga-di-marsico-nuovo_c201edce-4739-4322-9315-53bf852eaaf2.html",
+      "sent_at": "2026-12-08T12:07:32+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/coldiretti-anche-dirigenti-e-giovani-agricoltori-lucani-in-piazza-a-bruxelles_a3274647-da95-45ea-8011-fcad073f8964.html",
+      "title": "Coldiretti, anche dirigenti e giovani agricoltori lucani in piazza a Bruxelles",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/coldiretti-anche-dirigenti-e-giovani-agricoltori-lucani-in-piazza-a-bruxelles_a3274647-da95-45ea-8011-fcad073f8964.html",
+      "sent_at": "2026-12-08T12:07:32+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/uil-superare-una-concezione-della-fiscalita-locale-legata-esclusivamente-al-gettito_6a276294-45e0-4791-b8ee-d04287d5cc3b.html",
+      "title": "Uil, superare una concezione della fiscalità locale legata esclusivamente al gettito",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/uil-superare-una-concezione-della-fiscalita-locale-legata-esclusivamente-al-gettito_6a276294-45e0-4791-b8ee-d04287d5cc3b.html",
+      "sent_at": "2026-12-08T12:07:32+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html",
+      "title": "Un secolo di Avigliano Calcio, l'intera comunità celebra il Centenario",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html",
+      "sent_at": "2026-12-08T12:07:32+00:00"
     }
   ],
   "last_digest": "2026-12-06"
