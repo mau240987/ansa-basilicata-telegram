@@ -1,7 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/bankitalia-cgil-basilicata-la-lettura-di-bardi-e-parziale-e-da-campagna-elettorale_cec46039-bead-4901-bf23-448d6c23a023.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/05/bankitalia-uil-basilicata-cresce-loccupazione-ma-il-lavoro-stabile-resta-debole_eb079b0c-dab0-4adc-a9c2-cd992ea3dfd9.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/bankitalia-dalema-buoni-i-segnali-di-tenuta-ma-serve-una-nuova-politica-industriale_d7b33cc5-8b4c-44c0-9116-c6dc6a6ecbac.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/05/mense-e-trasporto-scolastico-a-potenza-m5s-la-regione-intervenga-subito_5f1cabdf-5df8-499a-81d3-58fcb660ef4c.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/06/bankitalia-cisl-nel-sistema-basilicata-convivono-aspetti-positivi-e-criticita_d761c3d8-0e25-458e-aad9-fb7551ff067a.html",
@@ -499,15 +497,11 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/08/un-secolo-di-avigliano-calcio-lintera-comunita-celebra-il-centenario_8e8dc1d4-76c2-4128-8053-f6ae1b34eb6f.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/08/coppa-italia-di-serie-c-savoia-sconfitto-ai-rigori-il-potenza-in-semifinale_63418f1f-6944-4f3b-905f-77520d75f63e.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/08/caiata-fdi-la-nuova-autonomia-strategica-per-difendersi-nella-guerra-dei_8c724fc7-368f-4341-8251-23d2f63dddc9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/08/piu-libri-piu-liberi-dalla-basilicata-una-riflessione-su-anima-e-corpo_93b4ce90-b653-4c76-a56b-6ac6cf6189d9.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/08/piu-libri-piu-liberi-dalla-basilicata-una-riflessione-su-anima-e-corpo_93b4ce90-b653-4c76-a56b-6ac6cf6189d9.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/09/un-clan-mafioso-nato-nel-carcere-di-matera-19-arresti_69d26ffd-2f2c-47b9-8895-4155170dba60.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/09/piu-libri-piu-liberi-chiusa-la-cinque-giorni-del-consiglio-regionale_fe638973-b4f7-4b24-81b1-1eaa9d7ea599.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
-      "title": "Pittella, la memoria culturale apre nuove visioni sul futuro",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/06/pittella-la-memoria-culturale-apre-nuove-visioni-sul-futuro_4405b376-53ac-45d4-8039-93f4b40ad521.html",
-      "sent_at": "2026-12-07T02:15:28+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cifarelli-e-bochicchio-non-ce-piu-tempo-per-indugiare_ab718e19-f496-43c0-9a6f-7838658b0302.html",
       "title": "Statale Matera-Ferrandina: Cifarelli e Bochicchio, non c'è più tempo per indugiare",
@@ -651,6 +645,18 @@
       "title": "Più libri più liberi: dalla Basilicata una riflessione su anima e corpo",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/08/piu-libri-piu-liberi-dalla-basilicata-una-riflessione-su-anima-e-corpo_93b4ce90-b653-4c76-a56b-6ac6cf6189d9.html",
       "sent_at": "2026-12-08T23:32:05+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/09/un-clan-mafioso-nato-nel-carcere-di-matera-19-arresti_69d26ffd-2f2c-47b9-8895-4155170dba60.html",
+      "title": "Un clan mafioso nato nel carcere di Matera, 19 arresti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/09/un-clan-mafioso-nato-nel-carcere-di-matera-19-arresti_69d26ffd-2f2c-47b9-8895-4155170dba60.html",
+      "sent_at": "2026-12-09T07:57:26+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/09/piu-libri-piu-liberi-chiusa-la-cinque-giorni-del-consiglio-regionale_fe638973-b4f7-4b24-81b1-1eaa9d7ea599.html",
+      "title": "Più Libri più liberi: chiusa la cinque giorni del Consiglio regionale della Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/09/piu-libri-piu-liberi-chiusa-la-cinque-giorni-del-consiglio-regionale_fe638973-b4f7-4b24-81b1-1eaa9d7ea599.html",
+      "sent_at": "2026-12-09T07:57:26+00:00"
     }
   ],
   "last_digest": "2026-12-06"
