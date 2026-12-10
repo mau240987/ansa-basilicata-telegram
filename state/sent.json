@@ -1,15 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/ambiente-mattia-fdi-puntare-sulla-prevenzione-per-difendere-il-territorio_72860b35-844c-4511-a086-63884e0f3ad9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/morto-de-lillo-il-cordoglio-dellordine-dei-giornalisti-della-basilicata_c9778ffa-3efd-4c68-b7f9-d6e59f58ce1d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/galella-fdi-potenza-vittima-di-approssimazione-si-dimettano-sindaco-e-assessore_52a9e70a-4569-475d-922f-05eb1df651bb.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/roots-in-da-domani-il-pre-tour-in-basilicata-per-buyer-e-giornalisti-internazionali_c4367d90-2d86-4a6b-a5c7-1b3cfd770d36.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/forestazione-cicala-a-bardi-individuare-35-milioni-per-gli-stipendi-di-ottobre_6b24540f-b42c-431e-9a8b-a4367cd0566e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/bankitalia-fazzari-in-basilicata-cresce-loccupazione-femminile_d51d8321-341c-4c52-a1af-f6fe48086161.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/il-sindaco-di-matera-la-giunta-e-pienamente-in-carica-e-operativa_82b09911-90da-44dc-9819-f244383452dc.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/bardi-antonio-gerardi-porta-in-alto-il-nome-della-basilicata_ee18db7e-6127-458d-9569-9f1ad5917b90.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/carabinieri-presentato-a-potenza-e-matera-il-calendario-storico-2027_22dfde6e-4874-4f33-99a7-56efcf1387ef.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/06/anas-dal-9-novembre-sara-attivato-il-bypass-per-il-viadotto-petruzzella-i_9581b28d-9add-4284-8d0c-ded7d1012e29.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/06/ansa-box-a-potenza-chiude-il-ponte-musmeci-gioiello-del-900_aec2977d-4ae9-4c38-90e6-88aa13c99302.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/07/con-lauto-finisce-in-un-canale-e-muore-nel-cosentino_a88b9f47-efe0-4b33-9cb0-33f951429805.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/07/in-basilicata-650-mila-euro-per-linserimento-occupazionale-di-cittadini-extra-ue_89c872de-7615-4ecc-8d90-eeffeb568dcd.html",
@@ -499,63 +489,19 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/09/stellantis-marelli-cupparo-percorso-in-tempi-rapidi_7bfd8fe4-47e4-49d7-a474-2ebaab474f8d.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/09/agrifood-le-eccellenze-agroalimentari-protagoniste-a-scanzano-jonico_bf361ddc-30ca-4733-9269-7e26016da824.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/09/stellantis-marelli-bardi-fondamentale-che-questa-operazione-si-realizzi-rapidamente_0e87c838-e34f-4e07-abfe-58ad5893ce37.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/09/a-matera-due-artiste-realizzeranno-il-carro-trionfale-della-638a-festa-della_f0f4f68b-2bbd-4b45-a903-76665124062b.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/09/a-matera-due-artiste-realizzeranno-il-carro-trionfale-della-638a-festa-della_f0f4f68b-2bbd-4b45-a903-76665124062b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/basilicata-bochicchio-sulle-risorse-naturali-una-regia-unitaria_aae729fb-c9f7-4679-a10e-1c6e01c1c407.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/marelli-lacorazza-massima-attenzione-su-stellantis-e-indotto-di-melfi_619ddfa1-5dc3-4dd6-af55-ccfa68f09389.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/ricorso-al-tar-contro-la-sospensione-del-punto-nascita-di-melfi_4ede6fa9-2445-4f1b-a7ed-c797ae0a32b6.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/licenziamenti-alla-vibac-i-sindacati-chiedono-intervento-di-mimit-e-regione_12c53b93-3b65-4aa1-9841-58a3c6b0ec5f.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/case-di-comunita-in-basilicata-dati-migliori-della-media-italiana_0926301e-5287-4878-9957-3b9ffb105a2f.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/mega-cgil-acquedotto-lucano-eviti-rincari-e-garantisca-gestione-pubblica_4e867c06-4de9-4112-9944-2697ac1a79ac.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/inaugurato-il-nuovo-servizio-di-radioterapia-allospedale-di-matera_465e18ac-30d4-4aa1-9286-541a20a26b50.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/basilicata-patto-tra-banche-e-imprese-per-investimenti-e-competitivita_b6217834-d9d6-4ebe-8bc8-ce6bc10db5a0.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/coldiretti-basilicata-in-piazza-a-bruxelles-per-dire-no-alla-proteina-artificiale_9296d65a-6fa1-457e-bcce-834ca0e1b772.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/10/la-notte-dei-lupi-un-viaggio-tra-motori-storia-e-memoria_12364f83-9776-4eee-bc12-ed8728de6049.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/chiorazzo-dalla-basilicata-si-leva-un-messaggio-universale-di-fede-e-di-speranza_a4b6147a-8ecd-43cc-81c8-a703ab6503f5.html",
-      "title": "Chiorazzo, dalla Basilicata si leva un messaggio universale di fede e di speranza",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/chiorazzo-dalla-basilicata-si-leva-un-messaggio-universale-di-fede-e-di-speranza_a4b6147a-8ecd-43cc-81c8-a703ab6503f5.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/acquedotto-lucano-cifarelli-a-pittella-serve-un-incontro-urgente-con-i-sindaci_d5aede60-5954-4bbd-b8f8-9da3f25c5fe0.html",
-      "title": "Acquedotto Lucano: Cifarelli a Pittella, serve un incontro urgente con i sindaci",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/acquedotto-lucano-cifarelli-a-pittella-serve-un-incontro-urgente-con-i-sindaci_d5aede60-5954-4bbd-b8f8-9da3f25c5fe0.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/rosa-le-aree-interne-non-sono-un-problema-da-gestire-ma-una-risorsa-da-valorizzare_59127579-5a64-414b-a453-0d9739ff3a6d.html",
-      "title": "Rosa, le aree interne non sono un problema da gestire ma una risorsa da valorizzare",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/rosa-le-aree-interne-non-sono-un-problema-da-gestire-ma-una-risorsa-da-valorizzare_59127579-5a64-414b-a453-0d9739ff3a6d.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/in-basilicata-si-sviluppa-una-serie-tv-internazionale-su-federico-ii_48275b60-d0cf-4f72-920e-3807b00ca380.html",
-      "title": "In Basilicata si sviluppa una serie tv internazionale su Federico II",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/in-basilicata-si-sviluppa-una-serie-tv-internazionale-su-federico-ii_48275b60-d0cf-4f72-920e-3807b00ca380.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/natale-bardi-in-piazza-san-pietro-lanima-piu-autentica-della-basilicata_abb7a634-5ced-40f1-bc9d-5dc1ef72b7d9.html",
-      "title": "Natale: Bardi, in piazza San Pietro l'anima più autentica della Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/natale-bardi-in-piazza-san-pietro-lanima-piu-autentica-della-basilicata_abb7a634-5ced-40f1-bc9d-5dc1ef72b7d9.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cgil-e-una-mulattiera-inadeguata_74319d2b-fe02-45a2-b9c9-3d5b6bf98403.html",
-      "title": "Statale Matera-Ferrandina: Cgil, è una mulattiera inadeguata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/statale-matera-ferrandina-cgil-e-una-mulattiera-inadeguata_74319d2b-fe02-45a2-b9c9-3d5b6bf98403.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/latronico-a-piu-libri-piu-liberi-cultura-e-cura-vanno-a-braccetto_81c63aa8-1361-44bc-ae4a-7d3f98ac3f70.html",
-      "title": "Latronico a 'Più libri più liberi', cultura e cura vanno a braccetto",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/latronico-a-piu-libri-piu-liberi-cultura-e-cura-vanno-a-braccetto_81c63aa8-1361-44bc-ae4a-7d3f98ac3f70.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/bardi-cessata-la-porcedura-di-sospensione-per-il-programma-basilicata-fesr-fse_b18e3ac6-4181-4f82-aaf7-ae187ea1fd0b.html",
-      "title": "Bardi, cessata la procedura di sospensione per il Programma Basilicata Fesr Fse+",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/bardi-cessata-la-porcedura-di-sospensione-per-il-programma-basilicata-fesr-fse_b18e3ac6-4181-4f82-aaf7-ae187ea1fd0b.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/07/fondi-europei-centrosinistra-sconcertati-dal-tono-trionfalistico-di-bardi_d0c0215d-f079-495a-a922-328b04a86d60.html",
-      "title": "Fondi europei: centrosinistra, sconcertati dal tono trionfalistico di Bardi",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/07/fondi-europei-centrosinistra-sconcertati-dal-tono-trionfalistico-di-bardi_d0c0215d-f079-495a-a922-328b04a86d60.html",
-      "sent_at": "2026-12-08T01:17:14+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/08/cupparo-lalbero-del-pollino-e-il-presepe-simboli-dei-valori-del-natale_35bcd374-f0c3-4560-b22b-bdadd6b430e9.html",
       "title": "Cupparo 'l'albero del Pollino e il presepe, simboli dei valori del Natale'",
@@ -753,6 +699,66 @@
       "title": "A Matera due artiste realizzeranno il Carro trionfale della 638/a Festa della Bruna",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/09/a-matera-due-artiste-realizzeranno-il-carro-trionfale-della-638a-festa-della_f0f4f68b-2bbd-4b45-a903-76665124062b.html",
       "sent_at": "2026-12-09T23:14:51+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/basilicata-bochicchio-sulle-risorse-naturali-una-regia-unitaria_aae729fb-c9f7-4679-a10e-1c6e01c1c407.html",
+      "title": "Basilicata: Bochicchio, sulle risorse naturali una regia unitaria",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/basilicata-bochicchio-sulle-risorse-naturali-una-regia-unitaria_aae729fb-c9f7-4679-a10e-1c6e01c1c407.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/marelli-lacorazza-massima-attenzione-su-stellantis-e-indotto-di-melfi_619ddfa1-5dc3-4dd6-af55-ccfa68f09389.html",
+      "title": "Marelli: Lacorazza, massima attenzione su Stellantis e indotto di Melfi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/marelli-lacorazza-massima-attenzione-su-stellantis-e-indotto-di-melfi_619ddfa1-5dc3-4dd6-af55-ccfa68f09389.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/ricorso-al-tar-contro-la-sospensione-del-punto-nascita-di-melfi_4ede6fa9-2445-4f1b-a7ed-c797ae0a32b6.html",
+      "title": "Ricorso al Tar contro la sospensione del punto nascita di Melfi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/ricorso-al-tar-contro-la-sospensione-del-punto-nascita-di-melfi_4ede6fa9-2445-4f1b-a7ed-c797ae0a32b6.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/licenziamenti-alla-vibac-i-sindacati-chiedono-intervento-di-mimit-e-regione_12c53b93-3b65-4aa1-9841-58a3c6b0ec5f.html",
+      "title": "Licenziamenti alla Vibac, i sindacati chiedono intervento di Mimit e Regione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/licenziamenti-alla-vibac-i-sindacati-chiedono-intervento-di-mimit-e-regione_12c53b93-3b65-4aa1-9841-58a3c6b0ec5f.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/case-di-comunita-in-basilicata-dati-migliori-della-media-italiana_0926301e-5287-4878-9957-3b9ffb105a2f.html",
+      "title": "Case di Comunità in Basilicata, dati migliori della media italiana",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/case-di-comunita-in-basilicata-dati-migliori-della-media-italiana_0926301e-5287-4878-9957-3b9ffb105a2f.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/mega-cgil-acquedotto-lucano-eviti-rincari-e-garantisca-gestione-pubblica_4e867c06-4de9-4112-9944-2697ac1a79ac.html",
+      "title": "Mega (Cgil), Acquedotto lucano eviti rincari e garantisca gestione pubblica",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/mega-cgil-acquedotto-lucano-eviti-rincari-e-garantisca-gestione-pubblica_4e867c06-4de9-4112-9944-2697ac1a79ac.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/inaugurato-il-nuovo-servizio-di-radioterapia-allospedale-di-matera_465e18ac-30d4-4aa1-9286-541a20a26b50.html",
+      "title": "Inaugurato il nuovo servizio di Radioterapia all'ospedale di Matera",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/inaugurato-il-nuovo-servizio-di-radioterapia-allospedale-di-matera_465e18ac-30d4-4aa1-9286-541a20a26b50.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/basilicata-patto-tra-banche-e-imprese-per-investimenti-e-competitivita_b6217834-d9d6-4ebe-8bc8-ce6bc10db5a0.html",
+      "title": "Basilicata: patto tra banche e imprese per investimenti e competitività",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/basilicata-patto-tra-banche-e-imprese-per-investimenti-e-competitivita_b6217834-d9d6-4ebe-8bc8-ce6bc10db5a0.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/coldiretti-basilicata-in-piazza-a-bruxelles-per-dire-no-alla-proteina-artificiale_9296d65a-6fa1-457e-bcce-834ca0e1b772.html",
+      "title": "Coldiretti Basilicata in piazza a Bruxelles per dire 'no' alla proteina artificiale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/coldiretti-basilicata-in-piazza-a-bruxelles-per-dire-no-alla-proteina-artificiale_9296d65a-6fa1-457e-bcce-834ca0e1b772.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/10/la-notte-dei-lupi-un-viaggio-tra-motori-storia-e-memoria_12364f83-9776-4eee-bc12-ed8728de6049.html",
+      "title": "La 'Notte dei Lupi', un viaggio tra motori, storia e memoria",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/10/la-notte-dei-lupi-un-viaggio-tra-motori-storia-e-memoria_12364f83-9776-4eee-bc12-ed8728de6049.html",
+      "sent_at": "2026-12-10T11:20:14+00:00"
     }
   ],
   "last_digest": "2026-12-06"
