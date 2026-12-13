@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/10/rapporto-svimez-per-il-governatore-bardi-e-una-basilicata-dinamica_96d8174a-b51f-4055-a2e5-f70dc0552ab1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/10/latronico-e-de-fino-al-crob-la-buona-sanita-al-servizio-degli-altri_0d7b977e-1edb-4c66-8317-088cbf450aa9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/10/la-calabria-punta-sulle-radici-al-via-digitalizzazione-degli-archivi_b49d5bc6-b914-434c-812f-d9c591a2563f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/10/cicala-garantisce-entro-fine-anno-contributi-e-cofinanziamenti-alle-imprese-agricole_f6e92d48-8963-47de-b5d9-b6595f89b985.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/10/riscoprire-le-origini-il-turismo-delle-radici-strumento-di-diplomazia-culturale_08fadce9-5a54-4277-bc81-04dd6941b604.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/10/svimez-i-sindacati-lucani-tra-qualche-luce-e-le-emergenze-sociali_4ea480c3-921a-4e48-b4a5-264a6be90d53.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/10/sanita-il-comitato-di-tricarico-chiarezza-sul-futuro-dellospedale-mazzarone_a6304561-2013-4e20-9cb7-471471d2ca00.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/10/siemens-mobility-acquisisce-tecnologie-mermec-rete-ferroviaria-piu-affidabile_3ed885d7-8af6-4805-9032-e9b0c37d8382.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/10/novembre-mese-per-la-parita-di-genere-anche-al-supermercato_fec76ccf-5840-401a-ba61-0b2691036386.html",
@@ -499,7 +493,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/12/cicala-fdi-lagricoltura-al-centro-di-una-visione-di-paese_de5dd6c2-644c-4e69-ba52-aa74e1f0a889.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/12/monumento-ai-caduti-sul-lavoro-lacorazza-una-scelta-simbolica-che-unisce_679e14f1-e0bc-48f5-a8a0-e17e7a3ac786.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/12/prefettura-di-potenza-14-nuovi-cavalieri-al-merito-della-repubblica-italiana_c1952cc3-7429-45df-ad2f-b479fe9dbfb0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/12/presepe-di-luce-il-13-dicembre-a-castelmezzano-levento-inaugurale-dellinstallazione_ef731089-3520-4a45-beb8-31b3db9977e9.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/presepe-di-luce-il-13-dicembre-a-castelmezzano-levento-inaugurale-dellinstallazione_ef731089-3520-4a45-beb8-31b3db9977e9.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/a-policoro-un-uomo-ferito-con-colpi-di-arma-da-fuoco-un-arresto_07842dd1-f7af-49d8-8dc7-3fbd7383a2b7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/basilicata-63-milioni-di-euro-per-la-viabilita-del-medio-agri_2c99d6f3-b9ea-4d17-979b-4d5274a6377b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/irsina-2029-guarda-al-futuro-senza-dimenticare-le-proprie-radici_e8936064-637c-4e34-a9db-6f88d9672ef2.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/cgil-il-divario-tra-basilicata-e-centro-nord-resta-profondo-e-preoccupante_701976b2-5665-4030-880f-7a3c46525953.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/irsina-2029-morea-percorso-che-nasce-da-un-sogno-e-da-una-visione-condivisa_eb140156-1106-46c1-83ab-6f6fa56def4e.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/12/pittella-a-firenze-confronto-basilicata-toscana-sul-futuro-del-settore-vitivinicolo_3bcbfe48-e415-474c-85d3-25aa5aa6f62b.html"
   ],
   "recent": [
     {
@@ -759,6 +759,42 @@
       "title": "Presepe di luce, il 13 dicembre a Castelmezzano l'evento inaugurale dell'installazione",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/presepe-di-luce-il-13-dicembre-a-castelmezzano-levento-inaugurale-dellinstallazione_ef731089-3520-4a45-beb8-31b3db9977e9.html",
       "sent_at": "2026-12-12T11:23:17+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/12/a-policoro-un-uomo-ferito-con-colpi-di-arma-da-fuoco-un-arresto_07842dd1-f7af-49d8-8dc7-3fbd7383a2b7.html",
+      "title": "A Policoro un uomo ferito con colpi di arma da fuoco, un arresto",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/a-policoro-un-uomo-ferito-con-colpi-di-arma-da-fuoco-un-arresto_07842dd1-f7af-49d8-8dc7-3fbd7383a2b7.html",
+      "sent_at": "2026-12-13T03:06:35+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/12/basilicata-63-milioni-di-euro-per-la-viabilita-del-medio-agri_2c99d6f3-b9ea-4d17-979b-4d5274a6377b.html",
+      "title": "Basilicata: 6,3 milioni di euro per la viabilità del Medio Agri",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/basilicata-63-milioni-di-euro-per-la-viabilita-del-medio-agri_2c99d6f3-b9ea-4d17-979b-4d5274a6377b.html",
+      "sent_at": "2026-12-13T03:06:35+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/12/irsina-2029-guarda-al-futuro-senza-dimenticare-le-proprie-radici_e8936064-637c-4e34-a9db-6f88d9672ef2.html",
+      "title": "Irsina 2029 'guarda al futuro senza dimenticare le proprie radici'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/irsina-2029-guarda-al-futuro-senza-dimenticare-le-proprie-radici_e8936064-637c-4e34-a9db-6f88d9672ef2.html",
+      "sent_at": "2026-12-13T03:06:35+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/12/cgil-il-divario-tra-basilicata-e-centro-nord-resta-profondo-e-preoccupante_701976b2-5665-4030-880f-7a3c46525953.html",
+      "title": "Cgil, il divario tra Basilicata e Centro-Nord resta profondo e preoccupante",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/cgil-il-divario-tra-basilicata-e-centro-nord-resta-profondo-e-preoccupante_701976b2-5665-4030-880f-7a3c46525953.html",
+      "sent_at": "2026-12-13T03:06:35+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/12/irsina-2029-morea-percorso-che-nasce-da-un-sogno-e-da-una-visione-condivisa_eb140156-1106-46c1-83ab-6f6fa56def4e.html",
+      "title": "Irsina 2029: Morea, percorso che nasce da un sogno e da una visione condivisa nel 2015",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/irsina-2029-morea-percorso-che-nasce-da-un-sogno-e-da-una-visione-condivisa_eb140156-1106-46c1-83ab-6f6fa56def4e.html",
+      "sent_at": "2026-12-13T03:06:35+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/12/pittella-a-firenze-confronto-basilicata-toscana-sul-futuro-del-settore-vitivinicolo_3bcbfe48-e415-474c-85d3-25aa5aa6f62b.html",
+      "title": "Pittella a Firenze, confronto Basilicata-Toscana sul futuro del settore vitivinicolo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/12/pittella-a-firenze-confronto-basilicata-toscana-sul-futuro-del-settore-vitivinicolo_3bcbfe48-e415-474c-85d3-25aa5aa6f62b.html",
+      "sent_at": "2026-12-13T03:06:35+00:00"
     }
   ],
   "last_digest": "2026-12-11"
