@@ -1,28 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/11/allarmi-bomba-la-consulta-studentesca-criticita-in-evacuazioni-nel-potentino_09776741-c961-4054-a7e4-10db1d0ff40d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/11/agricoltura-casino-mozione-per-aiuti-a-imprese-agromeccaniche_d685421a-47f1-4b2c-b02d-71e9b042b1bd.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/11/piano-degli-immobili-a-matera-prime-cessioni-dallo-stato-al-comune_d84b2f33-475a-475b-beb6-d2cc98317ad8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/11/sciopero-telecomunicazioni-i-sindacati-la-callmat-e-vertenza-urgente_8d9e3949-d76d-4b3b-b3d2-1c39c0b5a11d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/11/picerno-sul-superbonus-fondamentale-tutelare-le-imprese_69bc882c-6467-49bc-ab29-baace99c6ab5.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/11/imprenditrice-agricola-biologica-lucana-premiata-da-donne-coldiretti_23ff4dfb-c8d0-4baf-92a8-2b28767175af.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/in-basilicata-in-dieci-anni-si-sono-persi-oltre-un-quinto-degli-alunni-della_86efdd93-bb5b-402a-b3d7-1cc4d728be70.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/dissesto-idrogeologico-verri-sbloccare-i-fondi-per-via-vespucci-a-pisticci_ed90446f-9d42-4c16-b2ee-743198a3a7fc.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/agricoltura-basilicata-vince-il-premio-protagonisti-dellitalia-rurale_b3982b85-5626-46f1-b42f-f66714d454ee.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/amendola-respinta-la-richiesta-di-commissario-straordinario-per-bonifica-valbasento_131e7a0c-7109-4f62-9d89-63152c139e5e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/caritas-potenza-crescono-poverta-solitudine-e-difficolta-di-accesso-alla-sanita_cd9254dc-cae8-4d87-99c1-23506fb1922e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/allarmi-bomba-bochicchio-un-tavolo-regionale-dopo-le-minacce_d9145f13-700f-47a5-b73a-edf1b4aebc00.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/asm-nessun-depotenziamento-dellospedale-distrettuale-di-tricarico_2c7b0cce-ec72-4e2b-ac9b-9266a85a8ab9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/sanita-aor-san-carlo-screening-gratuiti-per-la-sclerodermia_136fb3f3-4ceb-472a-8182-64ebc5e4c3b2.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/latronico-ambulatori-mobili-per-rafforzare-la-sanita-lucana-territoriale_515d8d94-4748-4216-b80e-462cd5fa33d7.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/assostampa-basilicata-il-formedia-portera-il-nome-di-renato-cantore_776a31c0-0214-4d88-9bab-a544410fe3d0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/turbativa-dasta-nel-2020-archiviazione-per-macchia-e-i-fratelli-navazio_a2c34c9c-7541-4cdc-b051-6765e1d044c1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/morea-servizi-nei-territori-significa-rendere-effettivo-il-diritto-alla-salute_88bb4edb-640d-482f-9ac7-d6ade053939b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/marrese-ancora-una-volta-la-destra-conferma-il-suo-volto-antilucano_6bf89a7a-7c06-46bd-8440-cf2c5845366b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/cim-allestero-157.605-lucani-pari-al-30-dei-residenti-in-basilicata_853712bf-6f8d-46a7-ad42-7820ce96f87f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/lavoro-cisl-basilicata-intesa-storica-per-le-relazioni-industriali_72978e8b-6286-44e4-a49a-96f1f787d37c.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/lavoro-tortorelli-uil-basilicata-nuova-stagione-per-salari-diritti-e-sviluppo_f4b6c1cd-06d6-4198-bae2-47becd38665b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/lea-vizziello-la-basilicata-e-quartultima-nella-classifica-delle-regioni-italiane_a69d4e3d-1550-4f5d-8400-aa4f0ad4813e.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/12/chiorazzo-bardi-e-la-sua-giunta-abbandonino-la-comunicazione-autocelebrativa_cfa0837a-6eb9-4183-8404-9b46532d9bb6.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/12/salvini-in-arrivo-1219-milioni-per-le-dighe-lucane-di-abate-alonia-e-san_4ce7d92c-dc1e-4b7a-b078-0b0eea56a2a8.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/12/giustizia-giordano-su-melfi-e-pisticci-ennesima-occasione-persa-per-la-basilicata_83ed2c46-a74b-4fa1-be78-79928a9d83f0.html",
@@ -499,7 +476,30 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/14/da-basilicata-casa-comune-nuova-interrogazione-a-bardi-sul-bonus-gas_0cc12bf9-7f5d-45db-94d3-660460eee13a.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/14/a-santarcangelo-inaugurata-la-casa-di-comunita-hub-per-34-comuni_8a925ba9-aab1-450c-8204-6d9d20f97995.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/14/mobile-imbottito-puglia-e-basilicata-verso-istanza-congiunta-di-area-di-crisi_4899a259-3d4c-48ea-b053-38aa2bf58313.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/14/avigliano-celebrera-per-lintero-2027-il-centenario-della-societa-di-calcio_7b2b3e9d-5e51-44dc-a692-1a0754fd1d50.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/14/avigliano-celebrera-per-lintero-2027-il-centenario-della-societa-di-calcio_7b2b3e9d-5e51-44dc-a692-1a0754fd1d50.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/cia-basilicata-cala-il-valore-dei-terreni-serve-un-piano-idrico_d4873cc4-93a9-4dad-ab8d-ece65570b58a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/sanita-bochicchio-umanizzare-le-cure-vuol-dire-curare-bene_b6e0e88d-b27a-4bd3-8edb-d7fec9545835.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/a-venosa-un-nuovo-volto-per-parco-archeologico-e-museo-torelli_de50b907-5993-4dcf-9417-a423febfd9ef.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/festa-della-bruna-sabato-a-matera-la-presentazione-dei-bozzetti_1a4298f6-9c34-4cc8-ad88-8edc267cfa7b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/incidenti-stradali-in-basilicata-vittime-in-aumento-del-345-dal-2019_8561d815-45e9-412c-93d3-4d144342723a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/mobile-imbottito-un-dossier-appulo-lucano-per-larea-di-crisi-complessa_d6716dfb-a5ee-4e80-b5e3-c21c735786ee.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/mobile-imbottito-cifarelli-ora-impegni-concreti-per-il-distretto_26a8a7a8-ff97-4cbb-9899-5b53689afcbd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/da-basilicata-casa-comune-proposta-di-legge-su-alzheimer-e-demenze_0bee1987-cfa3-4571-bf07-5d41cedf0b97.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/sociale-a-potenza-un-patto-di-rete-e-di-comunita-tra-la-uil-e-la-caritas_19446f30-dd05-451a-b741-7990d9c9edba.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/meloni-a-matera-la-conferenza-ministeriale-dellesa-2028_6fc43468-41b3-4d80-ae38-4f2e0ddd7641.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/alla-stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio_47900c59-c1d4-40b8-95bc-5481021be2b7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-napoli-una-notizia-straordinaria-per-la-basilicata_bd08eb2c-9ceb-4afb-a326-ae65cc674779.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/pensioni-fanelli-lega-un-nuovo-passo-verso-il-superamento-della-legge-fornero_1e4f8424-4d36-4fb0-972f-9538f66ed5af.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-latronico-un-risultato-storico-per-la-basilicata_5390aabd-a90c-4bee-baf9-1f330e116ad2.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-bardi-la-basilicata-guarda-al-futuro-con-ambizione_47f701ad-c242-4121-a976-4f07decd6203.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-il-sindaco-una-citta-in-cui-storia-e-futuro-si-incontrano_ac8020cf-f0a7-4c46-bdae-032d3fd5999a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/natale-a-venosa-il-presepe-vivente-degli-ospiti-del-centro-padri-trinitari_34a1b0a0-9cfc-4aaf-9f22-a85f7ca031f6.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/pelazzi-nuovo-presidente-del-comitato-piccola-industria-di-confindustria-basilicata_342c1671-c611-4972-8fe7-01695038a5f2.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/punto-nascita-di-melfi-araneo-la-giunta-non-trova-il-tempo-di-spiegare-alla_9d156f7b-5068-4972-8203-ef993d5e3205.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/il-consiglio-regionale-approva-la-proroga-delle-graduatorie-dei-concorsi_e92eb5ed-0270-431c-86a7-32e2d208a2ff.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-polese-la-basilicata-nellelite-europea-dellinnovazione_45ee6523-f1b0-4194-8113-21fa9a833f8a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-mattia-fdi-il-sud-protagonista-delle-grandi-sfide_20fc3085-d8e0-43de-9f62-26c08b13ec33.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/litalia-delle-donne-la-crpo-lucana-candida-francesca-antonella-amodio_b939d4b6-f12e-4d64-abf1-9875048d1fff.html"
   ],
   "recent": [
     {
@@ -621,6 +621,144 @@
       "title": "Avigliano celebrerà per l'intero 2027 il centenario della società di calcio",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/avigliano-celebrera-per-lintero-2027-il-centenario-della-societa-di-calcio_7b2b3e9d-5e51-44dc-a692-1a0754fd1d50.html",
       "sent_at": "2026-12-15T03:39:39+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/cia-basilicata-cala-il-valore-dei-terreni-serve-un-piano-idrico_d4873cc4-93a9-4dad-ab8d-ece65570b58a.html",
+      "title": "Cia Basilicata: cala il valore dei terreni, serve un piano idrico",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/cia-basilicata-cala-il-valore-dei-terreni-serve-un-piano-idrico_d4873cc4-93a9-4dad-ab8d-ece65570b58a.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/sanita-bochicchio-umanizzare-le-cure-vuol-dire-curare-bene_b6e0e88d-b27a-4bd3-8edb-d7fec9545835.html",
+      "title": "Sanità: Bochicchio, umanizzare le cure vuol dire curare bene",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/sanita-bochicchio-umanizzare-le-cure-vuol-dire-curare-bene_b6e0e88d-b27a-4bd3-8edb-d7fec9545835.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/a-venosa-un-nuovo-volto-per-parco-archeologico-e-museo-torelli_de50b907-5993-4dcf-9417-a423febfd9ef.html",
+      "title": "A Venosa un nuovo volto per Parco archeologico e Museo Torelli",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/a-venosa-un-nuovo-volto-per-parco-archeologico-e-museo-torelli_de50b907-5993-4dcf-9417-a423febfd9ef.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/festa-della-bruna-sabato-a-matera-la-presentazione-dei-bozzetti_1a4298f6-9c34-4cc8-ad88-8edc267cfa7b.html",
+      "title": "Festa della Bruna: sabato a Matera la presentazione dei bozzetti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/festa-della-bruna-sabato-a-matera-la-presentazione-dei-bozzetti_1a4298f6-9c34-4cc8-ad88-8edc267cfa7b.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/incidenti-stradali-in-basilicata-vittime-in-aumento-del-345-dal-2019_8561d815-45e9-412c-93d3-4d144342723a.html",
+      "title": "Incidenti stradali: in Basilicata vittime in aumento del 34,5% dal 2019",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/incidenti-stradali-in-basilicata-vittime-in-aumento-del-345-dal-2019_8561d815-45e9-412c-93d3-4d144342723a.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/mobile-imbottito-un-dossier-appulo-lucano-per-larea-di-crisi-complessa_d6716dfb-a5ee-4e80-b5e3-c21c735786ee.html",
+      "title": "Mobile imbottito, un dossier appulo-lucano per l'area di crisi complessa",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/mobile-imbottito-un-dossier-appulo-lucano-per-larea-di-crisi-complessa_d6716dfb-a5ee-4e80-b5e3-c21c735786ee.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/mobile-imbottito-cifarelli-ora-impegni-concreti-per-il-distretto_26a8a7a8-ff97-4cbb-9899-5b53689afcbd.html",
+      "title": "Mobile imbottito: Cifarelli, ora impegni concreti per il distretto",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/mobile-imbottito-cifarelli-ora-impegni-concreti-per-il-distretto_26a8a7a8-ff97-4cbb-9899-5b53689afcbd.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/da-basilicata-casa-comune-proposta-di-legge-su-alzheimer-e-demenze_0bee1987-cfa3-4571-bf07-5d41cedf0b97.html",
+      "title": "Da Basilicata Casa Comune proposta di legge su Alzheimer e demenze",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/da-basilicata-casa-comune-proposta-di-legge-su-alzheimer-e-demenze_0bee1987-cfa3-4571-bf07-5d41cedf0b97.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/sociale-a-potenza-un-patto-di-rete-e-di-comunita-tra-la-uil-e-la-caritas_19446f30-dd05-451a-b741-7990d9c9edba.html",
+      "title": "Sociale: a Potenza un patto di rete e di comunità tra la Uil e la Caritas",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/sociale-a-potenza-un-patto-di-rete-e-di-comunita-tra-la-uil-e-la-caritas_19446f30-dd05-451a-b741-7990d9c9edba.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/meloni-a-matera-la-conferenza-ministeriale-dellesa-2028_6fc43468-41b3-4d80-ae38-4f2e0ddd7641.html",
+      "title": "Meloni, a Matera la Conferenza Ministeriale dell'Esa 2028",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/meloni-a-matera-la-conferenza-ministeriale-dellesa-2028_6fc43468-41b3-4d80-ae38-4f2e0ddd7641.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/alla-stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio_47900c59-c1d4-40b8-95bc-5481021be2b7.html",
+      "title": "Alla Stellantis di Melfi fermo produttivo dal 21 dicembre al 10 febbraio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/alla-stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio_47900c59-c1d4-40b8-95bc-5481021be2b7.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-napoli-una-notizia-straordinaria-per-la-basilicata_bd08eb2c-9ceb-4afb-a326-ae65cc674779.html",
+      "title": "Esa 2028 a Matera: Napoli, una notizia straordinaria per la Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-napoli-una-notizia-straordinaria-per-la-basilicata_bd08eb2c-9ceb-4afb-a326-ae65cc674779.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/pensioni-fanelli-lega-un-nuovo-passo-verso-il-superamento-della-legge-fornero_1e4f8424-4d36-4fb0-972f-9538f66ed5af.html",
+      "title": "Pensioni: Fanelli (Lega), un nuovo passo verso il superamento della legge Fornero",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/pensioni-fanelli-lega-un-nuovo-passo-verso-il-superamento-della-legge-fornero_1e4f8424-4d36-4fb0-972f-9538f66ed5af.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-latronico-un-risultato-storico-per-la-basilicata_5390aabd-a90c-4bee-baf9-1f330e116ad2.html",
+      "title": "Esa 2028 a Matera: Latronico, un risultato storico per la Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-latronico-un-risultato-storico-per-la-basilicata_5390aabd-a90c-4bee-baf9-1f330e116ad2.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-bardi-la-basilicata-guarda-al-futuro-con-ambizione_47f701ad-c242-4121-a976-4f07decd6203.html",
+      "title": "Esa 2028 a Matera: Bardi, la Basilicata guarda al futuro con ambizione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-bardi-la-basilicata-guarda-al-futuro-con-ambizione_47f701ad-c242-4121-a976-4f07decd6203.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-il-sindaco-una-citta-in-cui-storia-e-futuro-si-incontrano_ac8020cf-f0a7-4c46-bdae-032d3fd5999a.html",
+      "title": "Esa 2028 a Matera: il sindaco, una città in cui storia e futuro si incontrano",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-il-sindaco-una-citta-in-cui-storia-e-futuro-si-incontrano_ac8020cf-f0a7-4c46-bdae-032d3fd5999a.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/natale-a-venosa-il-presepe-vivente-degli-ospiti-del-centro-padri-trinitari_34a1b0a0-9cfc-4aaf-9f22-a85f7ca031f6.html",
+      "title": "Natale: a Venosa il presepe vivente degli ospiti del Centro Padri Trinitari",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/natale-a-venosa-il-presepe-vivente-degli-ospiti-del-centro-padri-trinitari_34a1b0a0-9cfc-4aaf-9f22-a85f7ca031f6.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/pelazzi-nuovo-presidente-del-comitato-piccola-industria-di-confindustria-basilicata_342c1671-c611-4972-8fe7-01695038a5f2.html",
+      "title": "Pelazzi nuovo presidente del Comitato Piccola Industria di Confindustria Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/pelazzi-nuovo-presidente-del-comitato-piccola-industria-di-confindustria-basilicata_342c1671-c611-4972-8fe7-01695038a5f2.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/punto-nascita-di-melfi-araneo-la-giunta-non-trova-il-tempo-di-spiegare-alla_9d156f7b-5068-4972-8203-ef993d5e3205.html",
+      "title": "Punto nascita di Melfi: Araneo, la Giunta non trova il tempo di spiegare alla comunità",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/punto-nascita-di-melfi-araneo-la-giunta-non-trova-il-tempo-di-spiegare-alla_9d156f7b-5068-4972-8203-ef993d5e3205.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/il-consiglio-regionale-approva-la-proroga-delle-graduatorie-dei-concorsi_e92eb5ed-0270-431c-86a7-32e2d208a2ff.html",
+      "title": "il Consiglio regionale approva la proroga delle graduatorie dei concorsi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/il-consiglio-regionale-approva-la-proroga-delle-graduatorie-dei-concorsi_e92eb5ed-0270-431c-86a7-32e2d208a2ff.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-polese-la-basilicata-nellelite-europea-dellinnovazione_45ee6523-f1b0-4194-8113-21fa9a833f8a.html",
+      "title": "Esa 2028 a Matera: Polese, la Basilicata nell'élite europea dell'innovazione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-polese-la-basilicata-nellelite-europea-dellinnovazione_45ee6523-f1b0-4194-8113-21fa9a833f8a.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-mattia-fdi-il-sud-protagonista-delle-grandi-sfide_20fc3085-d8e0-43de-9f62-26c08b13ec33.html",
+      "title": "Esa 2028 a Matera: Mattia (FdI), il Sud protagonista delle grandi sfide tecnologiche",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-mattia-fdi-il-sud-protagonista-delle-grandi-sfide_20fc3085-d8e0-43de-9f62-26c08b13ec33.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/litalia-delle-donne-la-crpo-lucana-candida-francesca-antonella-amodio_b939d4b6-f12e-4d64-abf1-9875048d1fff.html",
+      "title": "L'Italia delle Donne, la Crpo lucana candida Francesca Antonella Amodio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/litalia-delle-donne-la-crpo-lucana-candida-francesca-antonella-amodio_b939d4b6-f12e-4d64-abf1-9875048d1fff.html",
+      "sent_at": "2026-12-15T23:51:09+00:00"
     }
   ],
   "last_digest": "2026-12-11"
