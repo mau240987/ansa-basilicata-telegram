@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/potenza-calcio-mario-pesarini-miglior-social-media-manager-della-serie_f3cc80b7-038a-435f-af32-21f810eda722.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/furto-di-rame-nel-potentino-un-uomo-arrestato-dalla-polizia_f232bdce-4a29-430d-b154-429002bca427.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/umanita-di-gregge-lucano-debutta-con-il-suo-primo-album_8e85f3c5-b452-4020-9278-6394ac1e0649.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/pd-basilicata-lacorazza-chiede-lo-slittamento-delle-primarie-per-il-nuovo-segretario_3911ebd9-f654-449a-bd3a-05f12cd3cc61.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/capi-vintage-in-vendita-a-potenza-per-aiutare-le-donne-in-carcere_bbcedaf2-1ed3-49af-b206-c9a08e5d2f45.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/calcio-serie-c-il-potenza-prolunga-il-contratto-di-kirwan_137b45f9-a975-4711-ab9d-78ef9ab851f2.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/incidente-stradale-a-tricarico-morta-una-donna-e-ferito-il-marito_9e1aa916-2691-419c-ae1c-5d9b0013aaf8.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/mega-cgil-in-basilicata-emergenza-sociale-il-20-novembre-in-piazza_99c88ab9-4f60-4c1f-89da-8db519042fb2.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/in-basilicata-si-consolida-la-rete-dei-centri-per-la-famiglia_2da3e37c-25ba-42db-9dfc-96478b2ef7d8.html",
@@ -499,7 +493,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/16/stop-a-stellantis-uil-e-uilm-ulteriore-segnale-negativo-per-lautomotive_7b102cda-2913-4cc0-a893-f6a29c9316fd.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/16/in-basilicata-nel-26-oltre-50-milioni-di-euro-per-le-imprese-agricole_a4302bd8-45f0-457c-b267-c6e3bced5373.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-pd-basilicata-il-governo-apra-un-tavolo-sullautomotive_9e6868e0-81cc-4200-a905-10cad1ea8878.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/assemblea-lucana-no-cpr-a-palazzo-san-gervasio-criticita-e-abusi_e4322749-8384-49a3-90d0-ddfb6e11ef84.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/dai-bilancieri-di-trentanni-fa-alloro-mondiale-la-storia-di-donato-telesca_4704b108-6589-4b2c-9a80-2e71325eefab.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/a-87-anni-ucciso-in-una-rsa-da-un-altro-ospite-arrestato-un-63enne_392e8fd8-cc20-4e92-91b3-a581abef3d1a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/musica-a-matera-la-prima-edizione-di-growop-festival-per-la-prima-infanzia_c047c223-3216-44ec-a142-e3cc207c3f14.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/pisticci-pepe-25-milioni-per-la-messa-in-sicurezza-dellarea-di-via-vespucci_d64564e1-2486-4625-8a97-692a9889bfda.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html"
   ],
   "recent": [
     {
@@ -801,7 +801,43 @@
       "title": "Stellantis Melfi: M5S, la Regione Basilicata convochi subito il tavolo territoriale",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html",
       "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/assemblea-lucana-no-cpr-a-palazzo-san-gervasio-criticita-e-abusi_e4322749-8384-49a3-90d0-ddfb6e11ef84.html",
+      "title": "Assemblea Lucana No Cpr, a Palazzo San Gervasio criticità e abusi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/assemblea-lucana-no-cpr-a-palazzo-san-gervasio-criticita-e-abusi_e4322749-8384-49a3-90d0-ddfb6e11ef84.html",
+      "sent_at": "2026-12-16T20:16:47+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/dai-bilancieri-di-trentanni-fa-alloro-mondiale-la-storia-di-donato-telesca_4704b108-6589-4b2c-9a80-2e71325eefab.html",
+      "title": "Dai bilancieri di trent'anni fa all'oro mondiale, la storia di Donato Telesca",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/dai-bilancieri-di-trentanni-fa-alloro-mondiale-la-storia-di-donato-telesca_4704b108-6589-4b2c-9a80-2e71325eefab.html",
+      "sent_at": "2026-12-16T20:16:47+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/a-87-anni-ucciso-in-una-rsa-da-un-altro-ospite-arrestato-un-63enne_392e8fd8-cc20-4e92-91b3-a581abef3d1a.html",
+      "title": "A 87 anni ucciso in una Rsa da un altro ospite, arrestato un 63enne",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/a-87-anni-ucciso-in-una-rsa-da-un-altro-ospite-arrestato-un-63enne_392e8fd8-cc20-4e92-91b3-a581abef3d1a.html",
+      "sent_at": "2026-12-16T20:16:47+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/musica-a-matera-la-prima-edizione-di-growop-festival-per-la-prima-infanzia_c047c223-3216-44ec-a142-e3cc207c3f14.html",
+      "title": "Musica: a Matera la prima edizione di GrowOP!, festival per la prima infanzia",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/musica-a-matera-la-prima-edizione-di-growop-festival-per-la-prima-infanzia_c047c223-3216-44ec-a142-e3cc207c3f14.html",
+      "sent_at": "2026-12-16T20:16:47+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/pisticci-pepe-25-milioni-per-la-messa-in-sicurezza-dellarea-di-via-vespucci_d64564e1-2486-4625-8a97-692a9889bfda.html",
+      "title": "Pisticci: Pepe, 2,5 milioni per la messa in sicurezza dell'area di via Vespucci",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/pisticci-pepe-25-milioni-per-la-messa-in-sicurezza-dellarea-di-via-vespucci_d64564e1-2486-4625-8a97-692a9889bfda.html",
+      "sent_at": "2026-12-16T20:16:47+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html",
+      "title": "A Lavello la nuova Casa della comunità Hub dell'Azienda sanitaria di Potenza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html",
+      "sent_at": "2026-12-16T20:16:47+00:00"
     }
   ],
-  "last_digest": "2026-12-11"
+  "last_digest": "2026-12-16"
 }
