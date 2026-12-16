@@ -1,12 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/chiorazzo-bardi-e-la-sua-giunta-abbandonino-la-comunicazione-autocelebrativa_cfa0837a-6eb9-4183-8404-9b46532d9bb6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/salvini-in-arrivo-1219-milioni-per-le-dighe-lucane-di-abate-alonia-e-san_4ce7d92c-dc1e-4b7a-b078-0b0eea56a2a8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/giustizia-giordano-su-melfi-e-pisticci-ennesima-occasione-persa-per-la-basilicata_83ed2c46-a74b-4fa1-be78-79928a9d83f0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/borse-di-studio-per-la-basilicata-il-mur-stanzia-32-milioni-di-euro_eae0ba36-5684-44de-88ef-07702d15cb02.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/m5s-chiediamo-alla-regione-basilicata-di-schierarsi-per-la-pace-e-il-disarmo_d7d039a3-72dc-4b0d-aea4-35800c069ac1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/matera-fnv-il-sindaco-ci-ha-comunicato-che-non-siamo-parte-della-maggioranza_f2a00c6d-d1d7-4c24-927a-0312896921de.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/12/matera-film-festival-domani-i-premi-oscar-dante-ferretti-e-francesca-lo-schiavo_5288d595-6ad3-4c36-a28b-d6106b46b21d.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/12/potenza-calcio-mario-pesarini-miglior-social-media-manager-della-serie_f3cc80b7-038a-435f-af32-21f810eda722.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/furto-di-rame-nel-potentino-un-uomo-arrestato-dalla-polizia_f232bdce-4a29-430d-b154-429002bca427.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/umanita-di-gregge-lucano-debutta-con-il-suo-primo-album_8e85f3c5-b452-4020-9278-6394ac1e0649.html",
@@ -499,7 +492,14 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/15/il-consiglio-regionale-approva-la-proroga-delle-graduatorie-dei-concorsi_e92eb5ed-0270-431c-86a7-32e2d208a2ff.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-polese-la-basilicata-nellelite-europea-dellinnovazione_45ee6523-f1b0-4194-8113-21fa9a833f8a.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/15/esa-2028-a-matera-mattia-fdi-il-sud-protagonista-delle-grandi-sfide_20fc3085-d8e0-43de-9f62-26c08b13ec33.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/15/litalia-delle-donne-la-crpo-lucana-candida-francesca-antonella-amodio_b939d4b6-f12e-4d64-abf1-9875048d1fff.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/15/litalia-delle-donne-la-crpo-lucana-candida-francesca-antonella-amodio_b939d4b6-f12e-4d64-abf1-9875048d1fff.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/lacorazza-immediato-confronto-sulla-chiusura-di-stellantis_28e5fea4-0db4-473a-9572-e0c83db7e3e3.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/bochicchio-aiuti-dalla-regione-per-alleggerire-il-peso-degli-affitti_e428655f-317c-44ef-9912-0258d554fe87.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/matera-2026-un-manifesto-per-il-futuro-dellarte-contemporanea_53a7897a-9328-467b-8951-e1f47d369f98.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/stop-a-stellantis-uil-e-uilm-ulteriore-segnale-negativo-per-lautomotive_7b102cda-2913-4cc0-a893-f6a29c9316fd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/in-basilicata-nel-26-oltre-50-milioni-di-euro-per-le-imprese-agricole_a4302bd8-45f0-457c-b267-c6e3bced5373.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-pd-basilicata-il-governo-apra-un-tavolo-sullautomotive_9e6868e0-81cc-4200-a905-10cad1ea8878.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html"
   ],
   "recent": [
     {
@@ -759,6 +759,48 @@
       "title": "L'Italia delle Donne, la Crpo lucana candida Francesca Antonella Amodio",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/15/litalia-delle-donne-la-crpo-lucana-candida-francesca-antonella-amodio_b939d4b6-f12e-4d64-abf1-9875048d1fff.html",
       "sent_at": "2026-12-15T23:51:09+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/lacorazza-immediato-confronto-sulla-chiusura-di-stellantis_28e5fea4-0db4-473a-9572-e0c83db7e3e3.html",
+      "title": "Lacorazza, immediato confronto sulla chiusura di Stellantis",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/lacorazza-immediato-confronto-sulla-chiusura-di-stellantis_28e5fea4-0db4-473a-9572-e0c83db7e3e3.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/bochicchio-aiuti-dalla-regione-per-alleggerire-il-peso-degli-affitti_e428655f-317c-44ef-9912-0258d554fe87.html",
+      "title": "Bochicchio, aiuti dalla Regione per alleggerire il peso degli affitti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/bochicchio-aiuti-dalla-regione-per-alleggerire-il-peso-degli-affitti_e428655f-317c-44ef-9912-0258d554fe87.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/matera-2026-un-manifesto-per-il-futuro-dellarte-contemporanea_53a7897a-9328-467b-8951-e1f47d369f98.html",
+      "title": "Matera 2026: un Manifesto per il futuro dell'arte contemporanea",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/matera-2026-un-manifesto-per-il-futuro-dellarte-contemporanea_53a7897a-9328-467b-8951-e1f47d369f98.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/stop-a-stellantis-uil-e-uilm-ulteriore-segnale-negativo-per-lautomotive_7b102cda-2913-4cc0-a893-f6a29c9316fd.html",
+      "title": "Stop a Stellantis: Uil e Uilm, ulteriore segnale negativo per l'automotive",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stop-a-stellantis-uil-e-uilm-ulteriore-segnale-negativo-per-lautomotive_7b102cda-2913-4cc0-a893-f6a29c9316fd.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/in-basilicata-nel-26-oltre-50-milioni-di-euro-per-le-imprese-agricole_a4302bd8-45f0-457c-b267-c6e3bced5373.html",
+      "title": "In Basilicata nel '26 oltre 50 milioni di euro per le imprese agricole",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/in-basilicata-nel-26-oltre-50-milioni-di-euro-per-le-imprese-agricole_a4302bd8-45f0-457c-b267-c6e3bced5373.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-pd-basilicata-il-governo-apra-un-tavolo-sullautomotive_9e6868e0-81cc-4200-a905-10cad1ea8878.html",
+      "title": "Stellantis: Pd Basilicata, il Governo apra un tavolo sull'automotive",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-pd-basilicata-il-governo-apra-un-tavolo-sullautomotive_9e6868e0-81cc-4200-a905-10cad1ea8878.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html",
+      "title": "Stellantis Melfi: M5S, la Regione Basilicata convochi subito il tavolo territoriale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html",
+      "sent_at": "2026-12-16T11:00:30+00:00"
     }
   ],
   "last_digest": "2026-12-11"
