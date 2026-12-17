@@ -1,6 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/incidente-stradale-a-tricarico-morta-una-donna-e-ferito-il-marito_9e1aa916-2691-419c-ae1c-5d9b0013aaf8.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/mega-cgil-in-basilicata-emergenza-sociale-il-20-novembre-in-piazza_99c88ab9-4f60-4c1f-89da-8db519042fb2.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/in-basilicata-si-consolida-la-rete-dei-centri-per-la-famiglia_2da3e37c-25ba-42db-9dfc-96478b2ef7d8.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/13/adeguamento-dello-stadio-viviani-al-via-un-percorso-tra-comune-di-potenza-e-regione_315121c2-24ba-4746-a5ce-ff24bf1a24a0.html",
@@ -499,129 +498,10 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/16/a-87-anni-ucciso-in-una-rsa-da-un-altro-ospite-arrestato-un-63enne_392e8fd8-cc20-4e92-91b3-a581abef3d1a.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/16/musica-a-matera-la-prima-edizione-di-growop-festival-per-la-prima-infanzia_c047c223-3216-44ec-a142-e3cc207c3f14.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/16/pisticci-pepe-25-milioni-per-la-messa-in-sicurezza-dellarea-di-via-vespucci_d64564e1-2486-4625-8a97-692a9889bfda.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/a-matera-sequestrati-dalla-guardia-di-finanza-17-mila-prodotti-non-conformi_f03316ba-dc28-40db-995d-b3ca7095cbb9.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/qualita-della-vita-potenza-e-matera-perdono-otto-e-due-posizioni_8c0032bb-94a6-4e35-8de5-163551cb3b26.html",
-      "title": "Qualità della vita, Potenza e Matera perdono otto e due posizioni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/qualita-della-vita-potenza-e-matera-perdono-otto-e-due-posizioni_8c0032bb-94a6-4e35-8de5-163551cb3b26.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/lalbero-di-gente-allegra-fatto-alluncinetto-donato-al-comune_55f6d426-97c9-4248-a68d-daea5a35ee26.html",
-      "title": "L'albero di 'Gente Allegra', fatto all'uncinetto, donato al Comune",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/lalbero-di-gente-allegra-fatto-alluncinetto-donato-al-comune_55f6d426-97c9-4248-a68d-daea5a35ee26.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/bochicchio-trovare-soluzioni-per-i-precari-del-cnr-di-tito_257881b4-3f0e-4712-b72d-6878035d652b.html",
-      "title": "Bochicchio, trovare soluzioni per i precari del Cnr di Tito",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/bochicchio-trovare-soluzioni-per-i-precari-del-cnr-di-tito_257881b4-3f0e-4712-b72d-6878035d652b.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/calia-si-al-distretto-unico-del-mobile-imbottito-puglia-basilicata_280ff949-c536-4e6f-8edc-b2534b22ffd8.html",
-      "title": "Calia, sì al distretto unico del mobile imbottito Puglia-Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/calia-si-al-distretto-unico-del-mobile-imbottito-puglia-basilicata_280ff949-c536-4e6f-8edc-b2534b22ffd8.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/natale-un-lucano-su-tre-sceglie-il-km-zero_ba0dc60a-5f38-4464-aaaa-6ca5f4f3a6e0.html",
-      "title": "Natale: un lucano su tre sceglie il km zero",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/natale-un-lucano-su-tre-sceglie-il-km-zero_ba0dc60a-5f38-4464-aaaa-6ca5f4f3a6e0.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/scaglione-buona-rappresentanza-lucana-nei-comitati-degli-italiani-allestero_f6c26536-5a8f-4945-ad01-877e05e8ea0e.html",
-      "title": "Scaglione, buona rappresentanza lucana nei Comitati degli Italiani all'Estero",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/scaglione-buona-rappresentanza-lucana-nei-comitati-degli-italiani-allestero_f6c26536-5a8f-4945-ad01-877e05e8ea0e.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/f1-vasseur-si-e-dimesso-dalla-ferrari-linterim-al-lucano-vigna_cfc9c2d5-f145-4c7d-a299-1455c9048aa0.html",
-      "title": "F1: Vasseur si è dimesso dalla Ferrari, l'interim al lucano Vigna",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/f1-vasseur-si-e-dimesso-dalla-ferrari-linterim-al-lucano-vigna_cfc9c2d5-f145-4c7d-a299-1455c9048aa0.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/sanita-a-laura-lhospice-pediatrico-segue-87-bambini-e-ragazzi_9e59f561-d179-4a6a-b295-085ad59568c3.html",
-      "title": "Sanità: a Lauria l'hospice pediatrico segue 87 bambini e ragazzi",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/sanita-a-laura-lhospice-pediatrico-segue-87-bambini-e-ragazzi_9e59f561-d179-4a6a-b295-085ad59568c3.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/endometriosi-lacorazza-si-parta-con-il-percorso-diagnostico-terapeutico-assistenziale_f9447e9b-9230-4a0d-ad0e-3d3fa1221c56.html",
-      "title": "Endometriosi: Lacorazza, si parta con il Percorso diagnostico-terapeutico assistenziale",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/endometriosi-lacorazza-si-parta-con-il-percorso-diagnostico-terapeutico-assistenziale_f9447e9b-9230-4a0d-ad0e-3d3fa1221c56.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/viabilita-del-marmo-platano-in-regione-firmato-un-accordo-da-due-milioni_bdba5733-8252-47f5-8678-f55435bceeed.html",
-      "title": "Viabilità del Marmo Platano: in Regione firmato un accordo da due milioni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/viabilita-del-marmo-platano-in-regione-firmato-un-accordo-da-due-milioni_bdba5733-8252-47f5-8678-f55435bceeed.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/da-sabato-19-aprono-le-porte-del-museo-del-potenza-calcio_45d0a3d1-3831-4e9e-84f9-f915480e814c.html",
-      "title": "Da sabato 19 aprono le porte del 'Museo del Potenza Calcio'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/da-sabato-19-aprono-le-porte-del-museo-del-potenza-calcio_45d0a3d1-3831-4e9e-84f9-f915480e814c.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/bei-bper-e-intesa-finanziano-con-2305-milioni-gr-value-per-nuovi_03850744-f553-4cab-a53b-442ca5ae2c6d.html",
-      "title": "Bei, Bper e Intesa finanziano con 230,5 milioni Gr Value per nuovi impianti",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/bei-bper-e-intesa-finanziano-con-2305-milioni-gr-value-per-nuovi_03850744-f553-4cab-a53b-442ca5ae2c6d.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/a-vietri-torna-alla-venerazione-lurna-di-santanselmo-martire_9afad14c-d6c0-4b71-91f2-8f6661f70c1c.html",
-      "title": "A Vietri torna alla venerazione l'urna di Sant'Anselmo Martire",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/a-vietri-torna-alla-venerazione-lurna-di-santanselmo-martire_9afad14c-d6c0-4b71-91f2-8f6661f70c1c.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/dalema-confindustria-imprese-parte-integrante-del-futuro-delle-comunita-lucane_bc7da8e9-5499-4259-bc62-3606d6b4a3d7.html",
-      "title": "D'Alema (Confindustria), imprese parte integrante del futuro delle comunità lucane",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/dalema-confindustria-imprese-parte-integrante-del-futuro-delle-comunita-lucane_bc7da8e9-5499-4259-bc62-3606d6b4a3d7.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/a-castelsaraceno-la-prima-fondazione-della-basilicata-per-lofferta-turistica_627ac1d2-aecb-47dd-9859-238999443725.html",
-      "title": "A Castelsaraceno la prima fondazione della Basilicata per l'offerta turistica",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/a-castelsaraceno-la-prima-fondazione-della-basilicata-per-lofferta-turistica_627ac1d2-aecb-47dd-9859-238999443725.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/cinema-e-videogiochi-tre-bandi-da-550mila-euro-in-basilicata_1144c1bd-8cc3-496a-8eee-9788c0403aeb.html",
-      "title": "Cinema e videogiochi, tre bandi da 550mila euro in Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/cinema-e-videogiochi-tre-bandi-da-550mila-euro-in-basilicata_1144c1bd-8cc3-496a-8eee-9788c0403aeb.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/da-basilicata-casa-comune-nuova-interrogazione-a-bardi-sul-bonus-gas_0cc12bf9-7f5d-45db-94d3-660460eee13a.html",
-      "title": "Da Basilicata Casa Comune nuova interrogazione a Bardi sul 'Bonus gas'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/da-basilicata-casa-comune-nuova-interrogazione-a-bardi-sul-bonus-gas_0cc12bf9-7f5d-45db-94d3-660460eee13a.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/a-santarcangelo-inaugurata-la-casa-di-comunita-hub-per-34-comuni_8a925ba9-aab1-450c-8204-6d9d20f97995.html",
-      "title": "A Sant'arcangelo inaugurata la Casa di Comunità, hub per 34 Comuni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/a-santarcangelo-inaugurata-la-casa-di-comunita-hub-per-34-comuni_8a925ba9-aab1-450c-8204-6d9d20f97995.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/mobile-imbottito-puglia-e-basilicata-verso-istanza-congiunta-di-area-di-crisi_4899a259-3d4c-48ea-b053-38aa2bf58313.html",
-      "title": "Mobile imbottito, Puglia e Basilicata verso istanza congiunta di area di crisi",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/mobile-imbottito-puglia-e-basilicata-verso-istanza-congiunta-di-area-di-crisi_4899a259-3d4c-48ea-b053-38aa2bf58313.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/14/avigliano-celebrera-per-lintero-2027-il-centenario-della-societa-di-calcio_7b2b3e9d-5e51-44dc-a692-1a0754fd1d50.html",
-      "title": "Avigliano celebrerà per l'intero 2027 il centenario della società di calcio",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/14/avigliano-celebrera-per-lintero-2027-il-centenario-della-societa-di-calcio_7b2b3e9d-5e51-44dc-a692-1a0754fd1d50.html",
-      "sent_at": "2026-12-15T03:39:39+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/15/cia-basilicata-cala-il-valore-dei-terreni-serve-un-piano-idrico_d4873cc4-93a9-4dad-ab8d-ece65570b58a.html",
       "title": "Cia Basilicata: cala il valore dei terreni, serve un piano idrico",
@@ -837,6 +717,12 @@
       "title": "A Lavello la nuova Casa della comunità Hub dell'Azienda sanitaria di Potenza",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html",
       "sent_at": "2026-12-16T20:16:47+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-matera-sequestrati-dalla-guardia-di-finanza-17-mila-prodotti-non-conformi_f03316ba-dc28-40db-995d-b3ca7095cbb9.html",
+      "title": "A Matera sequestrati dalla Guardia di Finanza 17 mila prodotti non conformi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-matera-sequestrati-dalla-guardia-di-finanza-17-mila-prodotti-non-conformi_f03316ba-dc28-40db-995d-b3ca7095cbb9.html",
+      "sent_at": "2026-12-17T07:46:31+00:00"
     }
   ],
   "last_digest": "2026-12-16"
