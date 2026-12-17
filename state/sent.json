@@ -1,22 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/mega-cgil-in-basilicata-emergenza-sociale-il-20-novembre-in-piazza_99c88ab9-4f60-4c1f-89da-8db519042fb2.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/in-basilicata-si-consolida-la-rete-dei-centri-per-la-famiglia_2da3e37c-25ba-42db-9dfc-96478b2ef7d8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/adeguamento-dello-stadio-viviani-al-via-un-percorso-tra-comune-di-potenza-e-regione_315121c2-24ba-4746-a5ce-ff24bf1a24a0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/le-diocesi-della-basilicata-da-papa-leone-il-13-marzo-2027_c6f5c822-9751-4a84-a487-0371d2aa8b47.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/pd-basilicata-rutigliano-chi-ha-esperienza-non-divida-il-partito_72e372d1-cb1e-4d90-a99d-6140d4fa286b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/sanita-in-basilicata-screening-oncologici-nei-centri-di-salute-mentale_1ee8172e-998b-4c95-a23d-a596c3f7bb3c.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/dai-carabinieri-di-matera-quattro-coperte-contro-la-violenza-di-genere_3bc0157a-6cb3-40c4-b517-a713f3fef945.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/m5s-basilicata-in-piazza-il-28-novembre-per-il-punto-nascita-di-melfi_b56405a2-2975-48f9-90e5-452c604791f4.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/riaccolto-al-supermercato-la-passata-di-pomodoro-da-agricoltura-sociale_21e43bd5-24a1-4fba-8169-af9dd2eb9024.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/13/poverta-bochicchio-in-basilicata-serve-un-programma-staordinario_a453edc3-4d3f-4f2d-b679-f212125eb371.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/lacorazza-pd-in-basilicata-un-piano-regionale-delleconomia-sociale-e-civile_54d2da05-ff49-460f-8000-af37b5e35872.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/manovra-la-mobilitazione-della-uil-in-basilicata-il-27-novembre-a-tito_20072b64-de0b-4f22-9677-ebc0d2d628e1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/capitale-della-cultura-2031-prosegue-il-lavoro-per-il-dossier-di-melfi_b1308f51-662b-466c-b6a0-372412951c3a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/sistemi-alimentari-sostenibili-se-ne-parlera-a-potenza-in-universita_10480998-663a-46a6-8fa5-2e99c7e5abfc.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/latronico-screening-e-diagnosi-precoce-direttamente-tra-i-cittadini_bd28ea76-1cd7-4615-8305-0bd593d263ea.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/airc-la-basilicata-celebra-i-volontari-che-fanno-squadra-contro-il-cancro_7e5ce010-ff28-4466-9fff-ca28d1802f7e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/14/libro-citta-a-tito-per-un-confronto-tra-cinque-comunita-culturali_aa404335-c7bf-41aa-a83c-87791555225f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/16/pd-basilicata-eletti-i-segretari-provinciali-ma-gia-si-annuncia-un-ricorso_3c644e7d-10d3-46d1-89b6-57e97ba0b38f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/16/crisi-politica-a-matera-il-sindaco-prova-a-ricreare-un-governo-stabile_1a61fee4-55b3-4fd5-88b8-4f300f81960b.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/16/desteenazione-giovani-di-basilicata-calabria-e-sicilia-a-confronto_cf5e63fa-9f3f-4673-95c6-fa4cf99405ed.html",
@@ -499,7 +482,24 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/16/musica-a-matera-la-prima-edizione-di-growop-festival-per-la-prima-infanzia_c047c223-3216-44ec-a142-e3cc207c3f14.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/16/pisticci-pepe-25-milioni-per-la-messa-in-sicurezza-dellarea-di-via-vespucci_d64564e1-2486-4625-8a97-692a9889bfda.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/16/a-lavello-la-nuova-casa-della-comunita-hub-dellazienda-sanitaria-di-potenza_b4e55627-cc69-4218-9449-b07d8bba4578.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/17/a-matera-sequestrati-dalla-guardia-di-finanza-17-mila-prodotti-non-conformi_f03316ba-dc28-40db-995d-b3ca7095cbb9.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/a-matera-sequestrati-dalla-guardia-di-finanza-17-mila-prodotti-non-conformi_f03316ba-dc28-40db-995d-b3ca7095cbb9.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/cicala-la-basilicata-rafforza-il-suo-ruolo-nella-cooperazione-agricola-internazionale_13cd6717-3879-477e-85b7-2ab84f9bdcfe.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/bochicchio-in-basilicata-rischio-di-desertificazione-industriale_8660b193-a50e-4edc-bb31-8d1efe3c38cd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/pepe-lega-basilicata-i-singhiozzi-di-stellantis-devono-finire_56e216d8-edeb-4b3f-be0d-57a86ef88478.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/in-basilicata-spesa-per-i-regali-di-natale-di-209-euro-a-persona_d7519128-c6d4-46ea-bc40-7cf4322c4a3a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/tra-anci-basilicata-e-coldiretti-intesa-per-leducazione-alimentare-e-ambientale_471ea32a-fee1-47a9-bc70-9fede5d94fed.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/accordo-di-san-martino-cavallo-cisl-ora-un-patto-sociale-per-la-basilicata_c172d8d1-caed-4c44-9551-72cde076dc6e.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/anziano-di-potenza-beffa-due-truffatori-e-li-fa-arrestare_840b1573-f352-48b7-913e-076239eb43d8.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/lacorazza-pd-torniamo-in-campidoglio-per-una-nuova-vertenza-basilicata_5deae0e1-17e0-4033-beee-9bbc2922e070.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/a-maratea-la-nuova-casa-di-comunita-per-il-distretto-lagonegrese-pollino_c5487f37-a709-48a7-9418-b86f5bbf1690.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/forestazione-in-basilicata-otto-milioni-per-i-lavoratori-saap-e-asa_f2906f36-e4c9-4048-bce3-fb97fb132494.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/gusmeroli-stellantis-sara-convocata-in-commissione-alla-camera_70b91686-0928-4584-9f6d-0e320d61fbca.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/legambiente-basilicata-resta-ancora-sul-treno-lento_fd12a132-12f5-47c1-b4d7-abb19a5cc5e1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/a-maratea-la-nuova-casa-di-comunita-per-il-distretto-lagonegrese-pollino-2_d951888c-99e4-402f-8218-02c8898f8a7c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/hanno-120-grammi-di-hascisc-a-matera-due-arrestati-dalla-polizia-dopo_9179e7d4-3f28-420f-ae9c-ae33dad03f65.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-regione-basilicata-situazione-critica-sia-coinvolto-tutto-il-governo_c00cdc21-e274-4f01-97ae-a7be521ecc6b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/fondo-sanitario-nazionale-alla-basilicata-quota-premiale-da-14-milioni_e184cd9b-3bea-4213-90ac-59a785049b3b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_4f5100fe-2d34-4355-90cf-c339c1e727d3.html"
   ],
   "recent": [
     {
@@ -723,6 +723,108 @@
       "title": "A Matera sequestrati dalla Guardia di Finanza 17 mila prodotti non conformi",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-matera-sequestrati-dalla-guardia-di-finanza-17-mila-prodotti-non-conformi_f03316ba-dc28-40db-995d-b3ca7095cbb9.html",
       "sent_at": "2026-12-17T07:46:31+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/cicala-la-basilicata-rafforza-il-suo-ruolo-nella-cooperazione-agricola-internazionale_13cd6717-3879-477e-85b7-2ab84f9bdcfe.html",
+      "title": "Cicala, la Basilicata rafforza il suo ruolo nella cooperazione agricola internazionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/cicala-la-basilicata-rafforza-il-suo-ruolo-nella-cooperazione-agricola-internazionale_13cd6717-3879-477e-85b7-2ab84f9bdcfe.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/bochicchio-in-basilicata-rischio-di-desertificazione-industriale_8660b193-a50e-4edc-bb31-8d1efe3c38cd.html",
+      "title": "Bochicchio, in Basilicata rischio di desertificazione industriale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/bochicchio-in-basilicata-rischio-di-desertificazione-industriale_8660b193-a50e-4edc-bb31-8d1efe3c38cd.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/pepe-lega-basilicata-i-singhiozzi-di-stellantis-devono-finire_56e216d8-edeb-4b3f-be0d-57a86ef88478.html",
+      "title": "Pepe (Lega Basilicata), i singhiozzi di Stellantis devono finire",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/pepe-lega-basilicata-i-singhiozzi-di-stellantis-devono-finire_56e216d8-edeb-4b3f-be0d-57a86ef88478.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/in-basilicata-spesa-per-i-regali-di-natale-di-209-euro-a-persona_d7519128-c6d4-46ea-bc40-7cf4322c4a3a.html",
+      "title": "In Basilicata spesa per i regali di Natale di 209 euro a persona",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/in-basilicata-spesa-per-i-regali-di-natale-di-209-euro-a-persona_d7519128-c6d4-46ea-bc40-7cf4322c4a3a.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/tra-anci-basilicata-e-coldiretti-intesa-per-leducazione-alimentare-e-ambientale_471ea32a-fee1-47a9-bc70-9fede5d94fed.html",
+      "title": "Tra Anci Basilicata e Coldiretti intesa per l'educazione alimentare e ambientale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/tra-anci-basilicata-e-coldiretti-intesa-per-leducazione-alimentare-e-ambientale_471ea32a-fee1-47a9-bc70-9fede5d94fed.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/accordo-di-san-martino-cavallo-cisl-ora-un-patto-sociale-per-la-basilicata_c172d8d1-caed-4c44-9551-72cde076dc6e.html",
+      "title": "Accordo di San Martino: Cavallo (Cisl), ora un Patto sociale per la Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/accordo-di-san-martino-cavallo-cisl-ora-un-patto-sociale-per-la-basilicata_c172d8d1-caed-4c44-9551-72cde076dc6e.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/anziano-di-potenza-beffa-due-truffatori-e-li-fa-arrestare_840b1573-f352-48b7-913e-076239eb43d8.html",
+      "title": "Anziano di Potenza beffa due truffatori e li fa arrestare",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/anziano-di-potenza-beffa-due-truffatori-e-li-fa-arrestare_840b1573-f352-48b7-913e-076239eb43d8.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/lacorazza-pd-torniamo-in-campidoglio-per-una-nuova-vertenza-basilicata_5deae0e1-17e0-4033-beee-9bbc2922e070.html",
+      "title": "Lacorazza (Pd), torniamo in Campidoglio per una nuova 'Vertenza Basilicata'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/lacorazza-pd-torniamo-in-campidoglio-per-una-nuova-vertenza-basilicata_5deae0e1-17e0-4033-beee-9bbc2922e070.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-maratea-la-nuova-casa-di-comunita-per-il-distretto-lagonegrese-pollino_c5487f37-a709-48a7-9418-b86f5bbf1690.html",
+      "title": "A Maratea la nuova Casa di Comunità per il Distretto Lagonegrese-Pollino",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-maratea-la-nuova-casa-di-comunita-per-il-distretto-lagonegrese-pollino_c5487f37-a709-48a7-9418-b86f5bbf1690.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/forestazione-in-basilicata-otto-milioni-per-i-lavoratori-saap-e-asa_f2906f36-e4c9-4048-bce3-fb97fb132494.html",
+      "title": "Forestazione, in Basilicata otto milioni per i lavoratori Saap e Asa",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/forestazione-in-basilicata-otto-milioni-per-i-lavoratori-saap-e-asa_f2906f36-e4c9-4048-bce3-fb97fb132494.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/gusmeroli-stellantis-sara-convocata-in-commissione-alla-camera_70b91686-0928-4584-9f6d-0e320d61fbca.html",
+      "title": "Gusmeroli, Stellantis sarà convocata in commissione alla Camera",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/gusmeroli-stellantis-sara-convocata-in-commissione-alla-camera_70b91686-0928-4584-9f6d-0e320d61fbca.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/legambiente-basilicata-resta-ancora-sul-treno-lento_fd12a132-12f5-47c1-b4d7-abb19a5cc5e1.html",
+      "title": "Legambiente, Basilicata resta ancora sul treno lento",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/legambiente-basilicata-resta-ancora-sul-treno-lento_fd12a132-12f5-47c1-b4d7-abb19a5cc5e1.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-maratea-la-nuova-casa-di-comunita-per-il-distretto-lagonegrese-pollino-2_d951888c-99e4-402f-8218-02c8898f8a7c.html",
+      "title": "A Maratea la nuova Casa di Comunità per il Distretto Lagonegrese-Pollino (2)",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/a-maratea-la-nuova-casa-di-comunita-per-il-distretto-lagonegrese-pollino-2_d951888c-99e4-402f-8218-02c8898f8a7c.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/hanno-120-grammi-di-hascisc-a-matera-due-arrestati-dalla-polizia-dopo_9179e7d4-3f28-420f-ae9c-ae33dad03f65.html",
+      "title": "Hanno 120 grammi di hascisc, a Matera due arrestati dalla Polizia dopo un inseguimento",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/hanno-120-grammi-di-hascisc-a-matera-due-arrestati-dalla-polizia-dopo_9179e7d4-3f28-420f-ae9c-ae33dad03f65.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-regione-basilicata-situazione-critica-sia-coinvolto-tutto-il-governo_c00cdc21-e274-4f01-97ae-a7be521ecc6b.html",
+      "title": "Stellantis: Regione Basilicata, 'situazione critica, sia coinvolto tutto il Governo'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-regione-basilicata-situazione-critica-sia-coinvolto-tutto-il-governo_c00cdc21-e274-4f01-97ae-a7be521ecc6b.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/fondo-sanitario-nazionale-alla-basilicata-quota-premiale-da-14-milioni_e184cd9b-3bea-4213-90ac-59a785049b3b.html",
+      "title": "Fondo Sanitario Nazionale, alla Basilicata quota premiale da 14 milioni",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/fondo-sanitario-nazionale-alla-basilicata-quota-premiale-da-14-milioni_e184cd9b-3bea-4213-90ac-59a785049b3b.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_4f5100fe-2d34-4355-90cf-c339c1e727d3.html",
+      "title": "Urso convoca tavolo auto con Stellantis il 22 gennaio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_4f5100fe-2d34-4355-90cf-c339c1e727d3.html",
+      "sent_at": "2026-12-17T14:52:08+00:00"
     }
   ],
   "last_digest": "2026-12-16"
