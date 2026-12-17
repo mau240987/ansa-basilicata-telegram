@@ -1,9 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/pd-basilicata-eletti-i-segretari-provinciali-ma-gia-si-annuncia-un-ricorso_3c644e7d-10d3-46d1-89b6-57e97ba0b38f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/crisi-politica-a-matera-il-sindaco-prova-a-ricreare-un-governo-stabile_1a61fee4-55b3-4fd5-88b8-4f300f81960b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/desteenazione-giovani-di-basilicata-calabria-e-sicilia-a-confronto_cf5e63fa-9f3f-4673-95c6-fa4cf99405ed.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/bochicchio-si-pensi-agli-stati-generali-delleconomia-lucana_632ac004-9f7c-41d2-bd5d-f2e4338dfe72.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/16/telesca-contestazione-giustissima-ma-potenza-non-sta-cadendo-a-pezzi_3a5d8fe0-ce18-4a3f-be7c-70bb5b435e5f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/16/debito-record-per-spesa-sanitaria-pubblica-ma-i-lucani-pagano-le-cure-da-soli_3a25d49e-27cc-4120-b0a2-e1fc1984cc3b.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/16/ardsu-mensa-disponibile-anche-quando-luniversita-e-chiusa_6657f01d-f849-4604-9d4b-67c5d4c38898.html",
@@ -499,7 +495,11 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/17/hanno-120-grammi-di-hascisc-a-matera-due-arrestati-dalla-polizia-dopo_9179e7d4-3f28-420f-ae9c-ae33dad03f65.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-regione-basilicata-situazione-critica-sia-coinvolto-tutto-il-governo_c00cdc21-e274-4f01-97ae-a7be521ecc6b.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/17/fondo-sanitario-nazionale-alla-basilicata-quota-premiale-da-14-milioni_e184cd9b-3bea-4213-90ac-59a785049b3b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_4f5100fe-2d34-4355-90cf-c339c1e727d3.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_4f5100fe-2d34-4355-90cf-c339c1e727d3.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-pd-basilicata-il-governo-non-puo-aspettare-fino-al-22-gennaio_930b34f1-9af1-4c12-a370-e03294fa494f.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/chiorazzo-su-area-industriale-di-melfi-atteggiamento-passivo-dei-governi_cfbb9e7f-6c14-4d72-98b7-e04a43fde189.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/cucina-lo-chef-massimo-carleo-porta-i-sapori-lucani-a-san-francisco_8a303db9-44ac-46ae-9de4-7780e043b13a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/17/mega-cgil-basilicata-in-cinque-anni-larea-industriale-di-melfi-sara-un-deserto_a4e2486f-ed24-42e4-8a8f-4f1765b63993.html"
   ],
   "recent": [
     {
@@ -825,7 +825,31 @@
       "title": "Urso convoca tavolo auto con Stellantis il 22 gennaio",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/urso-convoca-tavolo-auto-con-stellantis-il-22-gennaio_4f5100fe-2d34-4355-90cf-c339c1e727d3.html",
       "sent_at": "2026-12-17T14:52:08+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-pd-basilicata-il-governo-non-puo-aspettare-fino-al-22-gennaio_930b34f1-9af1-4c12-a370-e03294fa494f.html",
+      "title": "Stellantis: Pd Basilicata, il Governo non può aspettare fino al 22 gennaio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-pd-basilicata-il-governo-non-puo-aspettare-fino-al-22-gennaio_930b34f1-9af1-4c12-a370-e03294fa494f.html",
+      "sent_at": "2026-12-17T19:30:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/chiorazzo-su-area-industriale-di-melfi-atteggiamento-passivo-dei-governi_cfbb9e7f-6c14-4d72-98b7-e04a43fde189.html",
+      "title": "Chiorazzo, su area industriale di Melfi atteggiamento passivo dei governi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/chiorazzo-su-area-industriale-di-melfi-atteggiamento-passivo-dei-governi_cfbb9e7f-6c14-4d72-98b7-e04a43fde189.html",
+      "sent_at": "2026-12-17T19:30:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/cucina-lo-chef-massimo-carleo-porta-i-sapori-lucani-a-san-francisco_8a303db9-44ac-46ae-9de4-7780e043b13a.html",
+      "title": "Cucina: lo chef Massimo Carleo porta i sapori lucani a San Francisco",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/cucina-lo-chef-massimo-carleo-porta-i-sapori-lucani-a-san-francisco_8a303db9-44ac-46ae-9de4-7780e043b13a.html",
+      "sent_at": "2026-12-17T19:30:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/mega-cgil-basilicata-in-cinque-anni-larea-industriale-di-melfi-sara-un-deserto_a4e2486f-ed24-42e4-8a8f-4f1765b63993.html",
+      "title": "Mega (Cgil Basilicata), in cinque anni l'area industriale di Melfi sarà un deserto",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/mega-cgil-basilicata-in-cinque-anni-larea-industriale-di-melfi-sara-un-deserto_a4e2486f-ed24-42e4-8a8f-4f1765b63993.html",
+      "sent_at": "2026-12-17T19:30:49+00:00"
     }
   ],
-  "last_digest": "2026-12-16"
+  "last_digest": "2026-12-17"
 }
