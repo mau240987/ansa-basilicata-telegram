@@ -1,10 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/casino-trasformare-la-cultura-in-un-volano-sempre-piu-efficace-di-occupazione_98059e9b-2757-4989-ab1d-cd4c16286c7f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/lomuti-nel-vulture-si-deve-poter-continuare-a-nascere_78e0a967-70ce-4f8c-a775-0d1d8e12e1a0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/ad-acerenza-12-posti-in-case-per-il-durante-noi-e-dopo-di-noi_c0b01ba2-e19d-4679-9b7a-d9bbe0bd850e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/latronico-metteremo-in-funzione-la-casa-domotica-a-potenza-quanto-prima_a09d5de3-93ea-4cb2-900a-b31167ef529b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/gallo-apre-la-sesta-edizione-della-rassegna-sartoria-teatrale-di-potenza_06918cf1-d8ca-4771-af55-da7d97054443.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/17/corruzione-a-potenza-riesame-no-ai-domiciliari-per-assessore-comunale_34aaea6a-7a23-4a2e-bb9e-7f55174dd398.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/17/natale-a-potenza-con-670-appuntamenti-dal-villaggio-agli-eventi-musicali_e2a35952-4e7b-4baf-9c2c-719710ee7006.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/17/cicala-passi-avanti-per-il-contratto-della-forestazione-lucana_b098f0e4-23c9-4774-a15a-5273775d0fd2.html",
@@ -499,7 +494,12 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/18/polese-ora-e-realta-limpegno-preso-per-la-casa-di-comunita-hub-di-maratea_7d797336-6285-497b-bd49-e9cec9f423c3.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/18/chiorazzo-non-sottovalutare-i-segnali-di-indebolimento-dei-servizi-ospedalieri_2b95c9f9-075f-423c-8d6e-a70e1a996a9b.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-marrese-la-destra-nega-ai-lucani-il-riconoscimento-che-meritano_ee4b1a26-ff2f-4d95-ba3c-337e15e83f14.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-tataranno-anche-i-prossimi-passaggi-avvengano-senza-ritardi_ffb1dc07-43c9-4551-8de4-1ddb1a93bd83.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-tataranno-anche-i-prossimi-passaggi-avvengano-senza-ritardi_ffb1dc07-43c9-4551-8de4-1ddb1a93bd83.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/meteore-a-matera-la-prima-camera-prisma-della-basilicata_2d9d44d6-439f-4d06-ab48-8afb2b8e40eb.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/potenza-sicura-un-protocollo-firmato-da-prefettura-e-comune_989b9349-8970-4061-bb64-a58ff4b83eeb.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/al-comune-di-potenza-43-assunzioni-una-scelta-che-guarda-al-futuro_24f729e4-2402-44ae-a085-1e3fbe5c3683.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/stellantis-melfi-vescovo-il-futuro-non-puo-dipendere-solo-dallandamento-del_590b29d2-ad08-4710-ae49-ce68632a9c6d.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/monsignor-carbonaro-la-sicurezza-non-e-un-costo-da-contenere-ma-un-dovere-etico_67097ad3-3234-4f99-8c5d-a4c2f3f69b41.html"
   ],
   "recent": [
     {
@@ -795,7 +795,37 @@
       "title": "Frana di Pisticci: Tataranno, anche i prossimi passaggi avvengano senza ritardi",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-tataranno-anche-i-prossimi-passaggi-avvengano-senza-ritardi_ffb1dc07-43c9-4551-8de4-1ddb1a93bd83.html",
       "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/meteore-a-matera-la-prima-camera-prisma-della-basilicata_2d9d44d6-439f-4d06-ab48-8afb2b8e40eb.html",
+      "title": "Meteore: a Matera la prima camera Prisma della Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/meteore-a-matera-la-prima-camera-prisma-della-basilicata_2d9d44d6-439f-4d06-ab48-8afb2b8e40eb.html",
+      "sent_at": "2026-12-18T19:56:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/potenza-sicura-un-protocollo-firmato-da-prefettura-e-comune_989b9349-8970-4061-bb64-a58ff4b83eeb.html",
+      "title": "'Potenza sicura', un Protocollo firmato da Prefettura e Comune",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/potenza-sicura-un-protocollo-firmato-da-prefettura-e-comune_989b9349-8970-4061-bb64-a58ff4b83eeb.html",
+      "sent_at": "2026-12-18T19:56:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/al-comune-di-potenza-43-assunzioni-una-scelta-che-guarda-al-futuro_24f729e4-2402-44ae-a085-1e3fbe5c3683.html",
+      "title": "Al Comune di Potenza 43 assunzioni, 'una scelta che guarda al futuro'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/al-comune-di-potenza-43-assunzioni-una-scelta-che-guarda-al-futuro_24f729e4-2402-44ae-a085-1e3fbe5c3683.html",
+      "sent_at": "2026-12-18T19:56:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/stellantis-melfi-vescovo-il-futuro-non-puo-dipendere-solo-dallandamento-del_590b29d2-ad08-4710-ae49-ce68632a9c6d.html",
+      "title": "Stellantis Melfi: vescovo, il futuro non può dipendere solo dall'andamento del mercato",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/stellantis-melfi-vescovo-il-futuro-non-puo-dipendere-solo-dallandamento-del_590b29d2-ad08-4710-ae49-ce68632a9c6d.html",
+      "sent_at": "2026-12-18T19:56:27+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/monsignor-carbonaro-la-sicurezza-non-e-un-costo-da-contenere-ma-un-dovere-etico_67097ad3-3234-4f99-8c5d-a4c2f3f69b41.html",
+      "title": "Monsignor Carbonaro, la sicurezza non è un costo da contenere ma un dovere etico",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/monsignor-carbonaro-la-sicurezza-non-e-un-costo-da-contenere-ma-un-dovere-etico_67097ad3-3234-4f99-8c5d-a4c2f3f69b41.html",
+      "sent_at": "2026-12-18T19:56:27+00:00"
     }
   ],
-  "last_digest": "2026-12-17"
+  "last_digest": "2026-12-18"
 }
