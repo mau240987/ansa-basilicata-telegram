@@ -1,23 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/tra-potenza-e-denver-gemellaggio-che-si-rinforza-tra-i-fornelli_431b8237-a2b3-4633-a850-8092c050e11d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/dalla-basilicata-i-nuovi-motori-a-propulsione-ibrida-per-la-nautica-sostenibile_1e452b93-e52c-4cac-9c96-2e3fd2b39c98.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/pd-basilicata-manca-dobbiamo-ripartire-dalla-comunita-dei-dem_7775b464-675b-4830-8ca0-2d1da36b4453.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/sp3-in-sicurezza-puo-riaprire-la-strada-tra-maratea-e-trecchina_c082e70f-78b7-4652-9352-039c6d7345f4.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/lacorazza-a-manca-nel-potentino-sono-state-cambiate-le-regole_af1489db-6cca-471e-ab33-336e64e17715.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/spi-cgil-le-rivendicazioni-su-pensioni-e-sanita-in-piazza-a-matera_b79231ac-a2b5-4f99-a969-f9cc20f64d2a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/col-progetto-telu-la-conoscenza-dei-terremoti-diventa-esperienza_d51a4242-0524-4a77-b643-c040884c8120.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/m5s-un-tavolo-tecnico-regionale-permanente-per-gli-ex-rmi-e-tsi_9ced3be2-82c7-4bfa-bf6d-10e56d5ca3f8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/16/casa-domotica-a-potenza-un-primo-confronto-tra-comune-e-regione_64271222-783d-4236-94c9-ecd167270c28.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/gdf-potenza-sequestrati-oltre-1.200-litri-di-gasolio-agevolato-per-lagricoltura_e2258652-89b4-48bd-8206-7bc85a1b7fbb.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/latronico-per-la-sanita-lucana-centrale-il-ruolo-delle-nuove-case-di-comunita_681c5ed2-50ad-49c6-a0dd-8e8ac2c83465.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/autoriparazione-in-basilicata-1.116-officine-per-la-sfida-della-transizione_8e318a74-56c2-48b9-8973-6972e578900b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/uil-basilicata-questione-meridionale-resta-una-delle-grandi-emergenze-nazionali_0a17f47e-5448-484f-ac75-555c972fb51d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/energia-bardi-alla-basilicata-il-diritto-di-essere-protagonista-delle-grandi-scelte_9a70c655-1b78-4a42-9773-65a3ada9fcf4.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/energia-mongiello-la-transizione-non-va-subita-ma-va-governata_98c64afe-db5b-4f0c-8dd9-77e2660f58be.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/bardi-lautonomia-sia-temperata-differenze-non-diventino-disuguaglianze_363b2022-ac65-49b7-b303-bbe3b5502a83.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/insegnante-morta-a-36-anni-dopo-farmaco-abortivo-attesa-lautopsia_87563d6c-1bdb-4e42-8701-51c944417a8a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/cgil-basilicata-non-puo-esistere-unautonomia-differenziata-temperata_571e1005-b9ef-4a31-b15d-71c3fecb18da.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/17/casino-trasformare-la-cultura-in-un-volano-sempre-piu-efficace-di-occupazione_98059e9b-2757-4989-ab1d-cd4c16286c7f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/17/lomuti-nel-vulture-si-deve-poter-continuare-a-nascere_78e0a967-70ce-4f8c-a775-0d1d8e12e1a0.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/17/ad-acerenza-12-posti-in-case-per-il-durante-noi-e-dopo-di-noi_c0b01ba2-e19d-4679-9b7a-d9bbe0bd850e.html",
@@ -499,51 +481,27 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/17/mega-cgil-basilicata-in-cinque-anni-larea-industriale-di-melfi-sara-un-deserto_a4e2486f-ed24-42e4-8a8f-4f1765b63993.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/18/basilicata-bochicchio-garantire-la-continuita-dei-servizi-degli-ambiti-sociali_ecf07b4a-eac5-4d4f-9d13-9044b7324eae.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/18/prodotti-agroalimentari-tradizionali-un-portale-dellalsia_b7264359-c77f-478b-88e7-898c193c2d77.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/18/matera-2026-cinque-bande-e-un-ensemble-dal-marocco-in-festa-nei-sassi_4cc1a251-3647-44b0-9b9f-ada644d4f344.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/matera-2026-cinque-bande-e-un-ensemble-dal-marocco-in-festa-nei-sassi_4cc1a251-3647-44b0-9b9f-ada644d4f344.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/emigrazioni-vincenti-a-castelmezzano-un-museo-nel-nome-di-renato-cantore_69cfb7c6-d3e8-418b-b81b-01f79590269c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/incidente-stradale-nel-potentino-un-morto-e-tre-feriti_3400e9b7-c92c-4376-a511-b78d6a42889d.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/sanita-latronico-puntiamo-sullinnovazione-tecnologica-e-sullalta-formazione_de68a139-7684-4e8b-a231-5e87a09ad055.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-amendola-pd-il-governo-nega-alla-basilicata-il-30-dellires_646a45f1-ebc5-49b6-b6a0-1f1685014110.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-fi-basilicata-il-nostro-obiettivo-e-lintero-gettito-fiscale_e425cebb-6b8a-44f5-8734-44b8387c6ebd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/difesa-cibernetica-intesa-regione-basilicata-polizia_d6d7003d-f31a-47f4-966d-f8b7c303bd95.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-parere-favorevole-per-la-messa-in-sicurezza_fbc76ad3-898f-4b5b-aff7-e43514c932be.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/trenitalia-in-basilicata-attivo-il-sistema-di-acquisto-tap-tap_c7c185db-50e1-4e3e-a880-28c976cf48dd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/matera-2026-confapi-e-fiavet-piu-trasparenza-sui-fondi-per-gli_3a3e2dda-e67a-46c5-a3d4-d8383835e9a1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/un-monumento-ai-caduti-sul-lavoro-in-basilicata_a7d20f5c-f3f3-44c9-a234-7923f302ef59.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/un-libro-bianco-per-una-nuova-politica-agricola-regionale_f9ebbeeb-158e-45d7-a684-e841f00b040a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/a-natale-vince-la-tradizione-panettoni-e-pandoro-classici-i-piu-scelti_e10f99df-43d2-4d3b-bea6-ea626b8cabcf.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/leditrice-materana-antonella-santarcangelo-nominata-cavaliere_d45842d6-bfe5-4bca-bce4-33dd31b9372b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/scuola-contrasto-alla-violenza-a-matera-nasce-un-help-point_efdfd6a2-5e40-497f-8c69-85425d2b697a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/polese-ora-e-realta-limpegno-preso-per-la-casa-di-comunita-hub-di-maratea_7d797336-6285-497b-bd49-e9cec9f423c3.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/chiorazzo-non-sottovalutare-i-segnali-di-indebolimento-dei-servizi-ospedalieri_2b95c9f9-075f-423c-8d6e-a70e1a996a9b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-marrese-la-destra-nega-ai-lucani-il-riconoscimento-che-meritano_ee4b1a26-ff2f-4d95-ba3c-337e15e83f14.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-tataranno-anche-i-prossimi-passaggi-avvengano-senza-ritardi_ffb1dc07-43c9-4551-8de4-1ddb1a93bd83.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/lacorazza-immediato-confronto-sulla-chiusura-di-stellantis_28e5fea4-0db4-473a-9572-e0c83db7e3e3.html",
-      "title": "Lacorazza, immediato confronto sulla chiusura di Stellantis",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/lacorazza-immediato-confronto-sulla-chiusura-di-stellantis_28e5fea4-0db4-473a-9572-e0c83db7e3e3.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/bochicchio-aiuti-dalla-regione-per-alleggerire-il-peso-degli-affitti_e428655f-317c-44ef-9912-0258d554fe87.html",
-      "title": "Bochicchio, aiuti dalla Regione per alleggerire il peso degli affitti",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/bochicchio-aiuti-dalla-regione-per-alleggerire-il-peso-degli-affitti_e428655f-317c-44ef-9912-0258d554fe87.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/matera-2026-un-manifesto-per-il-futuro-dellarte-contemporanea_53a7897a-9328-467b-8951-e1f47d369f98.html",
-      "title": "Matera 2026: un Manifesto per il futuro dell'arte contemporanea",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/matera-2026-un-manifesto-per-il-futuro-dellarte-contemporanea_53a7897a-9328-467b-8951-e1f47d369f98.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/stop-a-stellantis-uil-e-uilm-ulteriore-segnale-negativo-per-lautomotive_7b102cda-2913-4cc0-a893-f6a29c9316fd.html",
-      "title": "Stop a Stellantis: Uil e Uilm, ulteriore segnale negativo per l'automotive",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stop-a-stellantis-uil-e-uilm-ulteriore-segnale-negativo-per-lautomotive_7b102cda-2913-4cc0-a893-f6a29c9316fd.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/in-basilicata-nel-26-oltre-50-milioni-di-euro-per-le-imprese-agricole_a4302bd8-45f0-457c-b267-c6e3bced5373.html",
-      "title": "In Basilicata nel '26 oltre 50 milioni di euro per le imprese agricole",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/in-basilicata-nel-26-oltre-50-milioni-di-euro-per-le-imprese-agricole_a4302bd8-45f0-457c-b267-c6e3bced5373.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-pd-basilicata-il-governo-apra-un-tavolo-sullautomotive_9e6868e0-81cc-4200-a905-10cad1ea8878.html",
-      "title": "Stellantis: Pd Basilicata, il Governo apra un tavolo sull'automotive",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-pd-basilicata-il-governo-apra-un-tavolo-sullautomotive_9e6868e0-81cc-4200-a905-10cad1ea8878.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html",
-      "title": "Stellantis Melfi: M5S, la Regione Basilicata convochi subito il tavolo territoriale",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/16/stellantis-melfi-m5s-la-regione-basilicata-convochi-subito-il-tavolo-territoriale_795096ff-43f3-423d-a9cd-031cb84cf074.html",
-      "sent_at": "2026-12-16T11:00:30+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/16/assemblea-lucana-no-cpr-a-palazzo-san-gervasio-criticita-e-abusi_e4322749-8384-49a3-90d0-ddfb6e11ef84.html",
       "title": "Assemblea Lucana No Cpr, a Palazzo San Gervasio criticità e abusi",
@@ -729,6 +687,114 @@
       "title": "Matera 2026: cinque bande e un ensemble dal Marocco in festa nei Sassi",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/matera-2026-cinque-bande-e-un-ensemble-dal-marocco-in-festa-nei-sassi_4cc1a251-3647-44b0-9b9f-ada644d4f344.html",
       "sent_at": "2026-12-18T08:37:11+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/emigrazioni-vincenti-a-castelmezzano-un-museo-nel-nome-di-renato-cantore_69cfb7c6-d3e8-418b-b81b-01f79590269c.html",
+      "title": "'Emigrazioni vincenti', a Castelmezzano un Museo nel nome di Renato Cantore",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/emigrazioni-vincenti-a-castelmezzano-un-museo-nel-nome-di-renato-cantore_69cfb7c6-d3e8-418b-b81b-01f79590269c.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/incidente-stradale-nel-potentino-un-morto-e-tre-feriti_3400e9b7-c92c-4376-a511-b78d6a42889d.html",
+      "title": "Incidente stradale nel Potentino, un morto e tre feriti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/incidente-stradale-nel-potentino-un-morto-e-tre-feriti_3400e9b7-c92c-4376-a511-b78d6a42889d.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/sanita-latronico-puntiamo-sullinnovazione-tecnologica-e-sullalta-formazione_de68a139-7684-4e8b-a231-5e87a09ad055.html",
+      "title": "Sanità: Latronico, puntiamo sull'innovazione tecnologica e sull'alta formazione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/sanita-latronico-puntiamo-sullinnovazione-tecnologica-e-sullalta-formazione_de68a139-7684-4e8b-a231-5e87a09ad055.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-amendola-pd-il-governo-nega-alla-basilicata-il-30-dellires_646a45f1-ebc5-49b6-b6a0-1f1685014110.html",
+      "title": "Petrolio: Amendola (Pd), il governo nega alla Basilicata il 30% dell'ires",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-amendola-pd-il-governo-nega-alla-basilicata-il-30-dellires_646a45f1-ebc5-49b6-b6a0-1f1685014110.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-fi-basilicata-il-nostro-obiettivo-e-lintero-gettito-fiscale_e425cebb-6b8a-44f5-8734-44b8387c6ebd.html",
+      "title": "Petrolio: FI Basilicata, il nostro obiettivo è l'intero gettito fiscale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-fi-basilicata-il-nostro-obiettivo-e-lintero-gettito-fiscale_e425cebb-6b8a-44f5-8734-44b8387c6ebd.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/difesa-cibernetica-intesa-regione-basilicata-polizia_d6d7003d-f31a-47f4-966d-f8b7c303bd95.html",
+      "title": "Difesa cibernetica: intesa Regione Basilicata-Polizia",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/difesa-cibernetica-intesa-regione-basilicata-polizia_d6d7003d-f31a-47f4-966d-f8b7c303bd95.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-parere-favorevole-per-la-messa-in-sicurezza_fbc76ad3-898f-4b5b-aff7-e43514c932be.html",
+      "title": "Frana di Pisticci: parere favorevole per la messa in sicurezza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-parere-favorevole-per-la-messa-in-sicurezza_fbc76ad3-898f-4b5b-aff7-e43514c932be.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/trenitalia-in-basilicata-attivo-il-sistema-di-acquisto-tap-tap_c7c185db-50e1-4e3e-a880-28c976cf48dd.html",
+      "title": "Trenitalia: in Basilicata attivo il sistema di acquisto Tap & Tap",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/trenitalia-in-basilicata-attivo-il-sistema-di-acquisto-tap-tap_c7c185db-50e1-4e3e-a880-28c976cf48dd.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/matera-2026-confapi-e-fiavet-piu-trasparenza-sui-fondi-per-gli_3a3e2dda-e67a-46c5-a3d4-d8383835e9a1.html",
+      "title": "Matera 2026: Confapi e Fiavet, più trasparenza sui fondi per gli eventi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/matera-2026-confapi-e-fiavet-piu-trasparenza-sui-fondi-per-gli_3a3e2dda-e67a-46c5-a3d4-d8383835e9a1.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/un-monumento-ai-caduti-sul-lavoro-in-basilicata_a7d20f5c-f3f3-44c9-a234-7923f302ef59.html",
+      "title": "Un monumento ai Caduti sul lavoro in Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/un-monumento-ai-caduti-sul-lavoro-in-basilicata_a7d20f5c-f3f3-44c9-a234-7923f302ef59.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/un-libro-bianco-per-una-nuova-politica-agricola-regionale_f9ebbeeb-158e-45d7-a684-e841f00b040a.html",
+      "title": "Un Libro Bianco per una nuova politica agricola regionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/un-libro-bianco-per-una-nuova-politica-agricola-regionale_f9ebbeeb-158e-45d7-a684-e841f00b040a.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/a-natale-vince-la-tradizione-panettoni-e-pandoro-classici-i-piu-scelti_e10f99df-43d2-4d3b-bea6-ea626b8cabcf.html",
+      "title": "A Natale vince la tradizione, panettoni e pandoro classici i più scelti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/a-natale-vince-la-tradizione-panettoni-e-pandoro-classici-i-piu-scelti_e10f99df-43d2-4d3b-bea6-ea626b8cabcf.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/leditrice-materana-antonella-santarcangelo-nominata-cavaliere_d45842d6-bfe5-4bca-bce4-33dd31b9372b.html",
+      "title": "L'editrice materana Antonella Santarcangelo nominata Cavaliere",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/leditrice-materana-antonella-santarcangelo-nominata-cavaliere_d45842d6-bfe5-4bca-bce4-33dd31b9372b.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/scuola-contrasto-alla-violenza-a-matera-nasce-un-help-point_efdfd6a2-5e40-497f-8c69-85425d2b697a.html",
+      "title": "Scuola: contrasto alla violenza, a Matera nasce un Help Point",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/scuola-contrasto-alla-violenza-a-matera-nasce-un-help-point_efdfd6a2-5e40-497f-8c69-85425d2b697a.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/polese-ora-e-realta-limpegno-preso-per-la-casa-di-comunita-hub-di-maratea_7d797336-6285-497b-bd49-e9cec9f423c3.html",
+      "title": "Polese, ora è realtà l'impegno preso per la Casa di Comunità Hub di Maratea",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/polese-ora-e-realta-limpegno-preso-per-la-casa-di-comunita-hub-di-maratea_7d797336-6285-497b-bd49-e9cec9f423c3.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/chiorazzo-non-sottovalutare-i-segnali-di-indebolimento-dei-servizi-ospedalieri_2b95c9f9-075f-423c-8d6e-a70e1a996a9b.html",
+      "title": "Chiorazzo, non sottovalutare i segnali di indebolimento dei servizi ospedalieri",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/chiorazzo-non-sottovalutare-i-segnali-di-indebolimento-dei-servizi-ospedalieri_2b95c9f9-075f-423c-8d6e-a70e1a996a9b.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-marrese-la-destra-nega-ai-lucani-il-riconoscimento-che-meritano_ee4b1a26-ff2f-4d95-ba3c-337e15e83f14.html",
+      "title": "Petrolio: Marrese, la destra nega ai lucani il riconoscimento che meritano",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/petrolio-marrese-la-destra-nega-ai-lucani-il-riconoscimento-che-meritano_ee4b1a26-ff2f-4d95-ba3c-337e15e83f14.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-tataranno-anche-i-prossimi-passaggi-avvengano-senza-ritardi_ffb1dc07-43c9-4551-8de4-1ddb1a93bd83.html",
+      "title": "Frana di Pisticci: Tataranno, anche i prossimi passaggi avvengano senza ritardi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/18/frana-di-pisticci-tataranno-anche-i-prossimi-passaggi-avvengano-senza-ritardi_ffb1dc07-43c9-4551-8de4-1ddb1a93bd83.html",
+      "sent_at": "2026-12-18T15:20:49+00:00"
     }
   ],
   "last_digest": "2026-12-17"
