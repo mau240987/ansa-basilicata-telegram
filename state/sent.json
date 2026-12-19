@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/lega-basilicata-sulle-scelte-energetiche-giusto-chiedere-un-ruolo-incisivo_affac2bf-1c2d-4a44-b46c-64237ab793a6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/energia-bochicchio-difendiamo-imprese-e-lavoro-dal-caro-carburanti_747cd53c-a60a-431d-941c-0927f4ba0b0d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/m5s-dalle-parole-di-bardi-e-mongiello-emerge-il-paradosso-lucano_5dd62c8e-689a-4384-9668-d502206a2d5e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/in-basilicata-costituita-la-commissione-dellordinamento-penitenziario_f0d3da39-46b2-4d31-b914-168959e1de73.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/17/assessore-latronico-la-sanita-lucana-regge-e-investe-sul-futuro_9c5f4518-4367-4989-aa12-f194aa63373f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/18/truffa-a-unanziana-a-matera-tre-giovani-foggiani-arrestati-dai-carabinieri_d69a30c9-181d-4248-b203-7269106a4a14.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/18/prostituzione-a-rionero-un-uomo-ai-domiciliari-e-sequestrati-253-mila-euro_a7acaa91-3448-4ef0-a5fe-2ae426989b57.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/18/ferrovie-bochicchio-basilicata-molto-indietro-su-alta-velocita-e-collegamenti_85a79790-3871-47bb-a1ed-daca1fe0f7e3.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/18/il-vescovo-fanelli-fragilita-e-poverta-richiedono-attenzione-istituzionale_080684a9-a80b-42bf-b76f-9bd2119dfca9.html",
@@ -499,7 +493,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/18/monsignor-carbonaro-la-sicurezza-non-e-un-costo-da-contenere-ma-un-dovere-etico_67097ad3-3234-4f99-8c5d-a4c2f3f69b41.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/19/gdf-potenza-sequestrati-tremila-prodotti-pericolosi_99d8744d-2ec8-4215-abce-dd19b43da3d5.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/19/trasporto-pubblico-a-matera-bochicchio-regione-e-comune-chiariscano-le-responsabilita_33c77298-71c0-41ef-b535-37b0805f1a07.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/19/suoni-segni-a-tito-simona-molinari-apre-la-rassegna-culturale_dd0c47e3-105c-468d-9a97-3f8dcbb303b5.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/suoni-segni-a-tito-simona-molinari-apre-la-rassegna-culturale_dd0c47e3-105c-468d-9a97-3f8dcbb303b5.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/dissesto-idrogeologico-odg-lomuti-1016-milioni-per-la-basilicata_0af11dab-f7e5-41b3-8f61-ef07e6ddc83c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/zootecnia-lucana-linnovazione-al-centro-delle-iniziative-di-ara-basilicata-e-regione_4c031ae5-30c3-4dbe-af5d-a42eb15a6e7c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/natale-in-ospedale-fadoi-basilicata-piu-lavoro-e-medici-sotto-pressione_a613e910-bfd9-4de3-8194-a8792a112886.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-lacorazza-pd-la-basilicata-va-rispettata_bfdda1a9-a6f0-4c67-bb12-37ce604fb40e.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-chiorazzo-aboliamo-laccise-sui-carburanti-per-i-lucani_1ed7e156-25b5-4a37-861a-f2578fb86004.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-amendola-pd-la-destra-lascia-alla-basilicata-lascia-solo-promesse_8d484722-b286-437b-98db-c84e89aa584b.html"
   ],
   "recent": [
     {
@@ -801,6 +801,42 @@
       "title": "Suoni & Segni, a Tito Simona Molinari apre la rassegna culturale",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/suoni-segni-a-tito-simona-molinari-apre-la-rassegna-culturale_dd0c47e3-105c-468d-9a97-3f8dcbb303b5.html",
       "sent_at": "2026-12-19T08:22:31+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/dissesto-idrogeologico-odg-lomuti-1016-milioni-per-la-basilicata_0af11dab-f7e5-41b3-8f61-ef07e6ddc83c.html",
+      "title": "Dissesto idrogeologico: odg Lomuti, 101,6 milioni per la Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/dissesto-idrogeologico-odg-lomuti-1016-milioni-per-la-basilicata_0af11dab-f7e5-41b3-8f61-ef07e6ddc83c.html",
+      "sent_at": "2026-12-19T14:27:19+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/zootecnia-lucana-linnovazione-al-centro-delle-iniziative-di-ara-basilicata-e-regione_4c031ae5-30c3-4dbe-af5d-a42eb15a6e7c.html",
+      "title": "Zootecnia lucana: l'innovazione al centro delle iniziative di Ara Basilicata e Regione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/zootecnia-lucana-linnovazione-al-centro-delle-iniziative-di-ara-basilicata-e-regione_4c031ae5-30c3-4dbe-af5d-a42eb15a6e7c.html",
+      "sent_at": "2026-12-19T14:27:19+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/natale-in-ospedale-fadoi-basilicata-piu-lavoro-e-medici-sotto-pressione_a613e910-bfd9-4de3-8194-a8792a112886.html",
+      "title": "Natale in ospedale: Fadoi Basilicata, più lavoro e medici sotto pressione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/natale-in-ospedale-fadoi-basilicata-piu-lavoro-e-medici-sotto-pressione_a613e910-bfd9-4de3-8194-a8792a112886.html",
+      "sent_at": "2026-12-19T14:27:19+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-lacorazza-pd-la-basilicata-va-rispettata_bfdda1a9-a6f0-4c67-bb12-37ce604fb40e.html",
+      "title": "Petrolio: Lacorazza (Pd), la Basilicata va rispettata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-lacorazza-pd-la-basilicata-va-rispettata_bfdda1a9-a6f0-4c67-bb12-37ce604fb40e.html",
+      "sent_at": "2026-12-19T14:27:19+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-chiorazzo-aboliamo-laccise-sui-carburanti-per-i-lucani_1ed7e156-25b5-4a37-861a-f2578fb86004.html",
+      "title": "Petrolio: Chiorazzo, aboliamo l'accise sui carburanti per i lucani",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-chiorazzo-aboliamo-laccise-sui-carburanti-per-i-lucani_1ed7e156-25b5-4a37-861a-f2578fb86004.html",
+      "sent_at": "2026-12-19T14:27:19+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-amendola-pd-la-destra-lascia-alla-basilicata-lascia-solo-promesse_8d484722-b286-437b-98db-c84e89aa584b.html",
+      "title": "Petrolio: Amendola (Pd), la destra lascia alla Basilicata lascia solo promesse",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-amendola-pd-la-destra-lascia-alla-basilicata-lascia-solo-promesse_8d484722-b286-437b-98db-c84e89aa584b.html",
+      "sent_at": "2026-12-19T14:27:19+00:00"
     }
   ],
   "last_digest": "2026-12-18"
