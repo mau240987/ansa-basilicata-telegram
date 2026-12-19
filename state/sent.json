@@ -1,6 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/18/ferrovie-bochicchio-basilicata-molto-indietro-su-alta-velocita-e-collegamenti_85a79790-3871-47bb-a1ed-daca1fe0f7e3.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/18/il-vescovo-fanelli-fragilita-e-poverta-richiedono-attenzione-istituzionale_080684a9-a80b-42bf-b76f-9bd2119dfca9.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/18/viabilita-nel-potentino-conclusi-lavori-sulla-sp-13-di-castelmezzano_7fc61a48-153c-4970-9131-31f831b2e982.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/18/salute-e-disabilita-latronico-mettiamo-la-persona-al-centro_77e988e2-d7e7-480f-acf4-8aeb1b1f5639.html",
@@ -499,33 +498,10 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-lacorazza-pd-la-basilicata-va-rispettata_bfdda1a9-a6f0-4c67-bb12-37ce604fb40e.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-chiorazzo-aboliamo-laccise-sui-carburanti-per-i-lucani_1ed7e156-25b5-4a37-861a-f2578fb86004.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/19/petrolio-amendola-pd-la-destra-lascia-alla-basilicata-lascia-solo-promesse_8d484722-b286-437b-98db-c84e89aa584b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/19/basilicata-la-giunta-ha-approvato-il-bilancio-di-previsione-2027-2029_100a2f9c-b50d-4e18-b76e-b693af11e519.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/basilicata-la-giunta-ha-approvato-il-bilancio-di-previsione-2027-2029_100a2f9c-b50d-4e18-b76e-b693af11e519.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/19/da-muro-lucano-a-buenos-aires-le-radici-italiane-del-boca-juniors_57701ab9-4fdb-4849-a91e-e9236596871e.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-pd-basilicata-il-governo-non-puo-aspettare-fino-al-22-gennaio_930b34f1-9af1-4c12-a370-e03294fa494f.html",
-      "title": "Stellantis: Pd Basilicata, il Governo non può aspettare fino al 22 gennaio",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/stellantis-pd-basilicata-il-governo-non-puo-aspettare-fino-al-22-gennaio_930b34f1-9af1-4c12-a370-e03294fa494f.html",
-      "sent_at": "2026-12-17T19:30:49+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/chiorazzo-su-area-industriale-di-melfi-atteggiamento-passivo-dei-governi_cfbb9e7f-6c14-4d72-98b7-e04a43fde189.html",
-      "title": "Chiorazzo, su area industriale di Melfi atteggiamento passivo dei governi",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/chiorazzo-su-area-industriale-di-melfi-atteggiamento-passivo-dei-governi_cfbb9e7f-6c14-4d72-98b7-e04a43fde189.html",
-      "sent_at": "2026-12-17T19:30:49+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/cucina-lo-chef-massimo-carleo-porta-i-sapori-lucani-a-san-francisco_8a303db9-44ac-46ae-9de4-7780e043b13a.html",
-      "title": "Cucina: lo chef Massimo Carleo porta i sapori lucani a San Francisco",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/cucina-lo-chef-massimo-carleo-porta-i-sapori-lucani-a-san-francisco_8a303db9-44ac-46ae-9de4-7780e043b13a.html",
-      "sent_at": "2026-12-17T19:30:49+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/17/mega-cgil-basilicata-in-cinque-anni-larea-industriale-di-melfi-sara-un-deserto_a4e2486f-ed24-42e4-8a8f-4f1765b63993.html",
-      "title": "Mega (Cgil Basilicata), in cinque anni l'area industriale di Melfi sarà un deserto",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/17/mega-cgil-basilicata-in-cinque-anni-larea-industriale-di-melfi-sara-un-deserto_a4e2486f-ed24-42e4-8a8f-4f1765b63993.html",
-      "sent_at": "2026-12-17T19:30:49+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/18/basilicata-bochicchio-garantire-la-continuita-dei-servizi-degli-ambiti-sociali_ecf07b4a-eac5-4d4f-9d13-9044b7324eae.html",
       "title": "Bochicchio, garantire la continuità dei servizi degli ambiti sociali",
@@ -741,7 +717,13 @@
       "title": "Basilicata: la Giunta ha approvato il Bilancio di previsione 2027-2029",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/basilicata-la-giunta-ha-approvato-il-bilancio-di-previsione-2027-2029_100a2f9c-b50d-4e18-b76e-b693af11e519.html",
       "sent_at": "2026-12-19T18:41:06+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/19/da-muro-lucano-a-buenos-aires-le-radici-italiane-del-boca-juniors_57701ab9-4fdb-4849-a91e-e9236596871e.html",
+      "title": "Da Muro Lucano a Buenos Aires, le radici italiane del Boca Juniors",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/19/da-muro-lucano-a-buenos-aires-le-radici-italiane-del-boca-juniors_57701ab9-4fdb-4849-a91e-e9236596871e.html",
+      "sent_at": "2026-12-19T21:42:33+00:00"
     }
   ],
-  "last_digest": "2026-12-18"
+  "last_digest": "2026-12-19"
 }
