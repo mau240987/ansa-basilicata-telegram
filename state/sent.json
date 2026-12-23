@@ -1,18 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/manovra-mattia-un-investimento-mai-visto-per-agricoltura-e-pesca_2f7878c1-10ea-459d-96d6-1cea86d1756d.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/mezzi-agricoli-rubati-nel-barese-e-portati-in-romania-smantellata-banda_42dca2ed-4fda-4e80-83dc-efc760ef9ace.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/bochicchio-nuova-gara-in-ritardo-per-il-trasporto-pubblico-servono-tempi-certi_c9afd51d-1851-43a4-9243-1a71ce7c2ba0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/il-tartufo-bianco-pregiato-di-basilicata-da-domani-a-matera-la-terza-edizione_29e4ecb9-b0a0-4300-8415-03e2d941e6f0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/dispositivi-medici-lirccs-crob-a-napoli-per-linfoday-dellagenas_4b8f90ed-ac04-42a2-b091-48bb87f836c4.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/matera-le-cartoline-dei-bambini-raccontano-il-mediterraneo_10a5852b-0269-4193-b430-ef5ea020773a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/matera-lorchestra-fondazione-pavarotti-in-concerto-al-gervasio_603a43ee-4fef-479d-b17b-37b13949b2cf.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/casa-della-comunita-di-lagonegro-lacorazza-un-passo-da-tempo-sollecitato_f0b8f088-a199-46f5-9fd9-132a8698e408.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/casino-importante-lattivazione-a-matera-dellambulatorio-di-cardiologia-pediatrica_587e8ab3-a38c-4b6a-9390-4e16fd41d58f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/pisticci-una-targa-per-ricordare-la-frana-di-50-anni-fa_5cfaaa2a-5898-4b07-af53-8010572d475f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/siderpotenza-confindustria-il-caro-energia-allarme-per-lindustria-lucana_42ec648c-c383-42f1-af9d-b6e360b8c0d3.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/nel-consiglio-comunale-di-potenza-entra-roberta-pecora-bcc_927c3127-22d3-4d81-b9dd-a0dbbf4fda7e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/agricoltura-in-basilicata-25-milioni-contro-il-caro-carburante_ac12a69d-aa3d-433b-aa5d-b99e06bc7932.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/19/acquedotto-lucano-lassemblea-dei-soci-rinviata-al-9-dicembre_e3391db5-18cc-4909-91e1-9c8449f4e206.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/19/la-segreteria-nazionale-propone-piero-lacorazza-presidente-del-pd-basilicata_8cea63cc-42c3-4928-8469-2fd076645b26.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/19/bardi-investire-nella-ricerca-significa-scommettere-sul-futuro-della-basilicata_955dfbd0-d9d6-4cbb-ac16-53f92dbb08f6.html",
@@ -499,21 +486,22 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/22/il-comune-di-potenza-omaggia-iudicello-intitolandogli-laula-delle-commissioni_9f30b266-3bdb-4ded-81c0-547151ccef55.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/22/chiorazzo-bcc-unintesa-progressista-per-sconfiggere-il-centrodestra_ccc614b9-1e43-4acd-93fa-41cdf5213226.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/22/cipess-morelli-oltre-123-mln-di-euro-a-basilicata-per-rafforzamento-poc_1858e0f7-7996-4018-bcfb-37d2ff3f1cfa.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/22/consiglio-regionale-approvata-una-mozione-per-salvaguardare-il-punto-nascita-di-melfi_6efe2a75-acbf-4052-a7fb-259160db175b.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/22/consiglio-regionale-approvata-una-mozione-per-salvaguardare-il-punto-nascita-di-melfi_6efe2a75-acbf-4052-a7fb-259160db175b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/nuovo-piano-socio-sanitario-in-basilicata-azione-vota-contro-centrodestra_d4afd1ea-088d-45dc-a39e-8ce3cd7a7dd7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/latronico-col-piano-sanitario-sanita-riallineata-ai-bisogni-della-popolazione_87894c54-9962-4cdd-82c8-2ff49e0552db.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/potenza-ricorda-antonio-luongo-intitolandogli-un-parco-giochi_bf2466eb-f0f2-403f-9af3-bb58f3006d3f.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/pepe-lega-dal-cipess-risorse-fondamentali-per-lo-sviluppo-della-basilicata_0b34cbfa-33b2-4290-9221-461ec4501642.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/centrosinistra-un-piano-sanitario-lontano-dalla-realta-dei-fatti_278bad52-36a2-4f48-990b-563e5854eb0b.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/fantastico-medioevo-a-melfi-il-sarcofago-di-ruggero-i-daltavilla_971f514c-abef-425e-8cd9-f8fdd3dbf966.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/finti-carabinieri-truffano-un-81enne-due-arresti-nel-materano_2fdb8fa5-695a-4f9e-b28f-b1c3f4a30cbb.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/a-policoro-un-bando-di-street-art-per-raccontare-lantica-herakleia_3e7de562-8a2c-4ad7-95f0-6e4438704620.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/bardi-ai-lucani-la-basilicata-possiede-energie-e-valori-per-guardare-avanti_fda5e27e-8a5f-48bb-a67b-e6ccd8271aad.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/arte-la-basilicata-a-shanghai-nella-mostra-reflex_7b369b87-03d2-4695-8dff-85e9d4a863ef.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/allunibas-51milioni-per-la-ricerca-sulle-filiere-sostenibili_443c9e7d-17e2-4f5b-99e4-d78f69b2b8c8.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/a-venosa-una-riscoperta-dellantica-ercolano-attraverso-il-cibo_b8e16640-06f9-4850-a9e2-90778f8ffc46.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/bochicchio-e-lacorazza-apertura-ai-precari-del-cnr-ma-prima-stabilizzazioni_c4e392ef-52ff-41de-93dc-7b7a045a2f54.html",
-      "title": "Bochicchio e Lacorazza: apertura ai precari del Cnr, ma prima stabilizzazioni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/bochicchio-e-lacorazza-apertura-ai-precari-del-cnr-ma-prima-stabilizzazioni_c4e392ef-52ff-41de-93dc-7b7a045a2f54.html",
-      "sent_at": "2026-12-21T08:52:13+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/tra-basilicata-e-campania-nasce-il-cammino-del-monte-sacro_72c94bb0-f66f-4bad-aaa0-d3263a0d95ee.html",
-      "title": "Tra Basilicata e Campania nasce il 'Cammino del Monte Sacro'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/tra-basilicata-e-campania-nasce-il-cammino-del-monte-sacro_72c94bb0-f66f-4bad-aaa0-d3263a0d95ee.html",
-      "sent_at": "2026-12-21T08:52:13+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/a-matera-nel-presepe-della-cattedrale-la-statuina-dedicata-a-ia-e-lavoro-umano_7334427d-1e9c-483a-82fa-315f9fda132b.html",
       "title": "A Matera nel presepe della Cattedrale la statuina dedicata a IA e lavoro umano",
@@ -675,6 +663,84 @@
       "title": "Consiglio regionale, approvata una mozione per salvaguardare il Punto nascita di Melfi",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/22/consiglio-regionale-approvata-una-mozione-per-salvaguardare-il-punto-nascita-di-melfi_6efe2a75-acbf-4052-a7fb-259160db175b.html",
       "sent_at": "2026-12-22T20:57:12+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/nuovo-piano-socio-sanitario-in-basilicata-azione-vota-contro-centrodestra_d4afd1ea-088d-45dc-a39e-8ce3cd7a7dd7.html",
+      "title": "Nuovo piano socio-sanitario in Basilicata, Azione vota contro centrodestra",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/nuovo-piano-socio-sanitario-in-basilicata-azione-vota-contro-centrodestra_d4afd1ea-088d-45dc-a39e-8ce3cd7a7dd7.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/latronico-col-piano-sanitario-sanita-riallineata-ai-bisogni-della-popolazione_87894c54-9962-4cdd-82c8-2ff49e0552db.html",
+      "title": "Latronico, col Piano Sanitario sanità riallineata ai bisogni della popolazione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/latronico-col-piano-sanitario-sanita-riallineata-ai-bisogni-della-popolazione_87894c54-9962-4cdd-82c8-2ff49e0552db.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/potenza-ricorda-antonio-luongo-intitolandogli-un-parco-giochi_bf2466eb-f0f2-403f-9af3-bb58f3006d3f.html",
+      "title": "Potenza ricorda Antonio Luongo intitolandogli un parco giochi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/potenza-ricorda-antonio-luongo-intitolandogli-un-parco-giochi_bf2466eb-f0f2-403f-9af3-bb58f3006d3f.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/pepe-lega-dal-cipess-risorse-fondamentali-per-lo-sviluppo-della-basilicata_0b34cbfa-33b2-4290-9221-461ec4501642.html",
+      "title": "Pepe (Lega), dal Cipess risorse fondamentali per lo sviluppo della Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/pepe-lega-dal-cipess-risorse-fondamentali-per-lo-sviluppo-della-basilicata_0b34cbfa-33b2-4290-9221-461ec4501642.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/centrosinistra-un-piano-sanitario-lontano-dalla-realta-dei-fatti_278bad52-36a2-4f48-990b-563e5854eb0b.html",
+      "title": "Centrosinistra, un Piano Sanitario lontano dalla realtà dei fatti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/centrosinistra-un-piano-sanitario-lontano-dalla-realta-dei-fatti_278bad52-36a2-4f48-990b-563e5854eb0b.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/fantastico-medioevo-a-melfi-il-sarcofago-di-ruggero-i-daltavilla_971f514c-abef-425e-8cd9-f8fdd3dbf966.html",
+      "title": "Fantastico Medioevo, a Melfi il sarcofago di Ruggero I d'Altavilla",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/fantastico-medioevo-a-melfi-il-sarcofago-di-ruggero-i-daltavilla_971f514c-abef-425e-8cd9-f8fdd3dbf966.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/finti-carabinieri-truffano-un-81enne-due-arresti-nel-materano_2fdb8fa5-695a-4f9e-b28f-b1c3f4a30cbb.html",
+      "title": "Finti carabinieri truffano un 81enne, due arresti nel Materano",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/finti-carabinieri-truffano-un-81enne-due-arresti-nel-materano_2fdb8fa5-695a-4f9e-b28f-b1c3f4a30cbb.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/a-policoro-un-bando-di-street-art-per-raccontare-lantica-herakleia_3e7de562-8a2c-4ad7-95f0-6e4438704620.html",
+      "title": "A Policoro un bando di street art per raccontare l'antica Herakleia",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/a-policoro-un-bando-di-street-art-per-raccontare-lantica-herakleia_3e7de562-8a2c-4ad7-95f0-6e4438704620.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/bardi-ai-lucani-la-basilicata-possiede-energie-e-valori-per-guardare-avanti_fda5e27e-8a5f-48bb-a67b-e6ccd8271aad.html",
+      "title": "Bardi ai lucani, la Basilicata possiede energie e valori per guardare avanti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/bardi-ai-lucani-la-basilicata-possiede-energie-e-valori-per-guardare-avanti_fda5e27e-8a5f-48bb-a67b-e6ccd8271aad.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/arte-la-basilicata-a-shanghai-nella-mostra-reflex_7b369b87-03d2-4695-8dff-85e9d4a863ef.html",
+      "title": "Arte: la Basilicata a Shanghai nella mostra 'Reflex'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/arte-la-basilicata-a-shanghai-nella-mostra-reflex_7b369b87-03d2-4695-8dff-85e9d4a863ef.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/allunibas-51milioni-per-la-ricerca-sulle-filiere-sostenibili_443c9e7d-17e2-4f5b-99e4-d78f69b2b8c8.html",
+      "title": "All'Unibas 5,1milioni per la ricerca sulle filiere sostenibili",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/allunibas-51milioni-per-la-ricerca-sulle-filiere-sostenibili_443c9e7d-17e2-4f5b-99e4-d78f69b2b8c8.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/a-venosa-una-riscoperta-dellantica-ercolano-attraverso-il-cibo_b8e16640-06f9-4850-a9e2-90778f8ffc46.html",
+      "title": "A Venosa una riscoperta dell'antica Ercolano attraverso il cibo",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/a-venosa-una-riscoperta-dellantica-ercolano-attraverso-il-cibo_b8e16640-06f9-4850-a9e2-90778f8ffc46.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html",
+      "title": "i Capi confiscati dalla Guardia di Finanza donati alla Caritas a Potenza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html",
+      "sent_at": "2026-12-23T14:56:54+00:00"
     }
   ],
   "last_digest": "2026-12-22"
