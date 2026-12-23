@@ -1,8 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/acquedotto-lucano-lassemblea-dei-soci-rinviata-al-9-dicembre_e3391db5-18cc-4909-91e1-9c8449f4e206.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/la-segreteria-nazionale-propone-piero-lacorazza-presidente-del-pd-basilicata_8cea63cc-42c3-4928-8469-2fd076645b26.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/bardi-investire-nella-ricerca-significa-scommettere-sul-futuro-della-basilicata_955dfbd0-d9d6-4cbb-ac16-53f92dbb08f6.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/19/incidente-stradale-allingresso-di-potenza-morto-un-uomo_23fd20a5-d5a2-44e9-8177-146d007dcc3a.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/un-consorzio-di-tutela-per-i-fagioli-di-sarconi-igp_4d009fba-ad7f-4c01-8aac-72d82258fa60.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/cocaina-dalla-calabria-a-potenza-sei-persone-arrestate-dalla-polizia_d70b540d-3685-4e65-8134-5dcc7d4a7da1.html",
@@ -499,81 +496,12 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/23/arte-la-basilicata-a-shanghai-nella-mostra-reflex_7b369b87-03d2-4695-8dff-85e9d4a863ef.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/23/allunibas-51milioni-per-la-ricerca-sulle-filiere-sostenibili_443c9e7d-17e2-4f5b-99e4-d78f69b2b8c8.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/23/a-venosa-una-riscoperta-dellantica-ercolano-attraverso-il-cibo_b8e16640-06f9-4850-a9e2-90778f8ffc46.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/la-pet-therapy-entra-nel-piano-sanitario-della-regione-basilicata_5290805e-9d47-4ed8-a7b6-04a8f2631173.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/frana-di-pisticci-dalla-giunta-23-milioni-per-la-messa-in-sicurezza_a74ebdb2-7fa9-4cb8-bdde-465086eafb26.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/a-matera-nel-presepe-della-cattedrale-la-statuina-dedicata-a-ia-e-lavoro-umano_7334427d-1e9c-483a-82fa-315f9fda132b.html",
-      "title": "A Matera nel presepe della Cattedrale la statuina dedicata a IA e lavoro umano",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/a-matera-nel-presepe-della-cattedrale-la-statuina-dedicata-a-ia-e-lavoro-umano_7334427d-1e9c-483a-82fa-315f9fda132b.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/in-basilicata-altro-caso-di-sma-non-diagnosticato-va-rivista-la-legge_ac392541-162a-4928-99f7-0dce64476ec8.html",
-      "title": "'In Basilicata altro caso di Sma non diagnosticato, va rivista la legge'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/in-basilicata-altro-caso-di-sma-non-diagnosticato-va-rivista-la-legge_ac392541-162a-4928-99f7-0dce64476ec8.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/cooperazione-agricola-internazionale-in-basilicata-progetti-per-dieci-milioni_9a07ba71-d2e9-41ab-883d-cdc71c2a9960.html",
-      "title": "Cooperazione agricola internazionale: in Basilicata, progetti per dieci milioni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/cooperazione-agricola-internazionale-in-basilicata-progetti-per-dieci-milioni_9a07ba71-d2e9-41ab-883d-cdc71c2a9960.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/morea-azione-replica-a-vizziello-no-a-strumentalizzazioni-su-sma_023976d8-cebf-487f-918f-88896e47ecba.html",
-      "title": "Morea (Azione) replica a Vizziello, no a strumentalizzazioni su Sma",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/morea-azione-replica-a-vizziello-no-a-strumentalizzazioni-su-sma_023976d8-cebf-487f-918f-88896e47ecba.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/inaugurato-il-nuovo-blocco-parto-dellospedale-di-matera_dfbee329-7317-412c-8da5-518664f85c8a.html",
-      "title": "Inaugurato il nuovo 'Blocco Parto' dell'Ospedale di Matera",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/inaugurato-il-nuovo-blocco-parto-dellospedale-di-matera_dfbee329-7317-412c-8da5-518664f85c8a.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/autismo-napoli-fdi-la-basilicata-faccia-la-sua-parte_3f2bc894-c2bd-4ee6-ae82-f07b97e217c0.html",
-      "title": "Autismo: Napoli (FdI), la Basilicata faccia la sua parte",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/autismo-napoli-fdi-la-basilicata-faccia-la-sua-parte_3f2bc894-c2bd-4ee6-ae82-f07b97e217c0.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/pepe-lega-basilicata-sullenergia-superare-la-logica-delle-compensazioni_37ff21a0-bc08-4be8-a32f-ddda6859ac47.html",
-      "title": "Pepe (Lega Basilicata), sull'energia superare la logica delle compensazioni",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/pepe-lega-basilicata-sullenergia-superare-la-logica-delle-compensazioni_37ff21a0-bc08-4be8-a32f-ddda6859ac47.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/vertenza-vibac-dalla-regione-15-milioni-per-formazione-o-incentivo-allesodo_e1c87205-4a70-4573-ae42-c8da365dfa6e.html",
-      "title": "Vertenza Vibac, dalla Regione 1,5 milioni per formazione o incentivo all'esodo",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/vertenza-vibac-dalla-regione-15-milioni-per-formazione-o-incentivo-allesodo_e1c87205-4a70-4573-ae42-c8da365dfa6e.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/nel-carcere-di-melfi-un-progetto-pilota-per-la-cultura-riparativa_06fca0c1-1b28-4f78-8c8a-8b9c897f4140.html",
-      "title": "Nel carcere di Melfi un progetto pilota per la cultura riparativa",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/nel-carcere-di-melfi-un-progetto-pilota-per-la-cultura-riparativa_06fca0c1-1b28-4f78-8c8a-8b9c897f4140.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/natale-il-vescovo-di-potenza-a-chi-e-solo-o-malato-dico-sappiate-chiedere_35beb667-8c6a-4bc7-a297-f96ffbc1cb06.html",
-      "title": "Natale, il vescovo di Potenza: a chi è solo o malato dico sappiate chiedere",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/natale-il-vescovo-di-potenza-a-chi-e-solo-o-malato-dico-sappiate-chiedere_35beb667-8c6a-4bc7-a297-f96ffbc1cb06.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/inaugurata-la-nuova-casa-di-comunita-di-montalbano-jonico_7e9429a8-5e0a-4742-8299-b335179fa1b8.html",
-      "title": "Inaugurata la nuova Casa di Comunità di Montalbano Jonico",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/inaugurata-la-nuova-casa-di-comunita-di-montalbano-jonico_7e9429a8-5e0a-4742-8299-b335179fa1b8.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/21/vertenza-vibac-la-regione-basilicata-sara-al-tavolo-nazionale_03fab4a2-19da-4131-b2ac-b77df0d12bed.html",
-      "title": "Vertenza Vibac, la Regione Basilicata sarà al tavolo nazionale",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/21/vertenza-vibac-la-regione-basilicata-sara-al-tavolo-nazionale_03fab4a2-19da-4131-b2ac-b77df0d12bed.html",
-      "sent_at": "2026-12-21T18:37:27+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/22/lappello-di-cia-agricoltori-basilicata-acquistiamo-e-regaliamo-prodotti-locali_1e1e6fc9-628f-4c07-9a65-24ccd403dc9d.html",
       "title": "L'appello di Cia Agricoltori Basilicata: 'acquistiamo e regaliamo prodotti locali'",
@@ -741,7 +669,25 @@
       "title": "i Capi confiscati dalla Guardia di Finanza donati alla Caritas a Potenza",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html",
       "sent_at": "2026-12-23T14:56:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/la-pet-therapy-entra-nel-piano-sanitario-della-regione-basilicata_5290805e-9d47-4ed8-a7b6-04a8f2631173.html",
+      "title": "La Pet Therapy entra nel Piano sanitario della Regione Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/la-pet-therapy-entra-nel-piano-sanitario-della-regione-basilicata_5290805e-9d47-4ed8-a7b6-04a8f2631173.html",
+      "sent_at": "2026-12-23T20:28:51+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/frana-di-pisticci-dalla-giunta-23-milioni-per-la-messa-in-sicurezza_a74ebdb2-7fa9-4cb8-bdde-465086eafb26.html",
+      "title": "Frana di Pisticci, dalla giunta 2,3 milioni per la messa in sicurezza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/frana-di-pisticci-dalla-giunta-23-milioni-per-la-messa-in-sicurezza_a74ebdb2-7fa9-4cb8-bdde-465086eafb26.html",
+      "sent_at": "2026-12-23T20:28:51+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html",
+      "title": "Napoli (Fdi), salvaguardare il punto nascita di Melfi fino al 2028",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html",
+      "sent_at": "2026-12-23T20:28:51+00:00"
     }
   ],
-  "last_digest": "2026-12-22"
+  "last_digest": "2026-12-23"
 }
