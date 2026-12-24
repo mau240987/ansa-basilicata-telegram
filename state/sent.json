@@ -1,12 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/19/incidente-stradale-allingresso-di-potenza-morto-un-uomo_23fd20a5-d5a2-44e9-8177-146d007dcc3a.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/un-consorzio-di-tutela-per-i-fagioli-di-sarconi-igp_4d009fba-ad7f-4c01-8aac-72d82258fa60.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/cocaina-dalla-calabria-a-potenza-sei-persone-arrestate-dalla-polizia_d70b540d-3685-4e65-8134-5dcc7d4a7da1.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/industria-tortorelli-uil-in-basilicata-affrontare-il-costo-dellenergia_52cbc944-0316-4db2-82a9-f3f3558d308c.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/cgil-basilicata-oggi-in-piazza-insieme-ai-giovani-di-tutta-europa_8f9c4c05-809b-4162-bf92-a4e943bda8fa.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/castello-del-malconsiglio-di-miglionico-un-avviso-per-la-valorizzazione_a3a54fc0-432e-4fe3-86b0-2fc7f02d3ea0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/sciopero-generale-in-piazza-a-matera-anche-contro-precarieta-e-spopolamento_18695b02-2470-463b-999b-4e28dc79aee4.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/acquedotto-lucano-bochicchio-serve-un-vero-rilancio_0c1ed728-cc57-40bc-befb-1681f6e0197f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/vizziello-la-sanita-lucana-efficace-solo-nella-testa-dellassessore-latronico_10c934cd-4b65-4db0-91ad-fe0863559fbd.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/sud-chiama-nord-a-potenza-riportiamo-i-territori-in-parlamento_7284d4b6-b15b-4104-90e0-0729742c0b91.html",
@@ -499,7 +492,14 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/23/i-capi-confiscati-dalla-guardia-di-finanza-donati-alla-caritas-a-potenza_9b2d53f9-5533-4702-be06-e13c6d33c524.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/23/la-pet-therapy-entra-nel-piano-sanitario-della-regione-basilicata_5290805e-9d47-4ed8-a7b6-04a8f2631173.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/23/frana-di-pisticci-dalla-giunta-23-milioni-per-la-messa-in-sicurezza_a74ebdb2-7fa9-4cb8-bdde-465086eafb26.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/gioco-illegale-nel-potentino-la-guardia-di-finanza-sequestra-videopoker_ef924d24-89ce-45d2-a6a2-70ae61ef9212.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/piano-socio-sanitario-latronico-il-dialogo-continuera-anche-dopo-lapprovazione_2cda2a71-e240-4fc1-a41b-90bf40e06652.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/lavio-superficie-di-grumento-nova-sotto-la-gestione-del-dipartimento-regionale_43ac11fe-40bb-48bc-822b-9d4b3ac91086.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/avio-superficie-di-grumento-nova-lacorazza-serve-una-strategia-regionale_87593093-fec0-40f5-a08a-c558082c9465.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/il-comune-di-venosa-sostiene-le-famiglie-colpite-dalla-crisi-stellantis_ce0346db-ee1a-4ec5-8bf4-4fdd3151f961.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/potenza-la-gara-per-i-lavori-del-ponte-musmeci-sara-assegnata-a-breve_3c2cf8f4-1286-4f1f-b2c5-d01501129b37.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/basilicata-in-arrivo-21-milioni-per-la-difesa-del-suolo-in-16-comuni_0370d77e-b93c-4aa4-a188-24303611e85d.html"
   ],
   "recent": [
     {
@@ -687,6 +687,48 @@
       "title": "Napoli (Fdi), salvaguardare il punto nascita di Melfi fino al 2028",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html",
       "sent_at": "2026-12-23T20:28:51+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/gioco-illegale-nel-potentino-la-guardia-di-finanza-sequestra-videopoker_ef924d24-89ce-45d2-a6a2-70ae61ef9212.html",
+      "title": "Gioco illegale, nel Potentino la Guardia di finanza sequestra videopoker",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/gioco-illegale-nel-potentino-la-guardia-di-finanza-sequestra-videopoker_ef924d24-89ce-45d2-a6a2-70ae61ef9212.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/piano-socio-sanitario-latronico-il-dialogo-continuera-anche-dopo-lapprovazione_2cda2a71-e240-4fc1-a41b-90bf40e06652.html",
+      "title": "Piano socio-sanitario: Latronico, il dialogo continuerà anche dopo l'approvazione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/piano-socio-sanitario-latronico-il-dialogo-continuera-anche-dopo-lapprovazione_2cda2a71-e240-4fc1-a41b-90bf40e06652.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/lavio-superficie-di-grumento-nova-sotto-la-gestione-del-dipartimento-regionale_43ac11fe-40bb-48bc-822b-9d4b3ac91086.html",
+      "title": "L'Avio-superficie di Grumento Nova sotto la gestione del Dipartimento regionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/lavio-superficie-di-grumento-nova-sotto-la-gestione-del-dipartimento-regionale_43ac11fe-40bb-48bc-822b-9d4b3ac91086.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/avio-superficie-di-grumento-nova-lacorazza-serve-una-strategia-regionale_87593093-fec0-40f5-a08a-c558082c9465.html",
+      "title": "Avio-superficie di Grumento Nova: Lacorazza, serve una strategia regionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/avio-superficie-di-grumento-nova-lacorazza-serve-una-strategia-regionale_87593093-fec0-40f5-a08a-c558082c9465.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/il-comune-di-venosa-sostiene-le-famiglie-colpite-dalla-crisi-stellantis_ce0346db-ee1a-4ec5-8bf4-4fdd3151f961.html",
+      "title": "Il Comune di Venosa sostiene le famiglie colpite dalla crisi Stellantis",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/il-comune-di-venosa-sostiene-le-famiglie-colpite-dalla-crisi-stellantis_ce0346db-ee1a-4ec5-8bf4-4fdd3151f961.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/potenza-la-gara-per-i-lavori-del-ponte-musmeci-sara-assegnata-a-breve_3c2cf8f4-1286-4f1f-b2c5-d01501129b37.html",
+      "title": "Potenza: la gara per i lavori del Ponte Musmeci sarà assegnata a breve",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/potenza-la-gara-per-i-lavori-del-ponte-musmeci-sara-assegnata-a-breve_3c2cf8f4-1286-4f1f-b2c5-d01501129b37.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/basilicata-in-arrivo-21-milioni-per-la-difesa-del-suolo-in-16-comuni_0370d77e-b93c-4aa4-a188-24303611e85d.html",
+      "title": "Basilicata: in arrivo 2,1 milioni per la difesa del suolo in 16 Comuni",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/basilicata-in-arrivo-21-milioni-per-la-difesa-del-suolo-in-16-comuni_0370d77e-b93c-4aa4-a188-24303611e85d.html",
+      "sent_at": "2026-12-24T14:38:56+00:00"
     }
   ],
   "last_digest": "2026-12-23"
