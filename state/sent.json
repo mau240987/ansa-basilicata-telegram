@@ -1,9 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/acquedotto-lucano-bochicchio-serve-un-vero-rilancio_0c1ed728-cc57-40bc-befb-1681f6e0197f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/vizziello-la-sanita-lucana-efficace-solo-nella-testa-dellassessore-latronico_10c934cd-4b65-4db0-91ad-fe0863559fbd.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/sud-chiama-nord-a-potenza-riportiamo-i-territori-in-parlamento_7284d4b6-b15b-4104-90e0-0729742c0b91.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/tricarico-lavori-per-il-consolidamento-dellarco-interno-del-palazzo-ducale_eb260c58-8e79-4a7d-b248-f6abc12936a1.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/sud-chiama-nord-de-luca-avvia-il-radicamento-in-basilicata_ec96e65f-38c1-48ad-95da-b0e95d4f302e.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/potenza-nuove-attrezzature-informatiche-per-la-protezione-civile_93ef950a-fdf6-4fb0-9d75-209a4737c035.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/musica-e-videomapping-matera-celebra-il-mediterraneo_3a486af9-c1f7-49e0-9d7b-3e56b43eb0a7.html",
@@ -499,27 +495,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/24/avio-superficie-di-grumento-nova-lacorazza-serve-una-strategia-regionale_87593093-fec0-40f5-a08a-c558082c9465.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/24/il-comune-di-venosa-sostiene-le-famiglie-colpite-dalla-crisi-stellantis_ce0346db-ee1a-4ec5-8bf4-4fdd3151f961.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/24/potenza-la-gara-per-i-lavori-del-ponte-musmeci-sara-assegnata-a-breve_3c2cf8f4-1286-4f1f-b2c5-d01501129b37.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/24/basilicata-in-arrivo-21-milioni-per-la-difesa-del-suolo-in-16-comuni_0370d77e-b93c-4aa4-a188-24303611e85d.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/24/basilicata-in-arrivo-21-milioni-per-la-difesa-del-suolo-in-16-comuni_0370d77e-b93c-4aa4-a188-24303611e85d.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/26/festivita-di-natale-al-ristorante-in-basilicata-cauto-ottimismo-della-confcommercio_6f47027f-69cb-499d-95d5-cf49060415e4.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/26/basilicata-300mila-euro-per-gli-eventi-sportivi-nel-biennio-2027_de4fbd70-ccb4-47c5-8332-c48ecd33713f.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/26/futuro-nazionale-la-basilicata-ha-bisogno-di-coraggio-energia-e-idee-nuove_dabecc76-644c-485b-984d-cd2d80aa6053.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/26/picerno-guardiamo-al-nuovo-anno-con-realismo-ma-soprattutto-con-fiducia_7edeba65-99da-4303-8470-16a4a39bba3a.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/la-pet-therapy-entra-nel-piano-sanitario-della-regione-basilicata_5290805e-9d47-4ed8-a7b6-04a8f2631173.html",
-      "title": "La Pet Therapy entra nel Piano sanitario della Regione Basilicata",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/la-pet-therapy-entra-nel-piano-sanitario-della-regione-basilicata_5290805e-9d47-4ed8-a7b6-04a8f2631173.html",
-      "sent_at": "2026-12-23T20:28:51+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/frana-di-pisticci-dalla-giunta-23-milioni-per-la-messa-in-sicurezza_a74ebdb2-7fa9-4cb8-bdde-465086eafb26.html",
-      "title": "Frana di Pisticci, dalla giunta 2,3 milioni per la messa in sicurezza",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/frana-di-pisticci-dalla-giunta-23-milioni-per-la-messa-in-sicurezza_a74ebdb2-7fa9-4cb8-bdde-465086eafb26.html",
-      "sent_at": "2026-12-23T20:28:51+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html",
-      "title": "Napoli (Fdi), salvaguardare il punto nascita di Melfi fino al 2028",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/23/napoli-fdi-salvaguardare-il-punto-nascita-di-melfi-fino-al-2028_0882a63b-1b1e-4f3c-8798-8bc969a465a0.html",
-      "sent_at": "2026-12-23T20:28:51+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/24/gioco-illegale-nel-potentino-la-guardia-di-finanza-sequestra-videopoker_ef924d24-89ce-45d2-a6a2-70ae61ef9212.html",
       "title": "Gioco illegale, nel Potentino la Guardia di finanza sequestra videopoker",
@@ -561,6 +543,30 @@
       "title": "Basilicata: in arrivo 2,1 milioni per la difesa del suolo in 16 Comuni",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/24/basilicata-in-arrivo-21-milioni-per-la-difesa-del-suolo-in-16-comuni_0370d77e-b93c-4aa4-a188-24303611e85d.html",
       "sent_at": "2026-12-24T14:38:56+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/26/festivita-di-natale-al-ristorante-in-basilicata-cauto-ottimismo-della-confcommercio_6f47027f-69cb-499d-95d5-cf49060415e4.html",
+      "title": "Festività di Natale al ristorante, in Basilicata cauto ottimismo della Confcommercio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/26/festivita-di-natale-al-ristorante-in-basilicata-cauto-ottimismo-della-confcommercio_6f47027f-69cb-499d-95d5-cf49060415e4.html",
+      "sent_at": "2026-12-26T11:56:42+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/26/basilicata-300mila-euro-per-gli-eventi-sportivi-nel-biennio-2027_de4fbd70-ccb4-47c5-8332-c48ecd33713f.html",
+      "title": "Basilicata, 300mila euro per gli eventi sportivi nel biennio 2027-2028",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/26/basilicata-300mila-euro-per-gli-eventi-sportivi-nel-biennio-2027_de4fbd70-ccb4-47c5-8332-c48ecd33713f.html",
+      "sent_at": "2026-12-26T11:56:42+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/26/futuro-nazionale-la-basilicata-ha-bisogno-di-coraggio-energia-e-idee-nuove_dabecc76-644c-485b-984d-cd2d80aa6053.html",
+      "title": "Futuro Nazionale 'la Basilicata ha bisogno di coraggio, energia e idee nuove'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/26/futuro-nazionale-la-basilicata-ha-bisogno-di-coraggio-energia-e-idee-nuove_dabecc76-644c-485b-984d-cd2d80aa6053.html",
+      "sent_at": "2026-12-26T11:56:42+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/26/picerno-guardiamo-al-nuovo-anno-con-realismo-ma-soprattutto-con-fiducia_7edeba65-99da-4303-8470-16a4a39bba3a.html",
+      "title": "Picerno, guardiamo al nuovo anno con realismo ma soprattutto con fiducia",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/26/picerno-guardiamo-al-nuovo-anno-con-realismo-ma-soprattutto-con-fiducia_7edeba65-99da-4303-8470-16a4a39bba3a.html",
+      "sent_at": "2026-12-26T11:56:42+00:00"
     }
   ],
   "last_digest": "2026-12-25"
