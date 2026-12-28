@@ -1,10 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/sud-chiama-nord-de-luca-avvia-il-radicamento-in-basilicata_ec96e65f-38c1-48ad-95da-b0e95d4f302e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/potenza-nuove-attrezzature-informatiche-per-la-protezione-civile_93ef950a-fdf6-4fb0-9d75-209a4737c035.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/musica-e-videomapping-matera-celebra-il-mediterraneo_3a486af9-c1f7-49e0-9d7b-3e56b43eb0a7.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/cupparo-nessuno-deve-rinunciare-ad-adeguate-opportunita-educative_42334e9b-3904-45cf-ab79-026c53761a0e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/20/sindaci-ditalia-agatino-mancusi-commissario-regionale-per-la-basilicata_fe88ab89-44ab-444c-ae21-df35574da45f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/20/musica-ateneo-musica-basilicata-presentata-a-potenza-la-40a-stagione_56a1155a-ddd7-418d-911e-d48679b6e036.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/21/festa-degli-alberi-tra-natura-arte-e-lettura-nel-parco-della_efe75356-0326-4691-b446-20644e5ed0d9.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/21/spaccio-di-droga-a-potenza-un-arresto-della-polizia_d6e1074e-b810-44aa-a338-05642c4fc8da.html",
@@ -499,7 +494,12 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/26/festivita-di-natale-al-ristorante-in-basilicata-cauto-ottimismo-della-confcommercio_6f47027f-69cb-499d-95d5-cf49060415e4.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/26/basilicata-300mila-euro-per-gli-eventi-sportivi-nel-biennio-2027_de4fbd70-ccb4-47c5-8332-c48ecd33713f.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/26/futuro-nazionale-la-basilicata-ha-bisogno-di-coraggio-energia-e-idee-nuove_dabecc76-644c-485b-984d-cd2d80aa6053.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/26/picerno-guardiamo-al-nuovo-anno-con-realismo-ma-soprattutto-con-fiducia_7edeba65-99da-4303-8470-16a4a39bba3a.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/26/picerno-guardiamo-al-nuovo-anno-con-realismo-ma-soprattutto-con-fiducia_7edeba65-99da-4303-8470-16a4a39bba3a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/28/bochicchio-contro-lo-spopolamento-ripensiamo-il-futuro-industriale-lucano_de274fae-3d32-4403-a28c-93f7a6165e31.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/28/carnevale-di-montescaglioso-2027-cristina-davena-tra-gli-ospiti_ca1ac953-d72e-4f6a-8953-50cb30c32b14.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/28/in-basilicata-un-nuovo-piano-regionale-della-prevenzione-2026-2031_69e2ed1f-786d-48b3-a7cf-966ee3f03c24.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/28/edilizia-scolastica-dalla-regione-basilicata-127-milioni-per-gli-interventi_9305ae77-9508-4448-b0a4-b385a5da8bfd.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/28/anziani-uil-pensionati-in-basilicata-si-vive-piu-a-lungo-ma-non-in-buona-salute_13da2133-5882-4e10-a69d-5173253e0655.html"
   ],
   "recent": [
     {
@@ -525,6 +525,36 @@
       "title": "Picerno, guardiamo al nuovo anno con realismo ma soprattutto con fiducia",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/26/picerno-guardiamo-al-nuovo-anno-con-realismo-ma-soprattutto-con-fiducia_7edeba65-99da-4303-8470-16a4a39bba3a.html",
       "sent_at": "2026-12-26T11:56:42+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/bochicchio-contro-lo-spopolamento-ripensiamo-il-futuro-industriale-lucano_de274fae-3d32-4403-a28c-93f7a6165e31.html",
+      "title": "Bochicchio, contro lo spopolamento ripensiamo il futuro industriale lucano",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/bochicchio-contro-lo-spopolamento-ripensiamo-il-futuro-industriale-lucano_de274fae-3d32-4403-a28c-93f7a6165e31.html",
+      "sent_at": "2026-12-28T10:24:25+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/carnevale-di-montescaglioso-2027-cristina-davena-tra-gli-ospiti_ca1ac953-d72e-4f6a-8953-50cb30c32b14.html",
+      "title": "Carnevale di Montescaglioso 2027, Cristina D'Avena tra gli ospiti",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/carnevale-di-montescaglioso-2027-cristina-davena-tra-gli-ospiti_ca1ac953-d72e-4f6a-8953-50cb30c32b14.html",
+      "sent_at": "2026-12-28T10:24:25+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/in-basilicata-un-nuovo-piano-regionale-della-prevenzione-2026-2031_69e2ed1f-786d-48b3-a7cf-966ee3f03c24.html",
+      "title": "In Basilicata un nuovo Piano regionale della prevenzione 2026-2031",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/in-basilicata-un-nuovo-piano-regionale-della-prevenzione-2026-2031_69e2ed1f-786d-48b3-a7cf-966ee3f03c24.html",
+      "sent_at": "2026-12-28T10:24:25+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/edilizia-scolastica-dalla-regione-basilicata-127-milioni-per-gli-interventi_9305ae77-9508-4448-b0a4-b385a5da8bfd.html",
+      "title": "Edilizia scolastica: dalla Regione Basilicata 12,7 milioni per gli interventi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/edilizia-scolastica-dalla-regione-basilicata-127-milioni-per-gli-interventi_9305ae77-9508-4448-b0a4-b385a5da8bfd.html",
+      "sent_at": "2026-12-28T10:24:25+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/anziani-uil-pensionati-in-basilicata-si-vive-piu-a-lungo-ma-non-in-buona-salute_13da2133-5882-4e10-a69d-5173253e0655.html",
+      "title": "Anziani: Uil Pensionati, in Basilicata si vive più a lungo ma non in buona salute",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/anziani-uil-pensionati-in-basilicata-si-vive-piu-a-lungo-ma-non-in-buona-salute_13da2133-5882-4e10-a69d-5173253e0655.html",
+      "sent_at": "2026-12-28T10:24:25+00:00"
     }
   ],
   "last_digest": "2026-12-27"
