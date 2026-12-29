@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/21/terremoti-la-regione-basilicata-al-lavoro-per-sbloccare-risorse-per-45-millioni_bbf5034a-5efe-46d8-88b3-4bd49949dd9c.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/21/viva-vittoria-a-matera-la-polizia-al-fianco-del-progetto-solidale_bff5d20c-12cd-4730-b3dc-afe60bd98133.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/21/zes-unica-dal-governo-5-milioni-e-215-mila-euro-a-matera-per_f24ff2f9-c924-4075-adbc-54bc0efa7a8e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/21/pd-basilicata-lacorazza-convinto-e-leale-sostegno-a-rutigliano_94ca8c15-a104-487c-84e3-c8e8f5355be7.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/21/pd-basilicata-rutigliano-il-partito-ce-forte-e-unito_3237c461-77e2-49cc-9cd8-d3f5f162491b.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/21/contro-pregiudizi-e-stereotipi-arriva-la-guida-al-linguaggio-inclusivo_3eb4bb58-e5eb-4b06-839e-b3f32be48a43.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/22/auto-si-ribalta-nel-nord-barese-muore-un-17enne-e-altri-tre-feriti_5bc16b0a-2d83-43b9-a853-fab9e5d2c039.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/23/mongiello-con-la-lucana-albano-si-rafforza-il-dialogo-con-shell-italia_3a9cecc7-fe31-42d4-8f54-367235939140.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/23/a-potenza-la-politica-di-rimpatrio-italiana-nel-report-espulsioni_589f688e-b5d5-45c4-89a9-601959c98f2b.html",
@@ -499,7 +493,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/28/consorzio-turistico-una-campagna-tv-per-rilanciare-limmagine-di-maratea_3ec04dcb-af25-4c22-99c2-c3366dc051c0.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/28/mimit-inaugurata-a-matera-la-28esima-casa-del-made-in-italy_b19f6dee-3cf1-4cbc-875c-9a4d5559282f.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/28/m5s-basilicata-la-regione-riapra-il-tavolo-sullits-di-melfi_43255fa4-a094-49c0-9128-ce1631d1e5c3.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/28/treno-magna-grecia-confermati-i-collegamenti-lungo-la-costa-ionica_44ec4518-957e-4dcf-b62f-47d2baa64553.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/28/treno-magna-grecia-confermati-i-collegamenti-lungo-la-costa-ionica_44ec4518-957e-4dcf-b62f-47d2baa64553.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_8d46927d-7a29-4707-b120-ebfa9940828c.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/un-inno-rock-dedicato-alla-basilicata-allo-stabile-il-concerto-dei-drops_b026725e-8742-4db4-86e2-97edbce09692.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/regione-basilicata-25-milioni-di-euro-per-lassistenza-agli-alunni-con-disabilita_ecdd494c-95dd-4e74-a635-56d35abf29c7.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/unintesa-triennale-tra-regione-basilicata-e-ordine-degli-assistenti-sociali_09d7d1c0-5632-4adc-883e-99b645e0c0d8.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/lacorazza-puo-partire-il-servizio-civile-regionale_dd6ffaaf-d44e-407b-a7a5-60ecc0dadeea.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/bochicchio-per-il-digitale-la-basilicata-puo-essere-allavanguardia_01635f1c-98d8-4fcd-af7f-983893da19c3.html"
   ],
   "recent": [
     {
@@ -585,6 +585,42 @@
       "title": "Treno Magna Grecia, confermati i collegamenti lungo la costa ionica",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/treno-magna-grecia-confermati-i-collegamenti-lungo-la-costa-ionica_44ec4518-957e-4dcf-b62f-47d2baa64553.html",
       "sent_at": "2026-12-28T20:58:33+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_8d46927d-7a29-4707-b120-ebfa9940828c.html",
+      "title": "Gdf Matera, sequestrati 16 quintali di fuochi d'artificio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_8d46927d-7a29-4707-b120-ebfa9940828c.html",
+      "sent_at": "2026-12-29T11:41:33+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/un-inno-rock-dedicato-alla-basilicata-allo-stabile-il-concerto-dei-drops_b026725e-8742-4db4-86e2-97edbce09692.html",
+      "title": "Un inno rock dedicato alla Basilicata, allo Stabile il concerto dei Drops",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/un-inno-rock-dedicato-alla-basilicata-allo-stabile-il-concerto-dei-drops_b026725e-8742-4db4-86e2-97edbce09692.html",
+      "sent_at": "2026-12-29T11:41:33+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/regione-basilicata-25-milioni-di-euro-per-lassistenza-agli-alunni-con-disabilita_ecdd494c-95dd-4e74-a635-56d35abf29c7.html",
+      "title": "Regione Basilicata, 2,5 milioni di euro per l'assistenza agli alunni con disabilità",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/regione-basilicata-25-milioni-di-euro-per-lassistenza-agli-alunni-con-disabilita_ecdd494c-95dd-4e74-a635-56d35abf29c7.html",
+      "sent_at": "2026-12-29T11:41:33+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/unintesa-triennale-tra-regione-basilicata-e-ordine-degli-assistenti-sociali_09d7d1c0-5632-4adc-883e-99b645e0c0d8.html",
+      "title": "Un'intesa triennale tra Regione Basilicata e Ordine degli assistenti sociali",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/unintesa-triennale-tra-regione-basilicata-e-ordine-degli-assistenti-sociali_09d7d1c0-5632-4adc-883e-99b645e0c0d8.html",
+      "sent_at": "2026-12-29T11:41:33+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/lacorazza-puo-partire-il-servizio-civile-regionale_dd6ffaaf-d44e-407b-a7a5-60ecc0dadeea.html",
+      "title": "Lacorazza, può partire il Servizio civile regionale",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/lacorazza-puo-partire-il-servizio-civile-regionale_dd6ffaaf-d44e-407b-a7a5-60ecc0dadeea.html",
+      "sent_at": "2026-12-29T11:41:33+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/bochicchio-per-il-digitale-la-basilicata-puo-essere-allavanguardia_01635f1c-98d8-4fcd-af7f-983893da19c3.html",
+      "title": "Bochicchio, per il digitale la Basilicata può essere all'avanguardia",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/bochicchio-per-il-digitale-la-basilicata-puo-essere-allavanguardia_01635f1c-98d8-4fcd-af7f-983893da19c3.html",
+      "sent_at": "2026-12-29T11:41:33+00:00"
     }
   ],
   "last_digest": "2026-12-28"
