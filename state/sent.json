@@ -1,7 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/24/a-matera-luniversita-del-mediterraneo-cifarelli-scrive-al-rettore_b40646db-e577-49ae-886f-b0702e733500.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/24/galella-fdi-rilancia-trasferire-la-gestione-del-potabilizzatore-del-pertusillo_cb8671a7-7a0a-4d76-9afd-6f358565ca86.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/24/variazioni-di-bilancio-napoli-garantita-continuita-ai-servizi-essenziali_41785630-1df2-4cd3-bd5f-2295854d653d.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/24/rosa-maria-ciani-il-cinema-scoperto-per-caso-e-la-liberta-di-essere-se-stessa_0e9bdbb9-daa6-4d81-93ce-bec78f2f684f.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/un-posto-vuoto-sugli-autobus-miccolis-per-ricordare-le-liberta-negate_d2a2fcde-e704-4258-ba36-42486eafa0d8.html",
@@ -499,63 +497,11 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/30/basilicata-centrosinistra-un-bilancio-di-contentini-che-rinvia-i-problemi_519b8133-4e13-4375-bb0e-b58f8613e183.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/30/fagioli-di-sarconi-igp-il-ministero-dellagricoltura-riconosce-il-consorzio_a445d218-d414-4811-a0d5-edaae259e854.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/30/its-di-melfi-congelati-i-licenziamenti-di-75-lavoratori_fee931f4-304f-4cfd-8fe9-23df7dfbcf33.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/30/lacorazza-bene-il-passo-fatto-sulle-royalties-dellacqua_0a879059-6a46-4efb-bc13-faca7019ef4e.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/30/lacorazza-bene-il-passo-fatto-sulle-royalties-dellacqua_0a879059-6a46-4efb-bc13-faca7019ef4e.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/30/strade-sicure-pepe-per-la-prima-volta-militari-a-matera_0bd9e2f5-ac7b-44e3-b71f-dd2e6c3851fe.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/30/bardi-individuati-13-milioni-per-ladeguamento-dello-stadio-viviani-di-potenza_539aa71e-fd71-4ec0-b8a6-6961af50309e.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/materie-immerse-per-due-giorni-la-tappa-di-future-week-a-matera_fed82446-d871-41c1-b417-d38f5d977660.html",
-      "title": "'Materie Immerse', per due giorni la tappa di Future Week a Matera",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/materie-immerse-per-due-giorni-la-tappa-di-future-week-a-matera_fed82446-d871-41c1-b417-d38f5d977660.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/ha-cocaina-e-hascisc-a-matera-un-uomo-arrestato-dalla-polizia_fda4154a-7740-468f-9bd4-08d9d211bf53.html",
-      "title": "Ha cocaina e hascisc, a Matera un uomo arrestato dalla Polizia",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/ha-cocaina-e-hascisc-a-matera-un-uomo-arrestato-dalla-polizia_fda4154a-7740-468f-9bd4-08d9d211bf53.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/lacorazza-pd-bene-lavviso-su-oratori-ma-si-attui-la-legge-47-del-2018_3f81819d-89df-4134-80e8-a7a7b2d02225.html",
-      "title": "Lacorazza (Pd), bene l'avviso su oratori ma si attui la legge 47 del 2018",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/lacorazza-pd-bene-lavviso-su-oratori-ma-si-attui-la-legge-47-del-2018_3f81819d-89df-4134-80e8-a7a7b2d02225.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/a-matera-una-casa-del-made-in-italy-un-segnale-verso-il-sistema-produttivo_7bd8ea71-b007-44e0-81a8-80aa2a67ea26.html",
-      "title": "A Matera una Casa del Made in Italy, 'un segnale verso il sistema produttivo'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/a-matera-una-casa-del-made-in-italy-un-segnale-verso-il-sistema-produttivo_7bd8ea71-b007-44e0-81a8-80aa2a67ea26.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/serie-c-a-potenza-torna-il-difensore-yuri-rocchetti_14f10e5f-ba59-4b3a-b3a5-f1104d63d979.html",
-      "title": "Serie C: a Potenza torna il difensore Yuri Rocchetti",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/serie-c-a-potenza-torna-il-difensore-yuri-rocchetti_14f10e5f-ba59-4b3a-b3a5-f1104d63d979.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/consorzio-turistico-una-campagna-tv-per-rilanciare-limmagine-di-maratea_3ec04dcb-af25-4c22-99c2-c3366dc051c0.html",
-      "title": "Consorzio turistico, una campagna tv per rilanciare l'immagine di Maratea",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/consorzio-turistico-una-campagna-tv-per-rilanciare-limmagine-di-maratea_3ec04dcb-af25-4c22-99c2-c3366dc051c0.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/mimit-inaugurata-a-matera-la-28esima-casa-del-made-in-italy_b19f6dee-3cf1-4cbc-875c-9a4d5559282f.html",
-      "title": "Mimit, inaugurata a Matera la 28esima Casa del Made in Italy",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/mimit-inaugurata-a-matera-la-28esima-casa-del-made-in-italy_b19f6dee-3cf1-4cbc-875c-9a4d5559282f.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/m5s-basilicata-la-regione-riapra-il-tavolo-sullits-di-melfi_43255fa4-a094-49c0-9128-ce1631d1e5c3.html",
-      "title": "M5S Basilicata, la Regione riapra il tavolo sull'Its di Melfi",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/m5s-basilicata-la-regione-riapra-il-tavolo-sullits-di-melfi_43255fa4-a094-49c0-9128-ce1631d1e5c3.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/28/treno-magna-grecia-confermati-i-collegamenti-lungo-la-costa-ionica_44ec4518-957e-4dcf-b62f-47d2baa64553.html",
-      "title": "Treno Magna Grecia, confermati i collegamenti lungo la costa ionica",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/28/treno-magna-grecia-confermati-i-collegamenti-lungo-la-costa-ionica_44ec4518-957e-4dcf-b62f-47d2baa64553.html",
-      "sent_at": "2026-12-28T20:58:33+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_8d46927d-7a29-4707-b120-ebfa9940828c.html",
       "title": "Gdf Matera, sequestrati 16 quintali di fuochi d'artificio",
@@ -765,7 +711,19 @@
       "title": "Lacorazza, bene il passo fatto sulle royalties dell'acqua",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/30/lacorazza-bene-il-passo-fatto-sulle-royalties-dellacqua_0a879059-6a46-4efb-bc13-faca7019ef4e.html",
       "sent_at": "2026-12-30T15:25:25+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/30/strade-sicure-pepe-per-la-prima-volta-militari-a-matera_0bd9e2f5-ac7b-44e3-b71f-dd2e6c3851fe.html",
+      "title": "Strade sicure: Pepe, per la prima volta militari a Matera",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/30/strade-sicure-pepe-per-la-prima-volta-militari-a-matera_0bd9e2f5-ac7b-44e3-b71f-dd2e6c3851fe.html",
+      "sent_at": "2026-12-30T21:34:02+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/30/bardi-individuati-13-milioni-per-ladeguamento-dello-stadio-viviani-di-potenza_539aa71e-fd71-4ec0-b8a6-6961af50309e.html",
+      "title": "Bardi, individuati 1,3 milioni per l'adeguamento dello stadio Viviani di Potenza",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/30/bardi-individuati-13-milioni-per-ladeguamento-dello-stadio-viviani-di-potenza_539aa71e-fd71-4ec0-b8a6-6961af50309e.html",
+      "sent_at": "2026-12-30T21:34:02+00:00"
     }
   ],
-  "last_digest": "2026-12-29"
+  "last_digest": "2026-12-30"
 }
