@@ -1,6 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/23/pittella-matera-universita-del-mediterraneo-e-unidea-da-perseguire_df7a3c2c-1ee1-4614-ad6c-9b1aabc19a7c.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/23/acquedotto-lucano-opposizione-in-allarme-consiglio-unito-per-salvare-il-servizio_4886f079-0318-4ae3-8416-f7ca59f646cc.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/23/manca-pd-lunita-per-un-progetto-politico-di-partecipazione-e-consenso-popolare_eebbacbf-02ed-4f13-9096-e161c10296a1.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/24/basilicata-rutigliano-pd-il-30-dellires-petrolifera-resti-ai-lucani_e39357ac-375f-4a9b-8a63-443d3180b85a.html",
@@ -499,7 +498,8 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/29/capodanno-a-matera-divieto-di-bevande-in-vetro-e-lattine-in-centro_a1067de7-303e-4fce-a6fc-5392ce7bc50f.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/29/pepe-individuare-strumenti-concreti-per-una-casa-a-condizioni-sostenibili_caffaaee-22ea-43d2-846b-2e1daedd173e.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/29/anas-verifiche-tecniche-per-la-riapertura-della-ss-18-a-maratea_58f52d6d-5011-422a-863b-15f9c55a9e18.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/29/basilicata-accordi-bilaterali-sulla-mobilita-sanitaria-con-toscana-abruzzo-e-molise_e4e904a5-3708-463e-997f-67ce840e9330.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/basilicata-accordi-bilaterali-sulla-mobilita-sanitaria-con-toscana-abruzzo-e-molise_e4e904a5-3708-463e-997f-67ce840e9330.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/29/bardi-il-sistema-lucano-tiene-ed-evitiamo-lesercizio-provvisorio_bfe932d0-a219-466f-8e76-ff28416d4218.html"
   ],
   "recent": [
     {
@@ -699,6 +699,12 @@
       "title": "Basilicata, accordi bilaterali sulla mobilità sanitaria con Toscana, Abruzzo e Molise",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/basilicata-accordi-bilaterali-sulla-mobilita-sanitaria-con-toscana-abruzzo-e-molise_e4e904a5-3708-463e-997f-67ce840e9330.html",
       "sent_at": "2026-12-29T19:10:26+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/bardi-il-sistema-lucano-tiene-ed-evitiamo-lesercizio-provvisorio_bfe932d0-a219-466f-8e76-ff28416d4218.html",
+      "title": "Bardi, il sistema lucano tiene ed evitiamo l'esercizio provvisorio",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/bardi-il-sistema-lucano-tiene-ed-evitiamo-lesercizio-provvisorio_bfe932d0-a219-466f-8e76-ff28416d4218.html",
+      "sent_at": "2026-12-30T00:37:13+00:00"
     }
   ],
   "last_digest": "2026-12-29"
