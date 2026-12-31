@@ -1,13 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/attraverso-narciso-e-narcisismi-lo-sguardo-sulla-violenza-di-genere_879ec743-7d9f-4ce3-b119-f2e41f648178.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/dalla-basilicata-altri-50-alberi-per-il-natale-nella-santa-sede_cae2e743-e6d5-468e-87ba-b82272a77cc8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/crollo-a-matera-sgomberati-14-immobili-e-interessate-22-persone_98ad0242-9f57-415b-8a90-07db767fc158.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/trasporto-pubblico-locale-lacorazza-nodi-aperti-a-potenza-e-matera_1471e88a-1f46-4a16-9256-16eaf29cb867.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/impegni-rinnovati-per-il-consorzio-di-tutela-della-melanzana-rossa-di-rotonda_4dccb45e-a206-47cc-a2cb-808dc5096cb8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/bochicchio-in-basilicata-rischiamo-il-colonialismo-delle-energie-rinnovabili_5ea46099-78b5-40be-a943-47a5eee633d9.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/dal-ministero-220-mila-euro-allunibas-per-rafforzare-gli-sportelli_37cf7b58-7c8a-4e7a-a651-2893f51b2547.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/in-basilicata-economia-in-circolo-comprando-a-natale-nei-negozi-di-vicinato_ecf37d71-3be0-49a5-8ff3-dbaa46d26ff1.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/crollo-a-matera-residenti-non-sappiamo-quanto-resteremo-fuori-casa_b1653fa0-f266-4dd2-b4fc-820c2a1f05ba.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/nel-campus-di-fisciano-un-incontro-per-ricordare-elisa-claps_b950c39a-8cc7-49d9-80d0-37ac546b5ca0.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/confindustria-cgil-cisl-e-uil-insieme-per-un-rilancio-economico-della-basilicata_42cc810c-dcc2-4a49-a830-8283a50b981e.html",
@@ -499,45 +491,17 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/30/bardi-individuati-13-milioni-per-ladeguamento-dello-stadio-viviani-di-potenza_539aa71e-fd71-4ec0-b8a6-6961af50309e.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/31/guardia-di-finanza-nel-potentino-individuati-12-lavoratori-in-nero_e63ccd28-a4bf-4344-9648-ba7bafd1c5e0.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/31/comune-di-ruoti-contributo-di-di-100-euro-a-famiglia-contro-il-caro-vita_ce323d01-f2ec-43a5-a604-9f9afc78f8f6.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/31/galella-13-milioni-per-il-viviani-un-segnale-concreto-di-attenzione-a-potenza_bd2d2b6d-c681-4f70-88a2-e2b496a40370.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/galella-13-milioni-per-il-viviani-un-segnale-concreto-di-attenzione-a-potenza_bd2d2b6d-c681-4f70-88a2-e2b496a40370.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/lacorazza-bene-i-bandi-per-lenoturismo-ora-i-parchi-delle-cantine_cb3ca13c-3dba-4d9e-ac11-92aede71fa71.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/pepe-con-il-modello-gross-cost-cambia-il-paradigma-della-mobilita-lucana_ef5688bd-f2a4-4895-8f58-1dee3f28f49a.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/apt-basilicata-il-2026-un-anno-molto-positivo-nel-2027-un-nuovo-piano_467f1bb2-ab74-497b-8676-82c5a300d9d8.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/manovra-fanelli-la-lega-porta-a-casa-risultati-importanti-sulle-sue-battaglie_3f1da51c-e160-4370-8fdb-ba1ecda170a1.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/m5s-basilicata-la-spartonza-di-natale-del-centrodestra-e-servita_c187b651-124d-457a-b8e2-7a4559fa1e34.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_36e3894b-03f7-4855-bf08-35ecd90a0021.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/curatella-non-basta-aumentare-i-militari-occorre-dare-loro-i-poteri-per_c08692fd-6417-4718-8d5c-010d8be46ea2.html",
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/serie-c-a-picerno-arriva-lesterno-offensivo-ascione_299a62b7-78ed-431e-aac6-494a9b34aef6.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_8d46927d-7a29-4707-b120-ebfa9940828c.html",
-      "title": "Gdf Matera, sequestrati 16 quintali di fuochi d'artificio",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/gdf-matera-sequestrati-16-quintali-di-fuochi-dartificio_8d46927d-7a29-4707-b120-ebfa9940828c.html",
-      "sent_at": "2026-12-29T11:41:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/un-inno-rock-dedicato-alla-basilicata-allo-stabile-il-concerto-dei-drops_b026725e-8742-4db4-86e2-97edbce09692.html",
-      "title": "Un inno rock dedicato alla Basilicata, allo Stabile il concerto dei Drops",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/un-inno-rock-dedicato-alla-basilicata-allo-stabile-il-concerto-dei-drops_b026725e-8742-4db4-86e2-97edbce09692.html",
-      "sent_at": "2026-12-29T11:41:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/regione-basilicata-25-milioni-di-euro-per-lassistenza-agli-alunni-con-disabilita_ecdd494c-95dd-4e74-a635-56d35abf29c7.html",
-      "title": "Regione Basilicata, 2,5 milioni di euro per l'assistenza agli alunni con disabilità",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/regione-basilicata-25-milioni-di-euro-per-lassistenza-agli-alunni-con-disabilita_ecdd494c-95dd-4e74-a635-56d35abf29c7.html",
-      "sent_at": "2026-12-29T11:41:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/unintesa-triennale-tra-regione-basilicata-e-ordine-degli-assistenti-sociali_09d7d1c0-5632-4adc-883e-99b645e0c0d8.html",
-      "title": "Un'intesa triennale tra Regione Basilicata e Ordine degli assistenti sociali",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/unintesa-triennale-tra-regione-basilicata-e-ordine-degli-assistenti-sociali_09d7d1c0-5632-4adc-883e-99b645e0c0d8.html",
-      "sent_at": "2026-12-29T11:41:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/lacorazza-puo-partire-il-servizio-civile-regionale_dd6ffaaf-d44e-407b-a7a5-60ecc0dadeea.html",
-      "title": "Lacorazza, può partire il Servizio civile regionale",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/lacorazza-puo-partire-il-servizio-civile-regionale_dd6ffaaf-d44e-407b-a7a5-60ecc0dadeea.html",
-      "sent_at": "2026-12-29T11:41:33+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/bochicchio-per-il-digitale-la-basilicata-puo-essere-allavanguardia_01635f1c-98d8-4fcd-af7f-983893da19c3.html",
-      "title": "Bochicchio, per il digitale la Basilicata può essere all'avanguardia",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/bochicchio-per-il-digitale-la-basilicata-puo-essere-allavanguardia_01635f1c-98d8-4fcd-af7f-983893da19c3.html",
-      "sent_at": "2026-12-29T11:41:33+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/m5s-basilicata-condannare-fermamente-laggressione-militare-degli-stati-uniti-a-cuba_ee0bedff-757f-4a8d-8632-f323b4ba0e8b.html",
       "title": "M5S Basilicata, condannare fermamente l'aggressione militare degli Stati Uniti a Cuba",
@@ -741,6 +705,54 @@
       "title": "Galella '1,3 milioni per il Viviani, un segnale concreto di attenzione a Potenza'",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/galella-13-milioni-per-il-viviani-un-segnale-concreto-di-attenzione-a-potenza_bd2d2b6d-c681-4f70-88a2-e2b496a40370.html",
       "sent_at": "2026-12-31T09:06:06+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/lacorazza-bene-i-bandi-per-lenoturismo-ora-i-parchi-delle-cantine_cb3ca13c-3dba-4d9e-ac11-92aede71fa71.html",
+      "title": "Lacorazza 'bene i bandi per l'enoturismo, ora i Parchi delle Cantine'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/lacorazza-bene-i-bandi-per-lenoturismo-ora-i-parchi-delle-cantine_cb3ca13c-3dba-4d9e-ac11-92aede71fa71.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/pepe-con-il-modello-gross-cost-cambia-il-paradigma-della-mobilita-lucana_ef5688bd-f2a4-4895-8f58-1dee3f28f49a.html",
+      "title": "Pepe, con il modello 'gross cost' cambia il paradigma della mobilità lucana",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/pepe-con-il-modello-gross-cost-cambia-il-paradigma-della-mobilita-lucana_ef5688bd-f2a4-4895-8f58-1dee3f28f49a.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/apt-basilicata-il-2026-un-anno-molto-positivo-nel-2027-un-nuovo-piano_467f1bb2-ab74-497b-8676-82c5a300d9d8.html",
+      "title": "Apt Basilicata 'il 2026 un anno molto positivo, nel 2027 un nuovo piano marketing'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/apt-basilicata-il-2026-un-anno-molto-positivo-nel-2027-un-nuovo-piano_467f1bb2-ab74-497b-8676-82c5a300d9d8.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/manovra-fanelli-la-lega-porta-a-casa-risultati-importanti-sulle-sue-battaglie_3f1da51c-e160-4370-8fdb-ba1ecda170a1.html",
+      "title": "Manovra: Fanelli, la Lega porta a casa risultati importanti sulle sue battaglie",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/manovra-fanelli-la-lega-porta-a-casa-risultati-importanti-sulle-sue-battaglie_3f1da51c-e160-4370-8fdb-ba1ecda170a1.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/m5s-basilicata-la-spartonza-di-natale-del-centrodestra-e-servita_c187b651-124d-457a-b8e2-7a4559fa1e34.html",
+      "title": "M5S Basilicata, la 'spartonza' di Natale del centrodestra è servita",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/m5s-basilicata-la-spartonza-di-natale-del-centrodestra-e-servita_c187b651-124d-457a-b8e2-7a4559fa1e34.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_36e3894b-03f7-4855-bf08-35ecd90a0021.html",
+      "title": "Uilm-Fismic, licenziati via email 40 lavoratori della Logitech di Melfi",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_36e3894b-03f7-4855-bf08-35ecd90a0021.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/curatella-non-basta-aumentare-i-militari-occorre-dare-loro-i-poteri-per_c08692fd-6417-4718-8d5c-010d8be46ea2.html",
+      "title": "Curatella 'non basta aumentare i militari, occorre dare loro i poteri per intervenire'",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/curatella-non-basta-aumentare-i-militari-occorre-dare-loro-i-poteri-per_c08692fd-6417-4718-8d5c-010d8be46ea2.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/serie-c-a-picerno-arriva-lesterno-offensivo-ascione_299a62b7-78ed-431e-aac6-494a9b34aef6.html",
+      "title": "Serie C: a Picerno arriva l'esterno offensivo Ascione",
+      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/serie-c-a-picerno-arriva-lesterno-offensivo-ascione_299a62b7-78ed-431e-aac6-494a9b34aef6.html",
+      "sent_at": "2026-12-31T17:10:54+00:00"
     }
   ],
   "last_digest": "2026-12-30"
