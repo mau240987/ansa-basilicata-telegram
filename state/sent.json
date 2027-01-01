@@ -1,9 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/crollo-a-matera-residenti-non-sappiamo-quanto-resteremo-fuori-casa_b1653fa0-f266-4dd2-b4fc-820c2a1f05ba.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/nel-campus-di-fisciano-un-incontro-per-ricordare-elisa-claps_b950c39a-8cc7-49d9-80d0-37ac546b5ca0.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/confindustria-cgil-cisl-e-uil-insieme-per-un-rilancio-economico-della-basilicata_42cc810c-dcc2-4a49-a830-8283a50b981e.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/violenza-su-donne-a-scanzano-jonico-una-piazza-intitolata-a-elisa-claps_6fc048ce-5bb0-40ce-b7a9-4ab6ab78ee45.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/contro-la-violenza-alle-donne-anche-i-supermercati-diventano-punti-viola_ae67701e-26a5-4a69-a98c-234d8366d0cf.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/a-matera-slow-grains-due-giorni-dedicati-ai-cereali-e-al-pane_6d634952-41c2-4e6d-8045-3f47d56c8ca2.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/in-basilicata-ditaranto-e-celebrezze-protagonisti-del-civico-delle-radici_e6cf57bd-5112-4353-9112-4b6b5a401e1f.html",
@@ -499,15 +495,13 @@
     "https://www.ansa.it/basilicata/notizie/2026/12/31/m5s-basilicata-la-spartonza-di-natale-del-centrodestra-e-servita_c187b651-124d-457a-b8e2-7a4559fa1e34.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/31/uilm-fismic-licenziati-via-email-40-lavoratori-della-logitech-di-melfi_36e3894b-03f7-4855-bf08-35ecd90a0021.html",
     "https://www.ansa.it/basilicata/notizie/2026/12/31/curatella-non-basta-aumentare-i-militari-occorre-dare-loro-i-poteri-per_c08692fd-6417-4718-8d5c-010d8be46ea2.html",
-    "https://www.ansa.it/basilicata/notizie/2026/12/31/serie-c-a-picerno-arriva-lesterno-offensivo-ascione_299a62b7-78ed-431e-aac6-494a9b34aef6.html"
+    "https://www.ansa.it/basilicata/notizie/2026/12/31/serie-c-a-picerno-arriva-lesterno-offensivo-ascione_299a62b7-78ed-431e-aac6-494a9b34aef6.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/01/pittella-non-interrompere-le-attivita-dei-centri-diurni-per-minori-di-venosa_9ed652ae-7406-44a8-8047-2a515aef6ba8.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/01/capodanno-in-basilicata-cinque-interventi-dei-vigili-del-fuoco_75d1194c-9cc3-4935-bc96-97c818a6196d.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/01/a-matera-due-feriti-lievi-per-i-botti-di-capodanno_a903536c-e04a-4808-94d3-e37bd9682d0d.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/01/aminata-a-policoro-alla-mezzanotte-la-prima-nata-del-2027-in-basilicata_899433f9-3ae5-41be-b53b-7a6abab5dbb4.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/29/bardi-il-sistema-lucano-tiene-ed-evitiamo-lesercizio-provvisorio_bfe932d0-a219-466f-8e76-ff28416d4218.html",
-      "title": "Bardi, il sistema lucano tiene ed evitiamo l'esercizio provvisorio",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/29/bardi-il-sistema-lucano-tiene-ed-evitiamo-lesercizio-provvisorio_bfe932d0-a219-466f-8e76-ff28416d4218.html",
-      "sent_at": "2026-12-30T00:37:13+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/30/il-consiglio-regionale-della-basilicata-ha-approvato-il-bilancio-di-previsione_1032c088-27b0-453e-8688-ac557803dffb.html",
       "title": "Il Consiglio regionale della Basilicata ha approvato il Bilancio di previsione",
@@ -675,6 +669,30 @@
       "title": "Serie C: a Picerno arriva l'esterno offensivo Ascione",
       "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/serie-c-a-picerno-arriva-lesterno-offensivo-ascione_299a62b7-78ed-431e-aac6-494a9b34aef6.html",
       "sent_at": "2026-12-31T17:10:54+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/01/pittella-non-interrompere-le-attivita-dei-centri-diurni-per-minori-di-venosa_9ed652ae-7406-44a8-8047-2a515aef6ba8.html",
+      "title": "Pittella, non interrompere le attività dei centri diurni per minori di Venosa e Barile",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/01/pittella-non-interrompere-le-attivita-dei-centri-diurni-per-minori-di-venosa_9ed652ae-7406-44a8-8047-2a515aef6ba8.html",
+      "sent_at": "2027-01-01T11:38:58+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/01/capodanno-in-basilicata-cinque-interventi-dei-vigili-del-fuoco_75d1194c-9cc3-4935-bc96-97c818a6196d.html",
+      "title": "Capodanno, in Basilicata cinque interventi dei Vigili del Fuoco",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/01/capodanno-in-basilicata-cinque-interventi-dei-vigili-del-fuoco_75d1194c-9cc3-4935-bc96-97c818a6196d.html",
+      "sent_at": "2027-01-01T11:38:58+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/01/a-matera-due-feriti-lievi-per-i-botti-di-capodanno_a903536c-e04a-4808-94d3-e37bd9682d0d.html",
+      "title": "A Matera due feriti lievi per i botti di Capodanno",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/01/a-matera-due-feriti-lievi-per-i-botti-di-capodanno_a903536c-e04a-4808-94d3-e37bd9682d0d.html",
+      "sent_at": "2027-01-01T11:38:58+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/01/aminata-a-policoro-alla-mezzanotte-la-prima-nata-del-2027-in-basilicata_899433f9-3ae5-41be-b53b-7a6abab5dbb4.html",
+      "title": "Aminata, a Policoro alla mezzanotte la prima nata del 2027 in Basilicata",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/01/aminata-a-policoro-alla-mezzanotte-la-prima-nata-del-2027-in-basilicata_899433f9-3ae5-41be-b53b-7a6abab5dbb4.html",
+      "sent_at": "2027-01-01T11:38:58+00:00"
     }
   ],
   "last_digest": "2026-12-31"
