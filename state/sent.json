@@ -1,11 +1,5 @@
 {
   "sent_ids": [
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/in-basilicata-ditaranto-e-celebrezze-protagonisti-del-civico-delle-radici_e6cf57bd-5112-4353-9112-4b6b5a401e1f.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/latronico-nel-piano-sanitario-centrali-equita-e-specificita-del-territorio_d3c13be1-48a4-4328-9b8e-c31405882834.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/forestazione-raggiunta-lintesa-sul-nuovo-contratto-integrativo_181b093c-3521-45a0-ba69-2999ce4bbb86.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/polese-iv-due-milioni-per-imprese-che-investono-in-transizione-verde_3655eaab-3341-4d26-a093-f6b98f3d45e8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/concessioni-balneari-tataranno-lega-tutela-per-territorio-e-imprese_62d91a7c-61f3-416f-ac4d-4321ccb24dc8.html",
-    "https://www.ansa.it/basilicata/notizie/2026/11/25/picerno-fi-ater-di-potenza-segua-lesempio-di-quello-di-matera_a63eb314-997e-49a3-a363-6a4d8548a8d7.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/25/m5s-per-le-donne-fuggire-costa-troppo-in-consiglio-abbassiamo-quel-costo_6fafaab0-2a79-424c-b9e2-1a49d3d16c39.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/26/ottomila-prodotti-pericolosi-sequestrati-dalla-guardia-di-finanza-di-potenza_6479e525-f3a6-43cf-a7fc-36ca41c37e08.html",
     "https://www.ansa.it/basilicata/notizie/2026/11/26/futuro-nazionale-al-sindaco-di-matera-chiarisca-su-maggioranza_a40de95e-48ee-454c-9f3e-882ac3510aad.html",
@@ -499,39 +493,15 @@
     "https://www.ansa.it/basilicata/notizie/2027/01/01/a-matera-due-feriti-lievi-per-i-botti-di-capodanno_a903536c-e04a-4808-94d3-e37bd9682d0d.html",
     "https://www.ansa.it/basilicata/notizie/2027/01/01/aminata-a-policoro-alla-mezzanotte-la-prima-nata-del-2027-in-basilicata_899433f9-3ae5-41be-b53b-7a6abab5dbb4.html",
     "https://www.ansa.it/basilicata/notizie/2027/01/01/cicala-oltre-51-milioni-per-la-zootecnia-e-il-futuro-agricolo-della-val-dagri_12dd66af-fb42-47b1-8e19-c4d91f8a66c1.html",
-    "https://www.ansa.it/basilicata/notizie/2027/01/01/larcivescovo-di-potenza-taccia-lassurda-e-disumana-voce-delle-armi_79e1d8db-6faa-4f3f-b124-19c226ea517e.html"
+    "https://www.ansa.it/basilicata/notizie/2027/01/01/larcivescovo-di-potenza-taccia-lassurda-e-disumana-voce-delle-armi_79e1d8db-6faa-4f3f-b124-19c226ea517e.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/02/confartigianato-basilicata-nella-manovra-vantaggi-per-le-imprese-lucane_955fce92-9a01-4044-a575-59bffac33519.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/02/lacorazza-pd-il-2027-sia-lanno-delle-iniziative-regionali-per-i-giovani_1d6bf0f6-742c-4465-8892-c72f168a6070.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/02/fagiolo-di-sarconi-riconosciuto-dal-ministero-il-consorzio-per-la-tutela_fb11154a-e680-4f9c-b639-3696a622ff4f.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/02/bochicchio-fiducioso-in-una-rapida-soluzione-per-i-centri-diurni-di-venosa-e-barile_8359e900-dfa3-44c2-bc85-556b3f63e8fc.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/02/in-basilicata-riconosciuta-una-malattia-professionale-su-cinque_f127c17f-b469-42f7-b76a-9a8b270b8d2a.html",
+    "https://www.ansa.it/basilicata/notizie/2027/01/02/potenza-cgil-affrontare-il-tema-della-riapertura-della-scala-mobile-prima_e459d8f9-4e69-4404-8903-34af200a8737.html"
   ],
   "recent": [
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/30/strade-sicure-pepe-per-la-prima-volta-militari-a-matera_0bd9e2f5-ac7b-44e3-b71f-dd2e6c3851fe.html",
-      "title": "Strade sicure: Pepe, per la prima volta militari a Matera",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/30/strade-sicure-pepe-per-la-prima-volta-militari-a-matera_0bd9e2f5-ac7b-44e3-b71f-dd2e6c3851fe.html",
-      "sent_at": "2026-12-30T21:34:02+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/30/bardi-individuati-13-milioni-per-ladeguamento-dello-stadio-viviani-di-potenza_539aa71e-fd71-4ec0-b8a6-6961af50309e.html",
-      "title": "Bardi, individuati 1,3 milioni per l'adeguamento dello stadio Viviani di Potenza",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/30/bardi-individuati-13-milioni-per-ladeguamento-dello-stadio-viviani-di-potenza_539aa71e-fd71-4ec0-b8a6-6961af50309e.html",
-      "sent_at": "2026-12-30T21:34:02+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/guardia-di-finanza-nel-potentino-individuati-12-lavoratori-in-nero_e63ccd28-a4bf-4344-9648-ba7bafd1c5e0.html",
-      "title": "Guardia di Finanza, nel Potentino individuati 12 lavoratori 'in nero'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/guardia-di-finanza-nel-potentino-individuati-12-lavoratori-in-nero_e63ccd28-a4bf-4344-9648-ba7bafd1c5e0.html",
-      "sent_at": "2026-12-31T09:06:06+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/comune-di-ruoti-contributo-di-di-100-euro-a-famiglia-contro-il-caro-vita_ce323d01-f2ec-43a5-a604-9f9afc78f8f6.html",
-      "title": "Comune di Ruoti, contributo di di 100 euro a famiglia contro il caro vita",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/comune-di-ruoti-contributo-di-di-100-euro-a-famiglia-contro-il-caro-vita_ce323d01-f2ec-43a5-a604-9f9afc78f8f6.html",
-      "sent_at": "2026-12-31T09:06:06+00:00"
-    },
-    {
-      "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/galella-13-milioni-per-il-viviani-un-segnale-concreto-di-attenzione-a-potenza_bd2d2b6d-c681-4f70-88a2-e2b496a40370.html",
-      "title": "Galella '1,3 milioni per il Viviani, un segnale concreto di attenzione a Potenza'",
-      "link": "https://www.ansa.it/basilicata/notizie/2026/12/31/galella-13-milioni-per-il-viviani-un-segnale-concreto-di-attenzione-a-potenza_bd2d2b6d-c681-4f70-88a2-e2b496a40370.html",
-      "sent_at": "2026-12-31T09:06:06+00:00"
-    },
     {
       "id": "https://www.ansa.it/basilicata/notizie/2026/12/31/lacorazza-bene-i-bandi-per-lenoturismo-ora-i-parchi-delle-cantine_cb3ca13c-3dba-4d9e-ac11-92aede71fa71.html",
       "title": "Lacorazza 'bene i bandi per l'enoturismo, ora i Parchi delle Cantine'",
@@ -615,6 +585,42 @@
       "title": "L'arcivescovo di Potenza, 'taccia l'assurda e disumana voce delle armi'",
       "link": "https://www.ansa.it/basilicata/notizie/2027/01/01/larcivescovo-di-potenza-taccia-lassurda-e-disumana-voce-delle-armi_79e1d8db-6faa-4f3f-b124-19c226ea517e.html",
       "sent_at": "2027-01-01T19:02:48+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/02/confartigianato-basilicata-nella-manovra-vantaggi-per-le-imprese-lucane_955fce92-9a01-4044-a575-59bffac33519.html",
+      "title": "Confartigianato Basilicata, nella Manovra vantaggi per le imprese lucane",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/02/confartigianato-basilicata-nella-manovra-vantaggi-per-le-imprese-lucane_955fce92-9a01-4044-a575-59bffac33519.html",
+      "sent_at": "2027-01-02T14:34:12+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/02/lacorazza-pd-il-2027-sia-lanno-delle-iniziative-regionali-per-i-giovani_1d6bf0f6-742c-4465-8892-c72f168a6070.html",
+      "title": "Lacorazza (Pd), il 2027 sia l'anno delle iniziative regionali per i giovani",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/02/lacorazza-pd-il-2027-sia-lanno-delle-iniziative-regionali-per-i-giovani_1d6bf0f6-742c-4465-8892-c72f168a6070.html",
+      "sent_at": "2027-01-02T14:34:12+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/02/fagiolo-di-sarconi-riconosciuto-dal-ministero-il-consorzio-per-la-tutela_fb11154a-e680-4f9c-b639-3696a622ff4f.html",
+      "title": "Fagiolo di Sarconi, riconosciuto dal Ministero il Consorzio per la Tutela",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/02/fagiolo-di-sarconi-riconosciuto-dal-ministero-il-consorzio-per-la-tutela_fb11154a-e680-4f9c-b639-3696a622ff4f.html",
+      "sent_at": "2027-01-02T14:34:12+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/02/bochicchio-fiducioso-in-una-rapida-soluzione-per-i-centri-diurni-di-venosa-e-barile_8359e900-dfa3-44c2-bc85-556b3f63e8fc.html",
+      "title": "Bochicchio, fiducioso in una rapida soluzione per i Centri diurni di Venosa e Barile",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/02/bochicchio-fiducioso-in-una-rapida-soluzione-per-i-centri-diurni-di-venosa-e-barile_8359e900-dfa3-44c2-bc85-556b3f63e8fc.html",
+      "sent_at": "2027-01-02T14:34:12+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/02/in-basilicata-riconosciuta-una-malattia-professionale-su-cinque_f127c17f-b469-42f7-b76a-9a8b270b8d2a.html",
+      "title": "In Basilicata riconosciuta una malattia professionale su cinque",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/02/in-basilicata-riconosciuta-una-malattia-professionale-su-cinque_f127c17f-b469-42f7-b76a-9a8b270b8d2a.html",
+      "sent_at": "2027-01-02T14:34:12+00:00"
+    },
+    {
+      "id": "https://www.ansa.it/basilicata/notizie/2027/01/02/potenza-cgil-affrontare-il-tema-della-riapertura-della-scala-mobile-prima_e459d8f9-4e69-4404-8903-34af200a8737.html",
+      "title": "Potenza: Cgil, affrontare il tema della riapertura della Scala Mobile Prima",
+      "link": "https://www.ansa.it/basilicata/notizie/2027/01/02/potenza-cgil-affrontare-il-tema-della-riapertura-della-scala-mobile-prima_e459d8f9-4e69-4404-8903-34af200a8737.html",
+      "sent_at": "2027-01-02T14:34:12+00:00"
     }
   ],
   "last_digest": "2027-01-01"
